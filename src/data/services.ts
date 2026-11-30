@@ -60,7 +60,7 @@ const extra: Record<string, Pick<Service, 'slug' | 'category' | 'label' | 'noun'
   'construction-debris': {
     slug: 'construction-debris-removal', category: 'construction-debris', label: 'Construction debris', noun: 'Debris removal',
     h1: 'Construction debris removal in St. Louis', metaTitle: 'Construction Debris Removal in St. Louis',
-    short: 'Drywall, lumber, flooring and remodel waste, off your site.', cover: 'construction-debris/loaded-bed.webp',
+    short: 'Drywall, lumber, flooring and remodel waste, off your site.', cover: 'construction-debris/loaded-bed.webp', pair: 'black-jack-carport',
   },
 };
 

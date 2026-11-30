@@ -3774,7 +3774,7 @@
     "county": "St. Louis County",
     "kind": "city",
     "tier": "page",
-    "why_a_page": "5 verified local facts from official city pages (2026-11-15), 3 official links, 2 city FAQs.",
+    "why_a_page": "5 verified local facts from official city pages (2026-11-15), 3 official links, 2 city FAQs; first-party proof: 1 completed job with before/after photos (date not recorded).",
     "verified": "2026-11-15",
     "official_site": {
       "label": "City of Black Jack",
@@ -3818,7 +3818,16 @@
       "lat": 38.79917,
       "lng": -90.26417
     },
-    "jobs": [],
+    "jobs": [
+      {
+        "date": "",
+        "service": "construction-debris-removal",
+        "summary": "Remodel debris pickup at a Black Jack home. We hauled an old countertop with its double sink, cabinet panels and trim, rolled sheet vinyl flooring and bagged debris off the carport and left it down to the bare concrete.",
+        "pairs": [
+          "black-jack-carport"
+        ]
+      }
+    ],
     "review_ids": [],
     "unique_faqs": [
       {
