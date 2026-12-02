@@ -72,6 +72,7 @@ export const pairTitles: Record<string, string> = {
   'garage-cleanout-1': "Packed garage cleanout",
   'drywall-demo-debris': "Drywall demo debris removal",
   'school-classroom': "School building cleanout",
+  'black-jack-carport': 'Remodel debris pickup in Black Jack',
 };
 
 export interface Faq { q: string; a: string }
