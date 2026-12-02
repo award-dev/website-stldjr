@@ -40,6 +40,18 @@
     X-Robots-Tag = "noindex"
     Referrer-Policy = "no-referrer"
 
+# Any www address goes straight to the main domain in one hop (http://www used to take two).
+[[redirects]]
+  from = "http://www.stlouishjr.com/*"
+  to = "https://stlouishjr.com/:splat"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://www.stlouishjr.com/*"
+  to = "https://stlouishjr.com/:splat"
+  status = 301
+  force = true
+
 # Service pages moved under /services/ in the rebuild
 [[redirects]]
   from = "/junk-removal/"
