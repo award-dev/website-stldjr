@@ -175,7 +175,7 @@ const graph = { '@context': 'https://schema.org', '@graph': [business, website, 
     <meta name="twitter:image" content={cardUrl} />
     <meta name="twitter:image:alt" content={cardAlt} />
     <script type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
-    <script is:inline>(function(){var d=document.documentElement;d.classList.add('js');try{if(sessionStorage.getItem('intro-seen')==='1')d.classList.add('intro-seen');}catch(e){}setTimeout(function(){d.classList.add('intro-seen');},9000);var skip=function(){var i=document.querySelector('.intro');if(i)i.classList.add('is-skipped');};document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.intro__skip'))skip();});document.addEventListener('keydown',function(e){if(e.key==='Escape')skip();});})();</script>
+    <script is:inline>(function(){var d=document.documentElement;d.classList.add('js');try{if(sessionStorage.getItem('intro-seen')==='1')d.classList.add('intro-seen');}catch(e){}setTimeout(function(){d.classList.add('intro-seen');},6000);var skip=function(){var i=document.querySelector('.intro');if(i)i.classList.add('is-skipped');};document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.intro__skip'))skip();});document.addEventListener('keydown',function(e){if(e.key==='Escape')skip();});})();</script>
     {analytics.provider === 'plausible' && analytics.plausibleDomain && (
       <script is:inline defer data-domain={analytics.plausibleDomain} src="https://plausible.io/js/script.tagged-events.js"></script>
     )}

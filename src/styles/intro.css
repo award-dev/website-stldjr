@@ -1,17 +1,17 @@
-/* Intro loader: a 5 s CSS timeline (4.25 s build + 0.75 s curtain lift) that starts at first paint.
+/* Intro loader: a 3 s CSS timeline (2.4 s build + 0.6 s curtain lift) that starts at first paint.
    Hidden unless JS is running and the intro has not been seen this visit. */
 .intro { display: none; }
 .js:not(.intro-seen) .intro { display: grid; }
-/* Scroll is locked only while the intro is up; adding .intro-seen (React, or the 9 s safety timer) releases it. */
+/* Scroll is locked only while the intro is up; adding .intro-seen (React, or the 6 s safety timer) releases it. */
 html.js:not(.intro-seen) { overflow: hidden; }
 
 .intro {
-  --build: 4.25s;
+  --build: 2.4s;
   --curtain: cubic-bezier(.76, 0, .24, 1);
   position: fixed; inset: 0; z-index: 1000; place-items: center; overflow: hidden;
   background: radial-gradient(120% 80% at 50% 40%, #16120f 0%, var(--color-bg) 60%);
   color: var(--color-fg);
-  animation: intro-lift .75s var(--curtain) var(--build) forwards;
+  animation: intro-lift .6s var(--curtain) var(--build) forwards;
 }
 .intro.is-skipped { animation: intro-lift-now .6s var(--curtain) forwards; }
 @keyframes intro-lift { to { transform: translateY(-100%); } }
@@ -37,7 +37,7 @@ html.js:not(.intro-seen) { overflow: hidden; }
   mask-image: radial-gradient(70% 60% at 50% 45%, #000 30%, transparent 80%);
   -webkit-mask-image: radial-gradient(70% 60% at 50% 45%, #000 30%, transparent 80%);
   will-change: transform, opacity;
-  animation: intro-grid 5s linear both;
+  animation: intro-grid 3s linear both;
 }
 @keyframes intro-grid { from { opacity: 0; transform: scale(1.06); } 20% { opacity: 1; } to { opacity: 1; transform: scale(1); } }
 
@@ -67,7 +67,7 @@ html.js:not(.intro-seen) { overflow: hidden; }
 .intro__logo {
   width: clamp(124px, 22vw, 180px); height: auto;
   filter: drop-shadow(0 18px 40px rgb(0 0 0 / .6)) drop-shadow(0 0 30px rgb(var(--accent-rgb) / .25));
-  animation: intro-logo-in .9s var(--ease-out-expo) .1s both, intro-float 3s ease-in-out 1s infinite alternate;
+  animation: intro-logo-in .6s var(--ease-out-expo) .05s both, intro-float 3s ease-in-out .7s infinite alternate;
 }
 @keyframes intro-logo-in { from { opacity: 0; transform: translateY(16px) scale(.88); } }
 @keyframes intro-float { to { transform: translateY(-6px); } }
@@ -78,12 +78,12 @@ html.js:not(.intro-seen) { overflow: hidden; }
   font-size: clamp(2.4rem, 1.3rem + 4.4vw, 4.6rem);
 }
 .intro__word { display: inline-block; overflow: hidden; padding: .06em 0 .12em; }
-.intro__word > span { display: inline-block; animation: intro-word 1s var(--ease-out-expo) both; }
+.intro__word > span { display: inline-block; animation: intro-word .7s var(--ease-out-expo) both; }
 @keyframes intro-word { from { transform: translateY(115%); } }
 .intro__word .is-accent {
   color: var(--color-accent-ink);
   background: linear-gradient(var(--color-accent), var(--color-accent)) 0 94% / 0 4px no-repeat;
-  animation: intro-word 1s var(--ease-out-expo) both, intro-underline 1.1s var(--ease-out-expo) 1.2s forwards;
+  animation: intro-word .7s var(--ease-out-expo) both, intro-underline .7s var(--ease-out-expo) .7s forwards;
 }
 @keyframes intro-underline { to { background-size: 100% 4px; } }
 
@@ -98,7 +98,7 @@ html.js:not(.intro-seen) { overflow: hidden; }
 .intro.is-skipped .intro__bar > span { animation: none; transform: scaleX(1); }
 
 .intro__meta { display: flex; justify-content: space-between; width: 100%; font-size: 14px; color: var(--color-muted); }
-.intro__stage { animation: intro-stage .5s var(--ease-out-expo); }
+.intro__stage { animation: intro-stage .3s var(--ease-out-expo); }
 @keyframes intro-stage { from { opacity: 0; transform: translateY(6px); } }
 @keyframes intro-fade-in { to { opacity: 1; } }
 .intro__pct { font-variant-numeric: tabular-nums; color: var(--color-fg); font-weight: 500; }
@@ -114,14 +114,13 @@ html.js:not(.intro-seen) { overflow: hidden; }
 .intro__skip:hover { background: rgb(255 255 255 / .12); color: #fff; }
 .intro__skip svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
-/* Dump truck (drawing: 'truck'). Every part runs on the same build clock (var(--build)), so the
-   keyframe percentages below are shares of the build: tilt from ~38%, peak ~55%, back down by ~80%. */
 /* Logo truck (drawing: 'truck'): the logo split into bed + base. The bed pivots on its rear bottom corner,
-   which sits at (18, 196) on the 816 x 437 artwork. Percentages are shares of the build time. */
+   which sits at (18, 196) on the 816 x 437 artwork. Percentages are shares of the 2.4 s build:
+   up 24-40% (0.38 s), hold to 46%, down by 62% (0.38 s), settled by 66%. */
 .intro__truck {
   position: relative; width: min(clamp(240px, 58vw, 440px), 62svh); aspect-ratio: 816 / 437;
   margin-top: min(8vw, 10svh, 72px); /* headroom for the tilted bed */
-  animation: intro-logo-in .9s var(--ease-out-expo) .1s both;
+  animation: intro-logo-in .5s var(--ease-out-expo) .05s both;
 }
 /* Shadow on each layer, not the wrapper: a filter on the wrapper would be re-rasterized on every frame of the tilt. */
 .intro__truck img { position: absolute; inset: 0; width: 100%; height: 100%; filter: drop-shadow(0 14px 28px rgb(0 0 0 / .55)); }
@@ -131,10 +130,10 @@ html.js:not(.intro-seen) { overflow: hidden; }
   animation: truck-tilt var(--build) cubic-bezier(.45, 0, .25, 1) both;
 }
 @keyframes truck-tilt {
-  0%, 34% { transform: rotate(0); }
-  52%, 60% { transform: rotate(-26deg); }
-  77% { transform: rotate(.8deg); }
-  81%, 100% { transform: rotate(0); }
+  0%, 24% { transform: rotate(0); }
+  40%, 46% { transform: rotate(-26deg); }
+  62% { transform: rotate(.8deg); }
+  66%, 100% { transform: rotate(0); }
 }
 
 @media (prefers-reduced-motion: reduce) {

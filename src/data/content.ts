@@ -19,13 +19,13 @@ export const content = {
     /** 'truck' tilts the logo truck's dump bed (scripts/intro-truck.mjs); 'house' draws a blueprint house behind the headline. */
     drawing: 'truck' as 'house' | 'truck' | 'none',
     words: ['Point', 'at', 'the', 'mess.'],
-    // Timed to the truck: the bed tilts up (34–52%), holds, and comes back down (60–81%).
+    // Timed to the truck: the bed tilts up (24–40%), holds, and comes back down (46–66%).
     stages: [
       [0, 'Backing up the truck'],
-      [0.2, 'Loading it up'],
-      [0.34, 'Dumping the load'],
-      [0.6, 'Lowering the bed'],
-      [0.84, 'Hauled away'],
+      [0.12, 'Loading it up'],
+      [0.24, 'Dumping the load'],
+      [0.46, 'Lowering the bed'],
+      [0.68, 'Hauled away'],
     ] as [number, string][],
   },
 
