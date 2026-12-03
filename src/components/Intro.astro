@@ -1,6 +1,6 @@
 ---
 /**
- * Five-second intro, shown once per visit (sessionStorage).
+ * Three-second intro, shown once per visit (sessionStorage).
  *
  * The whole timeline (logo truck, headline, progress bar, curtain lift) is CSS from the first paint (intro.css).
  * A small script adds the live percentage and stage label (read from the bar's own animation clock), the
@@ -15,7 +15,7 @@ interface Props {
   truck?: { bed: string; base: string };
 }
 const { logo, words, stages, drawing = 'house', truck } = Astro.props;
-const BUILD = 4.25;
+const BUILD = 2.4; // keep in step with --build in intro.css (2.4 s build + 0.6 s curtain = 3 s)
 
 // Blueprint house drawing: each line draws inside its own slice of the build time.
 const PLAN: { d: string; from: number; to: number; accent?: boolean; dim?: boolean }[] = [
@@ -56,7 +56,7 @@ const PLAN: { d: string; from: number; to: number; accent?: boolean; dim?: boole
     )}
     <p class="intro__title">
       {words.map((w, i) => (
-        <span class="intro__word"><span class={i === words.length - 1 ? 'is-accent' : undefined} style={`animation-delay:${(0.25 + i * 0.12).toFixed(2)}s`}>{w}</span></span>
+        <span class="intro__word"><span class={i === words.length - 1 ? 'is-accent' : undefined} style={`animation-delay:${(0.15 + i * 0.08).toFixed(2)}s`}>{w}</span></span>
       ))}
     </p>
     <div class="intro__bar" aria-hidden="true"><span data-intro-bar></span></div>
@@ -95,7 +95,7 @@ const PLAN: { d: string; from: number; to: number; accent?: boolean; dim?: boole
       });
       // Percentage and stage follow the bar's own CSS animation clock, so they match what is drawn.
       const stages: [number, string][] = JSON.parse(el.dataset.stages || '[]');
-      const build = Number(el.dataset.build) || 4.25;
+      const build = Number(el.dataset.build) || 2.4;
       const bar = el.querySelector<HTMLElement>('[data-intro-bar]');
       const pct = el.querySelector<HTMLElement>('[data-intro-pct]');
       let stageEl = el.querySelector<HTMLElement>('[data-intro-stage]');
