@@ -4,14 +4,14 @@
     {
       "id": "pricing",
       "q": "How does junk removal pricing work?",
-      "a": "By volume. The truck holds about {maxYards} cubic yards, and you pay for how much of it your stuff fills — from $181 for a quarter load to $725 for the whole truck. Just a few small items? That's our $125 minimum pickup. Heavy materials, Freon items and difficult access can add to it. We confirm the final number before we load anything.",
+      "a": "By volume. The truck holds about {maxYards} cubic yards, and you pay for how much of it your stuff fills — from $205 for a quarter load to $690 for the whole truck. Just a few small items? That's our $125 minimum pickup. Heavy materials, Freon items and difficult access can add to it. We confirm the final number before we load anything.",
       "confirmed": true,
       "home": true
     },
     {
       "id": "minimum",
       "q": "Is there a minimum charge?",
-      "a": "Yes, $125. That covers just a few small items, like a chair, a TV or a few bags or boxes. Anything more is priced by the load, starting at $181 for a quarter of the truck.",
+      "a": "Yes, $125. That covers just a few small items, like a chair, a TV or a few bags or boxes. Anything more is priced by the load, starting at $205 for a quarter of the truck.",
       "confirmed": true,
       "home": false
     },
