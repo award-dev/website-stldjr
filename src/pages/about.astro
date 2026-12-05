@@ -8,12 +8,13 @@ import { site, primaryAction, secondaryAction } from '../data/site';
 import { content } from '../data/content';
 import { business, pricing, hoursSummary } from '../lib/site';
 import portrait from '../assets/brand/aaron-family.jpg';
+// Aaron's own selfie with the truck (sent by him Dec 2026; photo metadata stripped).
+import ownerTruck from '../assets/brand/aaron-truck.jpg';
 import videoPoster from '../assets/brand/buyers-club-vendor-team.jpg';
 import locateFaithLogo from '../assets/brand/locatefaith-logo.svg';
 
 const a = content.about;
 const truck = projectFor('crew/truck.webp');
-const sweep = projectFor('cleanouts/sweep.webp');
 const t = business.trust;
 const facts = [
   t.foundedYear && ['In business since', String(t.foundedYear)],
@@ -79,7 +80,7 @@ const ext = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="cur
   <section class="section-tight" aria-labelledby="story-h">
     <div class="shell story">
       <div class="media story__photo" data-reveal>
-        <Image src={jobImage(sweep.file)} alt={sweep.alt} widths={fitWidths(jobImage(sweep.file), [480, 800, 1200])} quality={PHOTO_QUALITY} sizes="(min-width: 1024px) 520px, 100vw" />
+        <Image src={ownerTruck} alt="Selfie of owner Aaron Ward in front of the company’s white box truck with a black dump bed" widths={[480, 800, 1200]} quality={PHOTO_QUALITY} sizes="(min-width: 1024px) 520px, 100vw" style="object-position: center 30%" />
       </div>
       <div class="story__text">
         <h2 id="story-h" class="display-md" data-reveal>{a.story.title}</h2>
