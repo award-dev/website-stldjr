@@ -119,6 +119,12 @@
 .gal__wall > li { break-inside: avoid; margin-bottom: 12px; animation: gal-in .6s var(--ease-out-expo) both; }
 @media (min-width: 640px) { .gal__wall > li { margin-bottom: 16px; } }
 @keyframes gal-in { from { opacity: 0; transform: translateY(12px); } }
+/* Even grid (homepage): square tiles, two across on phones and five across from 900px, so ten photos make two tidy rows. */
+.gal__wall--grid { columns: auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+@media (min-width: 900px) { .gal__wall--grid { grid-template-columns: repeat(5, 1fr); gap: 16px; } }
+.gal__wall--grid > li { margin: 0; }
+.gal__wall--grid .gal__item { aspect-ratio: 1; }
+.gal__wall--grid .gal__item img { height: 100%; object-fit: cover; }
 .gal__item { position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: var(--radius-md); overflow: hidden; cursor: zoom-in; background: var(--color-card); }
 .gal__item img { width: 100%; height: auto; transition: transform 1s var(--ease-out-expo), filter .4s; }
 .gal__item:hover img { transform: scale(1.04); }

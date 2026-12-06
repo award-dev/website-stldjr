@@ -12,7 +12,7 @@ const { items, bento = true } = Astro.props;
       <li data-reveal style={`--d:${(i % 3) * 70}ms`}>
         <a href={`/services/${s.slug}/`} class="sc__card zoom">
           <div class="media sc__media">
-            <Image src={jobImage(p.file)} alt={p.alt} widths={fitWidths(jobImage(p.file), [480, 800, 1200, 1600])} quality={PHOTO_QUALITY} sizes={bento && i === 0 ? '(min-width: 1024px) 800px, (min-width: 640px) 50vw, 100vw' : '(min-width: 1024px) 560px, (min-width: 640px) 50vw, 100vw'} />
+            <Image src={jobImage(p.file)} alt={p.alt} widths={fitWidths(jobImage(p.file), [480, 800, 1200, 1600])} quality={PHOTO_QUALITY} sizes={bento && items.length === 4 ? '(min-width: 1024px) 640px, (min-width: 640px) 50vw, 100vw' : bento && i === 0 ? '(min-width: 1024px) 800px, (min-width: 640px) 50vw, 100vw' : '(min-width: 1024px) 560px, (min-width: 640px) 50vw, 100vw'} />
           </div>
           <div class="sc__shade" aria-hidden="true"></div>
           <div class="sc__body">
@@ -37,12 +37,9 @@ const { items, bento = true } = Astro.props;
     .sc--bento > li:nth-child(5) { grid-column: span 4; }
     .sc--bento > li:nth-child(6) { grid-column: span 4; }
     .sc:not(.sc--bento) { grid-template-columns: repeat(3, 1fr); }
-    /* Four services: a 7/5 then 5/7 zigzag instead of an orphaned last card */
-    .sc--bento:has(> li:nth-child(4):last-child) { grid-auto-rows: 340px; }
-    .sc--bento:has(> li:nth-child(4):last-child) > li:nth-child(1) { grid-column: span 7; grid-row: auto; }
-    .sc--bento:has(> li:nth-child(4):last-child) > li:nth-child(2) { grid-column: span 5; }
-    .sc--bento:has(> li:nth-child(4):last-child) > li:nth-child(3) { grid-column: span 5; }
-    .sc--bento:has(> li:nth-child(4):last-child) > li:nth-child(4) { grid-column: span 7; }
+    /* Four services: an even 2 x 2, every card the same size (the owner found the 7/5 zigzag messy) */
+    .sc--bento:has(> li:nth-child(4):last-child) { grid-template-columns: 1fr 1fr; grid-auto-rows: 380px; }
+    .sc--bento:has(> li:nth-child(4):last-child) > li { grid-column: auto; grid-row: auto; }
   }
   .sc > li { min-height: 340px; }
   @media (min-width: 1024px) { .sc--bento > li { min-height: 0; } }

@@ -7,10 +7,12 @@ interface Props {
   labels?: Record<string, string>;
   filters?: boolean;
   initial?: string;
+  /** Same-size square tiles in even rows instead of the masonry wall (the homepage). */
+  grid?: boolean;
 }
 
-/** Masonry photo wall with room filters and a keyboard-friendly lightbox. */
-export default function Gallery({ photos, labels = {}, filters = false, initial = 'all' }: Props) {
+/** Masonry photo wall (or an even grid) with room filters and a keyboard-friendly lightbox. */
+export default function Gallery({ photos, labels = {}, filters = false, initial = 'all', grid = false }: Props) {
   const [cat, setCat] = useState(initial);
   const [open, setOpen] = useState<number | null>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -60,7 +62,7 @@ export default function Gallery({ photos, labels = {}, filters = false, initial 
         </div>
       )}
       <p className="sr-only" aria-live="polite">{shown.length} photos shown</p>
-      <ul className="gal__wall">
+      <ul className={grid ? 'gal__wall gal__wall--grid' : 'gal__wall'}>
         {shown.map((ph, i) => (
           <li key={ph.id}>
             <button
@@ -69,7 +71,7 @@ export default function Gallery({ photos, labels = {}, filters = false, initial 
               onClick={(e) => { opener.current = e.currentTarget; setOpen(i); }}
               aria-label={`Enlarge photo: ${ph.alt}`}
             >
-              <img src={ph.thumb} srcSet={ph.srcset} sizes="(min-width: 1100px) 330px, (min-width: 640px) 33vw, 50vw" alt={ph.alt} width={ph.w} height={ph.h} loading="lazy" decoding="async" />
+              <img src={ph.thumb} srcSet={ph.srcset} sizes={grid ? '(min-width: 900px) 260px, 50vw' : '(min-width: 1100px) 330px, (min-width: 640px) 33vw, 50vw'} alt={ph.alt} width={ph.w} height={ph.h} loading="lazy" decoding="async" />
               {ph.before && <span className="gal__badge">Before</span>}
             </button>
           </li>
