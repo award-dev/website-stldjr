@@ -13,9 +13,9 @@ const homeFaqs: Faq[] = faqsFile.items.filter((f) => (f as { home?: boolean }).h
 const t = business.trust;
 
 export const content = {
-  /** Five-second intro loader (once per visit). The last word is accented. */
+  /** Five-second intro loader (once per visit). The last word is accented. Turned off: the site opens straight to the page. */
   intro: {
-    enabled: true,
+    enabled: false, // off since 2026-12-06 (owner asked); set to true to bring it back
     /** 'truck' tilts the logo truck's dump bed (scripts/intro-truck.mjs); 'house' draws a blueprint house behind the headline. */
     drawing: 'truck' as 'house' | 'truck' | 'none',
     words: ['Point', 'at', 'the', 'mess.'],
