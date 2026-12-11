@@ -1,0 +1,4 @@
+out/
+clips/*/
+clips/*.mp4
+clips/manifest.json
