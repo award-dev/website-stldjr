@@ -3,8 +3,12 @@ import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import { site } from '../data/site';
 import { content } from '../data/content';
-import { business, hoursSummary } from '../lib/site';
+import { business, hoursSummary, areas, booking } from '../lib/site';
 const pg = content.pages.contact;
+// Service-area summary, built from config/service-areas.json so it stays in step with the hub page.
+const andList = (xs: string[]) => (xs.length > 1 ? `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}` : xs[0] ?? '');
+const countyRegions = andList(areas.regions.filter((r) => r.id.startsWith('county-')).map((r) => r.name));
+const openHours = hoursSummary().filter((h) => h.hours !== 'Closed').map((h) => `${h.days}, ${h.hours}`).join('; ');
 const crumbs = [{ name: 'Home', href: '/' }, { name: 'Contact', href: '/contact/' }];
 const contactPage = { '@type': 'ContactPage', name: 'Contact', url: `${site.url}/contact/`, about: { '@id': `${site.url}/#business` } };
 const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>';
@@ -54,10 +58,35 @@ const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="n
       </a>
     </div>
   </section>
+
+  <section class="shell more" aria-label="Service area, quotes and how to reach us">
+    <div class="block" data-reveal>
+      <h2 class="display-md">What areas do you serve?</h2>
+      <p class="body">We do junk removal, cleanouts and demolition across St. Louis City, St. Louis County and St. Charles County. In the county that means {countyRegions}. Our home base is {site.city}, in North County.</p>
+      <p class="body">If you're just outside that area, call and ask. You can also <a href="/service-areas/">see every town we serve</a>.</p>
+    </div>
+    <div class="block" data-reveal style="--d:60ms">
+      <h2 class="display-md">What should I send for a quote?</h2>
+      <p class="body">Photos do most of the work. Send up to {booking.maxPhotos} pictures of the items or the area, along with the address and a short note on what's going. Mention stairs, long carries or tight spots, since those can add labor.</p>
+      <p class="body">For demolition, tell us what's coming down. Demo labor is quoted from your photos, and hauling the debris is priced by the load. Send the request and we'll get back to you with a price.<!-- TODO(seo): need response time --></p>
+      <p class="body">For plain junk removal you may not need a quote at all. The <a href="/pricing/">load prices on our pricing page</a> are your estimate, and we confirm the price before anything is loaded.</p>
+    </div>
+    <div class="block" data-reveal style="--d:120ms">
+      <h2 class="display-md">Where are you located?</h2>
+      {site.street && <p class="body">Our address is {site.street}, {site.city}, {site.region} {site.postalCode}.</p>}
+      <p class="body">Email us at <a href={`mailto:${site.email}`}>{site.email}</a> with questions or photos, or call or text <a href={site.phoneHref} data-track="phone_click" data-track-location="contact-body">{site.phone}</a>. Our hours are {openHours}.</p>
+    </div>
+  </section>
 </Base>
 
 <style>
-  .contact { display: grid; gap: 24px; padding-bottom: clamp(64px, 8vw, 120px); }
+  .contact { display: grid; gap: 24px; padding-bottom: clamp(40px, 5vw, 64px); }
+  .more { display: grid; gap: 32px; padding-bottom: clamp(64px, 8vw, 120px); }
+  @media (min-width: 1024px) { .more { grid-template-columns: repeat(3, 1fr); gap: 40px; } }
+  .block { display: grid; gap: 14px; align-content: start; }
+  .block .body { max-width: 66ch; }
+  .block h2 { font-size: clamp(1.4rem, 1.2rem + .6vw, 1.8rem); }
+  .block a { text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
   @media (min-width: 1024px) { .contact { grid-template-columns: 5fr 7fr; align-items: start; } }
   .details, .paths { display: grid; gap: 12px; }
   .card { display: grid; gap: 6px; padding: 26px 28px; border-radius: var(--radius-lg); background: var(--color-card); box-shadow: inset 0 0 0 1px var(--color-line); transition: background-color .3s, transform .45s var(--ease-out-expo); }

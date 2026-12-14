@@ -100,6 +100,19 @@
   from = "/gallery/"
   to = "/projects/"
   status = 301
+# Old WordPress page URLs (Netlify matches these with or without the trailing slash)
+[[redirects]]
+  from = "/about-us/"
+  to = "/about/"
+  status = 301
+[[redirects]]
+  from = "/faqs/"
+  to = "/faq/"
+  status = 301
+[[redirects]]
+  from = "/contact-us/"
+  to = "/contact/"
+  status = 301
 [[redirects]]
   from = "/thank-you/"
   to = "/"
