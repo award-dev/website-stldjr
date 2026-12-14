@@ -1,5 +1,5 @@
 ---
-title: "Replacing an Appliance This Holiday Season? Read This"
+title: "Replacing an Appliance This Holiday Season"
 description: "New fridge, washer or stove on the way? How to prep the old one, move it without scratching floors, and get it hauled away in the St. Louis area."
 date: 2026-12-01
 cover: ../../assets/blog/holiday-appliance-swap-old-fridge/holiday-appliance-swap-old-fridge-1.jpg

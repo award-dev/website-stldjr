@@ -1,5 +1,5 @@
 ---
-title: "Old Couch Out, New One In: Holiday Furniture Removal Tips"
+title: "New Couch? Holiday Furniture Removal Tips"
 description: "New couch, bed or dining set arriving for the holidays? How to get rid of the old one in St. Louis: curbside rules, donating and when to call a hauler."
 date: 2026-11-27
 cover: ../../assets/blog/holiday-furniture-removal-tips/holiday-furniture-removal-tips-1.jpg

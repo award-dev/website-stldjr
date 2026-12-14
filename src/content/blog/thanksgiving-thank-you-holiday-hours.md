@@ -1,5 +1,5 @@
 ---
-title: "Thank You, St. Louis: Our Thanksgiving Week Hours"
+title: "Thank You, St. Louis: Thanksgiving Hours"
 description: "A Thanksgiving thank-you from Aaron at STL Demolition & Junk Removal, plus our holiday hours and how to book a pickup before we close Nov. 26 and 27."
 date: 2026-11-17
 cover: ../../assets/blog/thanksgiving-thank-you-holiday-hours/thanksgiving-thank-you-holiday-hours-1.jpg
