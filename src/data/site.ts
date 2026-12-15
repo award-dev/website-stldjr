@@ -73,13 +73,13 @@ export const pairTitles: Record<string, string> = {
   'drywall-demo-debris': "Drywall demo debris removal",
   'school-classroom': "School building cleanout",
   'black-jack-carport': 'Remodel debris pickup in Black Jack',
-  'house-cleanout-kitchen': 'Whole-house cleanout: kitchen',
-  'house-cleanout-bedroom': 'Whole-house cleanout: bedroom',
-  'house-cleanout-second-bedroom': 'Whole-house cleanout: second bedroom',
-  'house-cleanout-basement-bedroom': 'Whole-house cleanout: basement bedroom',
-  'house-cleanout-basement-room': 'Whole-house cleanout: basement room',
-  'house-cleanout-basement-family-room': 'Whole-house cleanout: basement family room',
-  'house-cleanout-basement-workshop': 'Whole-house cleanout: unfinished basement',
+  'house-cleanout-kitchen': 'Webster Groves cleanout: kitchen',
+  'house-cleanout-bedroom': 'Webster Groves cleanout: bedroom',
+  'house-cleanout-second-bedroom': 'Webster Groves cleanout: second bedroom',
+  'house-cleanout-basement-bedroom': 'Webster Groves cleanout: basement bedroom',
+  'house-cleanout-basement-room': 'Webster Groves cleanout: basement room',
+  'house-cleanout-basement-family-room': 'Webster Groves cleanout: basement family room',
+  'house-cleanout-basement-workshop': 'Webster Groves cleanout: unfinished basement',
 };
 
 export interface Faq { q: string; a: string }
