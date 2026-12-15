@@ -2,7 +2,7 @@
 /**
  * Body copy for a demolition sub-page. Tokens are filled from config, never typed into the copy:
  *   {minimum} {quarter} {half} {threeQuarter} {full} {maxYards} {heavy} {freon} {access} {minimumRule}
- *   {notAccepted} {confirm} {demoLabor} {examplesNote} {insured}
+ *   {notAccepted} {confirm} {demoLabor} {examplesNote} {insured} {city}
  *   {fit:<load id>:<words>} -> the matching load example from config/pricing.json ("minimum" included), or nothing.
  * Links are written [text](/path/).
  */
@@ -28,6 +28,7 @@ const tokens: Record<string, string> = {
   confirm: cond(/confirm the final price/i),
   demoLabor: cond(/demolition labor/i),
   examplesNote: pricing.examplesNote,
+  city: business.address.city,
   insured: business.trust.insured ? `licensed and insured${business.trust.insuranceDetails ? ` with a ${business.trust.insuranceDetails}` : ''}` : 'licensed',
 };
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');

@@ -264,7 +264,7 @@
       "suggestedLoad": "three-quarter",
       "name": "Construction Debris Removal",
       "navLabel": "Construction debris",
-      "metaDescription": "Construction debris removal in St. Louis. Drywall, lumber, cabinets, flooring and remodel waste hauled off, no dumpster in the driveway. Book online.",
+      "metaDescription": "Construction and demolition debris removal in St. Louis: drywall, lumber, tile, concrete and remodel waste hauled off by the load. No dumpster needed.",
       "eyebrow": "Construction debris · St. Louis",
       "headline": "No dumpster in the driveway for two weeks.",
       "intro": "For homeowners mid-remodel and contractors between phases. We show up, load the pile, and take it — no permit for a dumpster on the street, no waiting for a swap.",
@@ -272,6 +272,10 @@
         {
           "name": "Construction debris removal",
           "text": "Drywall, lumber, trim, doors, windows, cabinets and packaging."
+        },
+        {
+          "name": "Demolition debris hauling",
+          "text": "Debris from a tear-out you or another crew did: drywall, lumber, tile, concrete and brick, loaded and hauled."
         },
         {
           "name": "Construction cleanup",

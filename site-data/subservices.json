@@ -203,12 +203,14 @@
     "intro": "We break up concrete and haul it away. Patios, slabs, steps and driveways get broken out on site and the pieces leave on our truck in the same job, along with any concrete that's already loose. We work across St. Louis City, St. Louis County and St. Charles County.",
     "jobMatch": "",
     "faqIds": [
-      "construction-debris"
+      "construction-debris",
+      "heavy-materials"
     ],
     "related": [
       "porch-demolition",
       "garage-demolition",
-      "pool-demolition"
+      "pool-demolition",
+      "demolition-debris-hauling"
     ],
     "sections": [
       {
@@ -232,6 +234,14 @@
         "h2": "What to send for a concrete quote",
         "body": [
           "Photos of the whole slab from a couple of angles, and a rough size if you have a tape measure handy. Tell us how close the truck can get. Point out anything that has to stay, like a drain or a fence post. A slab often sits under a [garage](/services/demolition/garage-demolition/) or a [deck](/services/demolition/deck-demolition/), and one crew can take out both."
+        ]
+      },
+      {
+        "id": "near",
+        "h2": "Concrete removal near you",
+        "body": [
+          "We break out and haul concrete across St. Louis City, St. Louis County and St. Charles County, from our home base in {city}. See [every city and ZIP code we serve](/service-areas/).",
+          "Concrete already broken up by you or another crew? That's [demolition debris hauling](/services/construction-debris-removal/demolition-debris-hauling/), priced by the load."
         ]
       }
     ],
@@ -1141,10 +1151,56 @@
         ]
       }
     ],
+    "load": "half"
+  },
+  {
+    "parent": "junk-removal",
+    "slug": "commercial-junk-removal",
+    "scopeItem": "Commercial junk removal",
+    "name": "Commercial Junk Removal",
+    "short": "Offices, retail, rentals and warehouses, scheduled around your hours.",
+    "serviceType": "Commercial junk removal",
+    "h1": "Commercial junk removal in St. Louis, MO",
+    "metaTitle": "Commercial Junk Removal in St. Louis, MO",
+    "metaDescription": "Commercial junk removal in St. Louis for offices, retail, rentals and warehouses. Scheduled around your hours and priced by the load. Book online.",
+    "intro": "We haul junk out of offices, retail spaces, rental properties and warehouses across St. Louis City, St. Louis County and St. Charles County. We schedule around your hours, and the job is priced by the load, the same as a house.",
+    "jobMatch": "",
+    "faqIds": [
+      "pricing",
+      "more-than-expected"
+    ],
+    "related": [
+      "office-junk-removal",
+      "commercial-cleanout",
+      "commercial-interior-demolition"
+    ],
+    "sections": [
+      {
+        "id": "what",
+        "h2": "Offices, retail, rentals and warehouses",
+        "body": [
+          "Furniture, fixtures, shelving, boxes and old equipment, from any floor and any corner of the building. We carry it out, load it and haul it off.",
+          "Desks, cubicles and filing cabinets? See [office junk removal](/services/junk-removal/office-junk-removal/). A tenant moved out and left the place full? See [rental turnover cleanouts](/services/cleanouts/rental-turnover-cleanout/). {notAccepted}"
+        ]
+      },
+      {
+        "id": "cost",
+        "h2": "How much does commercial junk removal cost?",
+        "body": [
+          "Commercial jobs are priced the way every job here is: by the space the junk takes up in our {maxYards}-yard truck. That runs from {quarter} for a quarter load to {full} for a full one. A building with more than a truck's worth gets a price per load, and you hear the total before anything moves."
+        ]
+      },
+      {
+        "id": "schedule",
+        "h2": "Working around your business",
+        "body": [
+          "Tell us the hours we can work, the loading rules, parking and any elevator. We're {insured}, which property managers usually ask about.",
+          "Clearing a whole space for the next tenant? See [commercial cleanouts](/services/cleanouts/commercial-cleanout/). Taking an office or store back to the studs? We do [commercial interior demolition](/services/demolition/commercial-interior-demolition/) and haul the debris in the same job. Contractors can set up [recurring job-site pickups](/services/construction-debris-removal/)."
+        ]
+      }
+    ],
     "load": "half",
-    "aliases": [
-      "Commercial junk removal"
-    ]
+    "featured": true
   },
   {
     "parent": "cleanouts",
@@ -2309,5 +2365,58 @@
         ]
       }
     ]
+  },
+  {
+    "parent": "construction-debris-removal",
+    "slug": "demolition-debris-hauling",
+    "scopeItem": "Demolition debris hauling",
+    "name": "Demolition Debris Hauling",
+    "short": "Debris from a tear-out you or another crew did, loaded and hauled.",
+    "serviceType": "Demolition debris hauling",
+    "h1": "Demolition debris hauling in St. Louis, MO",
+    "metaTitle": "Demolition Debris Hauling in St. Louis, MO",
+    "metaDescription": "Demolition debris hauling in St. Louis: drywall, lumber, tile, concrete and brick from a tear-out, loaded and hauled by the load. No dumpster needed.",
+    "intro": "We haul demolition debris. If you or another crew did the tear-out, we load the drywall, lumber, cabinets, tile, concrete and brick and take it away, priced by how much of the truck it fills. No dumpster in the driveway and no permit for one on the street.",
+    "jobServices": [
+      "construction-debris-removal",
+      "demolition"
+    ],
+    "jobMatch": "debris",
+    "faqIds": [
+      "construction-debris",
+      "heavy-materials"
+    ],
+    "related": [
+      "concrete-removal",
+      "drywall-removal",
+      "whole-house-gut"
+    ],
+    "sections": [
+      {
+        "id": "what",
+        "h2": "What we haul from a tear-out",
+        "body": [
+          "Drywall and lumber, old cabinets and counters, flooring, fixtures, broken-out tile with its mortar, and heavy material like concrete, brick and shingles. Mention the heavy stuff when you book so we bring the right setup.",
+          "We carry it from wherever it came out, load the truck and sweep up before we leave."
+        ]
+      },
+      {
+        "id": "cost",
+        "h2": "How much does demolition debris hauling cost?",
+        "body": [
+          "By the load: {quarter} for a quarter of the truck up to {full} for the full {maxYards}-yard truck. {heavy}",
+          "{confirm}"
+        ]
+      },
+      {
+        "id": "both",
+        "h2": "Need the demolition done too?",
+        "body": [
+          "We do both halves. If the tear-out isn't done yet, our crew can [do the demolition](/services/demolition/) and haul the debris in the same visit, on one bill.",
+          "Contractors with more than one site can call to set up [recurring job-site pickups](/services/construction-debris-removal/)."
+        ]
+      }
+    ],
+    "load": "half"
   }
 ]

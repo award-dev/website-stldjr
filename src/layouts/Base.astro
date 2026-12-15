@@ -66,7 +66,13 @@ const {
 } = Astro.props;
 const showIntro = content.intro.enabled && intro;
 
-const fullTitle = `${title ?? content.home.title} | ${site.shortName}`;
+// The full business name ("STL Demolition & Junk Removal") when the title still fits in about 60 characters, so
+// searches for the name ("stl junk removal", "demolition and junk removal") match; the short name when it doesn't.
+// The home page title is written whole in content.home.title.
+const TITLE_MAX = 60;
+const fullTitle = title === undefined
+  ? content.home.title
+  : `${title} | ${site.name}`.length <= TITLE_MAX ? `${title} | ${site.name}` : `${title} | ${site.shortName}`;
 const canonical = new URL(Astro.url.pathname, site.url).href;
 // Business image for structured data: the page's photo if given, else the share card.
 const og = ogImage ? await getImage({ src: jobImage(ogImage), width: 1200, height: 630, fit: 'cover', format: 'jpg', quality: 80 }) : null;

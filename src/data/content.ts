@@ -30,7 +30,8 @@ export const content = {
   },
 
   home: {
-    title: 'Junk Removal & Demolition in St. Louis, MO',
+    /** The whole <title> (no brand appended): the business name, then the main search. */
+    title: `${business.name}: Junk Removal St. Louis, MO`,
     description: `St. Louis junk removal, demolition and cleanouts from a ${business.address.city}-based crew, priced by the load. See what each truck size costs and book online.`,
     areaLine: 'St. Louis City, St. Louis County & St. Charles County',
     kicker: 'Junk removal & demolition in St. Louis, MO',
@@ -119,7 +120,7 @@ export const content = {
     link?: { label: string; href: string }; onHome: boolean; onAbout: boolean;
   },
 
-  /** Hub page copy. Titles get " | <short name>" appended. */
+  /** Hub page copy. Titles get " | <business name>" appended (the short name when the full one won't fit). */
   pages: {
     services: {
       title: 'Junk Removal & Demolition Services',

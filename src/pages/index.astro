@@ -17,6 +17,7 @@ import { content } from '../data/content';
 import { pricing, minimum, loads, faqSchema } from '../lib/site';
 import { googleReviews } from '../lib/reviews';
 import { featuredSubs, subPath } from '../data/subservices';
+import { placeHref } from '../lib/locations';
 
 const h = content.home;
 const wall = await galleryPhotos(h.wall.map(projectFor));
@@ -29,6 +30,8 @@ const googleLine = g?.rating && g.count ? `${g.rating.toFixed(1)} stars on Googl
 const trust = [googleLine, site.credentials, h.areaLine].filter(Boolean).join(' · ');
 const fromPrice = loads[0]?.priceLine.amount;
 const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>';
+// The city page for our home base (business.json address), linked from "Where we work" with the words people search.
+const homeBase = placeHref(site.city);
 ---
 <Base description={h.description} ogImage={h.heroPhoto} schema={h.faqs.length ? [faqSchema(h.faqs)] : []}>
   <section class="hero" aria-labelledby="hero-h">
@@ -78,8 +81,8 @@ const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="n
     <div class="shell">
       <div class="head-row">
         <div class="head" data-reveal>
-          <h2 id="svc-h" class="display-lg">Two trades. One truck.</h2>
-          <p class="lead">Hauling and demolition from one crew, so a tear-out and its debris leave in the same visit.</p>
+          <h2 id="svc-h" class="display-lg">Junk removal &amp; demolition in St. Louis</h2>
+          <p class="lead">Two trades, one truck. Junk removal, cleanouts, demolition and debris hauling from one crew, so a tear-out and its debris leave in the same visit. Homes and businesses, priced by the load.</p>
         </div>
         <a href="/services/" class="link-arrow" data-reveal>All services<Fragment set:html={arrow} /></a>
       </div>
@@ -184,7 +187,10 @@ const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="n
       <div class="head-row">
         <div class="head" data-reveal>
           <h2 id="area-h" class="display-lg">Where we work</h2>
-          <p class="lead">St. Louis City, St. Louis County and St. Charles County. If you're near a place on this list, we can get to you.</p>
+          <p class="lead">
+            St. Louis City, St. Louis County and St. Charles County. If you're near a place on this list, we can get to you.
+            {homeBase && <> Our home base is {site.city}: see <a class="link-u accent" href={homeBase}>junk removal in {site.city}</a>.</>}
+          </p>
         </div>
         <a href="/service-areas/" class="link-arrow" data-reveal>Every area we serve<Fragment set:html={arrow} /></a>
       </div>
