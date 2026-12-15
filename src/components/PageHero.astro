@@ -17,11 +17,16 @@ interface Props {
   longTitle?: boolean;
   /** A short label above the title (e.g. the slogan on demolition pages). */
   eyebrow?: string;
-  /** Job photo path (relative to src/assets/jobs) shown full-bleed behind the hero copy, under a dark wash. */
+  /**
+   * Job photo path (relative to src/assets/jobs) shown full-bleed behind the hero copy, under a dark wash.
+   * Without one, a hero with no framed photo gets the truck (DEFAULT_BACKGROUND), so no header is a bare grid.
+   */
   background?: string;
 }
+const DEFAULT_BACKGROUND = 'crew/truck.webp';
 const { title, lead, crumbs, photo, image, imageAlt = '', imagePosition = 'center', longTitle = false, eyebrow, background } = Astro.props;
-const bgP = background ? projectFor(background) : null;
+const bgPath = background ?? (photo || image ? undefined : DEFAULT_BACKGROUND);
+const bgP = bgPath ? projectFor(bgPath) : null;
 const bgMeta = bgP ? jobImage(bgP.file) : null;
 const p = photo ? projectFor(photo) : null;
 const meta = image ?? (p ? jobImage(p.file) : null);
@@ -29,7 +34,7 @@ const alt = image ? imageAlt : p?.alt ?? '';
 // The backdrop is intentionally blurred, so a small copy is enough; the framed photo stays sharp at real size.
 const backdrop = meta ? await getImage({ src: meta, width: 480, format: 'webp', quality: 60 }) : null;
 ---
-<section class:list={['ph', meta && 'ph--photo', bgMeta && 'ph--bg']}>
+<section class:list={['pagehero', meta && 'ph--photo', bgMeta && 'ph--bg']}>
   {bgMeta && (
     <div class="ph__bg">
       <Image src={bgMeta} alt={bgP!.alt} widths={fitWidths(bgMeta, [960, 1440, 2000])} quality={PHOTO_QUALITY} sizes="100vw" loading="eager" fetchpriority="high" />
@@ -58,8 +63,9 @@ const backdrop = meta ? await getImage({ src: meta, width: 480, format: 'webp', 
   </div>
 </section>
 <style>
-  .ph { position: relative; isolation: isolate; overflow: hidden; padding: calc(var(--nav-h) + clamp(48px, 8vw, 112px)) 0 clamp(56px, 7vw, 96px); }
-  .ph__ambient { position: absolute; inset: -80px; z-index: -1; background-size: cover; background-position: center; filter: blur(70px) saturate(1.2); opacity: .35; transform: scale(1.1); }
+  /* Not ".ph": legacy.css styles .ph as a grid photo placeholder. */
+  .pagehero { position: relative; isolation: isolate; overflow: hidden; padding: calc(var(--nav-h) + clamp(48px, 8vw, 112px)) 0 clamp(56px, 7vw, 96px); }
+  .ph__ambient { position: absolute; inset: -80px; z-index: -1; background-size: cover; background-position: center; filter: blur(44px) saturate(1.15); opacity: .55; transform: scale(1.1); }
   .ph__ambient::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 40%, var(--color-bg) 92%); }
   .ph--bg { background: var(--color-bg); }
   .ph__bg { position: absolute; inset: 0; z-index: -1; }
