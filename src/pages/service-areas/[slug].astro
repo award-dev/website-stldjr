@@ -70,6 +70,7 @@ const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="n
 <Base title={title} description={description} breadcrumbs={crumbs} schema={schema}>
   <PageHero
     title={`Junk Removal & Demolition in ${place}`}
+    background={l.jobs.flatMap((j) => j.photos ?? [])[0]}
     lead={`Junk hauling, cleanouts and tear-outs in ${where}${hoods.length ? `, from ${hoods.join(' to ')}` : ''}${l.zips.length ? ` (${l.zips.join(', ')})` : ''}. Priced by the load from ${minimum?.priceLine.amount}, with the price confirmed before anything is loaded${insured ? ', by a licensed and insured crew' : ''}${homeBase ? `${insured ? '' : ', by a crew'} based right here in ${l.name}` : ''}.`}
     crumbs={crumbs}
   >

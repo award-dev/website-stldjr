@@ -43,6 +43,7 @@
     "/services/demolition/hot-tub-removal/",
     "/services/junk-removal/furniture-removal/",
     "/services/junk-removal/appliance-removal/",
+    "/services/junk-removal/commercial-junk-removal/",
     "/services/cleanouts/garage-cleanout/",
     "/services/cleanouts/estate-cleanout/",
     "/contact/",
@@ -76,6 +77,7 @@
     "/services/junk-removal/playset-removal/",
     "/services/junk-removal/above-ground-pool-removal/",
     "/services/junk-removal/office-junk-removal/",
+    "/services/junk-removal/commercial-junk-removal/",
     "/contact/",
     "/book/"
   ],
@@ -84,6 +86,7 @@
     "/services/demolition/",
     "/services/construction-debris-removal/",
     "/service-areas/maryland-heights/",
+    "/service-areas/webster-groves/",
     "/service-areas/manchester/",
     "/service-areas/",
     "/services/cleanouts/garage-cleanout/",
@@ -145,6 +148,7 @@
     "/service-areas/hazelwood/",
     "/service-areas/black-jack/",
     "/service-areas/",
+    "/services/construction-debris-removal/demolition-debris-hauling/",
     "/contact/",
     "/book/"
   ],
@@ -671,7 +675,7 @@
     "/services/demolition/cabinet-removal/",
     "/services/demolition/bathroom-demolition/",
     "/services/demolition/flooring-removal/",
-    "/services/demolition/refrigerator-removal/",
+    "/services/junk-removal/refrigerator-removal/",
     "/service-areas/brentwood/",
     "/pricing/",
     "/contact/",
@@ -693,9 +697,9 @@
   "/services/demolition/commercial-interior-demolition/": [
     "/services/demolition/",
     "/services/demolition/interior-demolition/",
-    "/services/demolition/commercial-cleanout/",
+    "/services/cleanouts/commercial-cleanout/",
     "/services/demolition/concrete-removal/",
-    "/services/demolition/office-junk-removal/",
+    "/services/junk-removal/office-junk-removal/",
     "/pricing/",
     "/contact/",
     "/book/"
@@ -705,6 +709,7 @@
     "/services/demolition/porch-demolition/",
     "/services/demolition/garage-demolition/",
     "/services/demolition/pool-demolition/",
+    "/services/construction-debris-removal/demolition-debris-hauling/",
     "/pricing/",
     "/contact/",
     "/book/"
@@ -825,7 +830,7 @@
   ],
   "/services/junk-removal/carpet-removal/": [
     "/services/junk-removal/",
-    "/services/junk-removal/flooring-removal/",
+    "/services/demolition/flooring-removal/",
     "/services/junk-removal/furniture-removal/",
     "/service-areas/ofallon/",
     "/pricing/",
@@ -834,7 +839,7 @@
   ],
   "/services/junk-removal/yard-waste-removal/": [
     "/services/junk-removal/",
-    "/services/junk-removal/fence-removal/",
+    "/services/demolition/fence-removal/",
     "/services/junk-removal/playset-removal/",
     "/service-areas/cottleville/",
     "/pricing/",
@@ -860,7 +865,7 @@
   ],
   "/services/junk-removal/above-ground-pool-removal/": [
     "/services/junk-removal/",
-    "/services/junk-removal/pool-demolition/",
+    "/services/demolition/pool-demolition/",
     "/services/junk-removal/trampoline-removal/",
     "/services/junk-removal/playset-removal/",
     "/pricing/",
@@ -869,9 +874,19 @@
   ],
   "/services/junk-removal/office-junk-removal/": [
     "/services/junk-removal/",
-    "/services/junk-removal/commercial-cleanout/",
+    "/services/cleanouts/commercial-cleanout/",
     "/services/junk-removal/tv-electronics-removal/",
     "/services/junk-removal/furniture-removal/",
+    "/services/junk-removal/commercial-junk-removal/",
+    "/pricing/",
+    "/contact/",
+    "/book/"
+  ],
+  "/services/junk-removal/commercial-junk-removal/": [
+    "/services/junk-removal/",
+    "/services/junk-removal/office-junk-removal/",
+    "/services/cleanouts/commercial-cleanout/",
+    "/services/demolition/commercial-interior-demolition/",
     "/pricing/",
     "/contact/",
     "/book/"
@@ -890,8 +905,9 @@
   "/services/cleanouts/basement-cleanout/": [
     "/services/cleanouts/",
     "/services/cleanouts/garage-cleanout/",
-    "/services/cleanouts/basement-tear-out/",
+    "/services/demolition/basement-tear-out/",
     "/services/cleanouts/estate-cleanout/",
+    "/service-areas/webster-groves/",
     "/pricing/",
     "/contact/",
     "/book/"
@@ -902,6 +918,7 @@
     "/services/cleanouts/basement-cleanout/",
     "/services/cleanouts/garage-cleanout/",
     "/services/cleanouts/attic-cleanout/",
+    "/service-areas/webster-groves/",
     "/pricing/",
     "/contact/",
     "/book/"
@@ -960,8 +977,8 @@
   ],
   "/services/cleanouts/commercial-cleanout/": [
     "/services/cleanouts/",
-    "/services/cleanouts/office-junk-removal/",
-    "/services/cleanouts/commercial-interior-demolition/",
+    "/services/junk-removal/office-junk-removal/",
+    "/services/demolition/commercial-interior-demolition/",
     "/pricing/",
     "/contact/",
     "/book/"
@@ -972,15 +989,17 @@
     "/services/demolition/ceiling-removal/",
     "/services/demolition/interior-demolition/",
     "/services/demolition/fireplace-chimney-removal/",
+    "/services/construction-debris-removal/demolition-debris-hauling/",
     "/pricing/",
     "/contact/",
     "/book/"
   ],
   "/services/demolition/flooring-removal/": [
     "/services/demolition/",
-    "/services/demolition/carpet-removal/",
+    "/services/junk-removal/carpet-removal/",
     "/services/demolition/kitchen-demolition/",
     "/services/demolition/bathroom-demolition/",
+    "/service-areas/ofallon/",
     "/pricing/",
     "/contact/",
     "/book/"
@@ -1007,7 +1026,7 @@
   ],
   "/services/demolition/basement-tear-out/": [
     "/services/demolition/",
-    "/services/demolition/basement-cleanout/",
+    "/services/cleanouts/basement-cleanout/",
     "/services/demolition/fire-water-damage-tear-out/",
     "/services/demolition/flooring-removal/",
     "/pricing/",
@@ -1028,6 +1047,7 @@
     "/services/demolition/interior-demolition/",
     "/services/demolition/house-demolition/",
     "/services/demolition/drywall-removal/",
+    "/services/construction-debris-removal/demolition-debris-hauling/",
     "/pricing/",
     "/contact/",
     "/book/"
@@ -1036,7 +1056,7 @@
     "/services/demolition/",
     "/services/demolition/kitchen-demolition/",
     "/services/demolition/bathroom-demolition/",
-    "/services/demolition/refrigerator-removal/",
+    "/services/junk-removal/refrigerator-removal/",
     "/pricing/",
     "/contact/",
     "/book/"
@@ -1070,14 +1090,15 @@
     "/services/demolition/",
     "/services/demolition/shed-demolition/",
     "/services/demolition/deck-demolition/",
-    "/services/demolition/yard-waste-removal/",
+    "/services/junk-removal/yard-waste-removal/",
+    "/service-areas/cottleville/",
     "/pricing/",
     "/contact/",
     "/book/"
   ],
   "/services/demolition/pool-demolition/": [
     "/services/demolition/",
-    "/services/demolition/above-ground-pool-removal/",
+    "/services/junk-removal/above-ground-pool-removal/",
     "/services/demolition/concrete-removal/",
     "/services/demolition/deck-demolition/",
     "/pricing/",
@@ -1088,6 +1109,19 @@
     "/services/demolition/",
     "/services/demolition/house-demolition/",
     "/services/demolition/shed-demolition/",
+    "/pricing/",
+    "/contact/",
+    "/book/"
+  ],
+  "/services/construction-debris-removal/demolition-debris-hauling/": [
+    "/services/construction-debris-removal/",
+    "/services/demolition/concrete-removal/",
+    "/services/demolition/drywall-removal/",
+    "/services/demolition/whole-house-gut/",
+    "/service-areas/ballwin/",
+    "/service-areas/hazelwood/",
+    "/service-areas/south-county/",
+    "/service-areas/black-jack/",
     "/pricing/",
     "/contact/",
     "/book/"

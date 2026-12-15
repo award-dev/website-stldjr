@@ -44,7 +44,7 @@ const faq = (id: string): Faq => {
 const extra: Record<string, Pick<Service, 'slug' | 'category' | 'label' | 'noun' | 'h1' | 'metaTitle' | 'short' | 'cover'> & { pair?: string }> = {
   'junk-removal': {
     slug: 'junk-removal', category: 'junk-removal', label: 'Junk removal', noun: 'Junk removal',
-    h1: 'Junk removal in St. Louis, MO', metaTitle: 'Junk Removal in St. Louis, MO, by the Load',
+    h1: 'Junk removal services in St. Louis, MO', metaTitle: 'Junk Removal Services in St. Louis, MO',
     short: 'Furniture, appliances, hot tubs and household or business junk.', cover: 'junk-removal/couch-carry.webp',
   },
   cleanouts: {
@@ -54,7 +54,7 @@ const extra: Record<string, Pick<Service, 'slug' | 'category' | 'label' | 'noun'
   },
   demolition: {
     slug: 'demolition', category: 'demolition', label: 'Demolition', noun: 'Demolition',
-    h1: 'Demolition in St. Louis, MO', metaTitle: 'Demolition Contractor in St. Louis, MO',
+    h1: 'Demolition contractor in St. Louis, MO', metaTitle: 'Demolition Contractor in St. Louis, MO',
     short: 'Interior guts, kitchens, baths, decks and sheds, torn out and hauled.', cover: 'demolition/kitchen-gut.webp', pair: 'webster-groves-bathroom',
   },
   'construction-debris': {

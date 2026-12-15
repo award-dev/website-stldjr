@@ -41,11 +41,14 @@ for (const gp of groupPages) add(gp, ...groups.map(servicePath), hub, "/pricing/
 //    matching recorded job, and pricing.
 const subs = read("site-data/subservices.json");
 const subPath = (s) => `/services/${s.parent}/${s.slug}/`;
+// A related page can sit under another parent (concrete removal under demolition, linked from debris hauling).
+const bySlug = new Map(subs.map((x) => [x.slug, x]));
 for (const s of subs) {
   const re = s.jobMatch ? new RegExp(s.jobMatch, "i") : null;
-  const withJobs = re ? locations.filter((l) => l.tier !== "mention" && (l.jobs || []).some((j) => j.service === s.parent && re.test(j.summary))) : [];
+  const jobServices = s.jobServices ?? [s.parent];
+  const withJobs = re ? locations.filter((l) => l.tier !== "mention" && (l.jobs || []).some((j) => jobServices.includes(j.service) && re.test(j.summary))) : [];
   add(`/services/${s.parent}/`, subPath(s));
-  add(subPath(s), `/services/${s.parent}/`, ...s.related.map((r) => `/services/${s.parent}/${r}/`), ...withJobs.map((l) => (l.tier === "group" ? `/service-areas/${l.group}/` : cityPath(l))), "/pricing/");
+  add(subPath(s), `/services/${s.parent}/`, ...s.related.map((r) => (bySlug.has(r) ? subPath(bySlug.get(r)) : `/services/${s.parent}/${r}/`)), ...withJobs.map((l) => (l.tier === "group" ? `/service-areas/${l.group}/` : cityPath(l))), "/pricing/");
 }
 // 6. Every page links to Contact and booking (header/footer), plus click-to-call.
 for (const k of Object.keys(map)) add(k, ...always);

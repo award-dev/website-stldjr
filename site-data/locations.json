@@ -808,7 +808,7 @@
     "county": "St. Louis County",
     "kind": "city",
     "tier": "page",
-    "why_a_page": "11 verified local facts from official sources, 3 official link(s); first-party proof: 1 completed job with before/after photos",
+    "why_a_page": "11 verified local facts from official sources, 3 official link(s); first-party proof: 2 completed jobs with before/after photos",
     "verified": "2026-11-10",
     "official_site": {
       "label": "City of Webster Groves",
@@ -887,6 +887,17 @@
         "pairs": [
           "webster-groves-bathroom",
           "webster-groves-shower"
+        ]
+      },
+      {
+        "date": "",
+        "service": "cleanouts",
+        "summary": "Whole-house cleanout in Webster Groves. We went room by room, from the kitchen and bedrooms down to four basement rooms, hauling out furniture, toys, clothes, bins and bagged trash and leaving every room empty.",
+        "pairs": [
+          "house-cleanout-kitchen",
+          "house-cleanout-bedroom",
+          "house-cleanout-basement-bedroom",
+          "house-cleanout-basement-workshop"
         ]
       }
     ],
