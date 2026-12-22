@@ -106,6 +106,7 @@ const business = {
     ...(site.postalCode ? { postalCode: site.postalCode } : {}),
     addressCountry: 'US',
   },
+  ...(site.geo ? { geo: { '@type': 'GeoCoordinates', latitude: site.geo.latitude, longitude: site.geo.longitude } } : {}),
   ...(cfg.hours.confirmed ? { openingHoursSpecification: openingHoursSchema() } : {}),
   ...(cfg.trust.foundedYear ? { foundingDate: String(cfg.trust.foundedYear) } : {}),
   ...(anyPrice ? { priceRange: '$$' } : {}),
