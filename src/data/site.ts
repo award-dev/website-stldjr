@@ -27,6 +27,8 @@ export const site = {
   // Street address (NAP). Shown only when address.public is true in config/business.json.
   street: business.address.public ? (business.address.street ?? '') : '',
   postalCode: business.address.public ? (business.address.postalCode ?? '') : '',
+  // Map coordinates for the street address (LocalBusiness geo). Same public rule as the street.
+  geo: business.address.public && business.address.geo ? { latitude: business.address.geo.latitude, longitude: business.address.geo.longitude } : null,
   serviceArea: [
     { name: 'St. Louis', type: 'City', wiki: 'https://en.wikipedia.org/wiki/St._Louis' },
     { name: 'St. Louis County', type: 'AdministrativeArea', wiki: 'https://en.wikipedia.org/wiki/St._Louis_County,_Missouri' },

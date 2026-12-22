@@ -16,7 +16,12 @@
     "city": "Florissant",
     "region": "MO",
     "postalCode": "63031",
-    "country": "US"
+    "country": "US",
+    "geo": {
+      "$comment": "Map coordinates for the address above, from the U.S. Census Bureau geocoder (matched 1115 SHARON DR, FLORISSANT, MO, 63031), 2026-12-22. Used only in the business schema, and only while address.public is true.",
+      "latitude": 38.802287,
+      "longitude": -90.334095
+    }
   },
   "timezone": "America/Chicago",
   "hours": {
