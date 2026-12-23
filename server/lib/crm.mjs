@@ -79,7 +79,10 @@ export function createCrmNotify({ apiBase, store, notifier, business, origin, ag
       // Reschedule mail only follows a first confirmation; a first read is "confirmed".
       const effective = kind === "rescheduled" && !prev.sigs.length ? "confirmed" : kind;
 
-      const result = await notifier.booking(effective, summaryFor(b, crmManageUrl(origin, b.id, t)));
+      const summary = summaryFor(b, crmManageUrl(origin, b.id, t));
+      // Company copy only, and only on a new booking: that's when the box is answered.
+      if (kind === "confirmed") summary.companyRows = [["OK to text", texts === true ? "Yes, they checked the box" : "No, call or email"]];
+      const result = await notifier.booking(effective, summary);
       // First confirmation of a new booking: let the agents know so Ava can text a thank-you,
       // but only when the customer ticked the text message box.
       // Only the id and token go out; Ava reads the booking back from the CRM herself.
