@@ -107,12 +107,21 @@ test("rejects unknown kinds and malformed ids before calling the CRM", async () 
 test("a new booking tells the agents once, with only its id and token", async () => {
   const hook = "https://agents.example/bookings/website";
   const { svc, hooks, setBooking } = setup(crmBooking(), hook);
-  await svc.notify({ kind: "confirmed", id: "BK-ABC123", t: "good-token" });
-  await svc.notify({ kind: "confirmed", id: "BK-ABC123", t: "good-token" });
+  await svc.notify({ kind: "confirmed", id: "BK-ABC123", t: "good-token", texts: true });
+  await svc.notify({ kind: "confirmed", id: "BK-ABC123", t: "good-token", texts: true });
   assert.deepEqual(hooks, [{ id: "BK-ABC123", t: "good-token" }]);
   setBooking(crmBooking({ date: "2026-10-07" }));
-  await svc.notify({ kind: "rescheduled", id: "BK-ABC123", t: "good-token" });
+  await svc.notify({ kind: "rescheduled", id: "BK-ABC123", t: "good-token", texts: true });
   assert.equal(hooks.length, 1); // a reschedule is not a new booking
+});
+
+test("without the text box ticked, the emails go out but the agents aren't told to text", async () => {
+  for (const texts of [undefined, false, "true"]) {
+    const { svc, sent, hooks } = setup(crmBooking(), "https://agents.example/bookings/website");
+    await svc.notify({ kind: "confirmed", id: "BK-ABC123", t: "good-token", texts });
+    assert.equal(sent.length, 1);
+    assert.deepEqual(hooks, []);
+  }
 });
 
 test("no agent hook configured: nothing extra is sent", async () => {

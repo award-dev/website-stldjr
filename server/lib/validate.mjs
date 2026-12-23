@@ -71,6 +71,7 @@ export function validateBooking(input, { serviceIds, loadIds, requireSlot = true
     windowId,
     photos,
     acceptedTerms: b.acceptedTerms === true,
+    smsConsent: b.smsConsent === true,
   };
   if (requireSlot && !value.acceptedTerms) errors.acceptedTerms = "Please confirm you've read how pricing works.";
 

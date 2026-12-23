@@ -47,6 +47,7 @@ test("creates a booking, calendar event and signed manage link", async () => {
   assert.equal(ev.extendedProperties.private.source, "website");
   assert.match(ev.summary, /1\/2 Load · Junk removal — Pat Example/);
   assert.match(ev.description, /Phone: \(314\) 555-0100/);
+  assert.match(ev.description, /OK to text: No/); // only a ticked box is a yes
   assert.match(ev.location, /4100 Lindell Blvd, St. Louis, MO 63108/);
   const t = new URL(booking.manageUrl).searchParams.get("t");
   assert.ok(verify("manage", booking.id, t));

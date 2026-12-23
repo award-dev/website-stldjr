@@ -78,6 +78,7 @@ export function initBooking(root: HTMLElement) {
     if (s.load && !cfg.loads.some((l) => l.id === s.load) && !(s.load === "unsure" && !isBook)) delete s.load;
     if (s.service && !cfg.services.some((x) => x.id === s.service)) delete s.service;
     delete s.acceptedTerms;
+    delete s.smsConsent; // agreed to each time, never ticked for them
     return s;
   }
   let saveT: number | undefined;
@@ -85,7 +86,7 @@ export function initBooking(root: HTMLElement) {
     clearTimeout(saveT);
     saveT = window.setTimeout(() => {
       try {
-        const { acceptedTerms, ...rest } = state;
+        const { acceptedTerms, smsConsent, ...rest } = state;
         localStorage.setItem(KEY, JSON.stringify(rest));
       } catch {}
     }, 200);
@@ -505,7 +506,7 @@ export function initBooking(root: HTMLElement) {
   $("[data-retry-when]")?.addEventListener("click", () => ensureAvailability(true));
   $("[data-switch-quote]")?.addEventListener("click", () => {
     try {
-      const { acceptedTerms, date, windowId, windowLabel, ...rest } = state;
+      const { acceptedTerms, smsConsent, date, windowId, windowLabel, ...rest } = state;
       localStorage.setItem("stl-quote-v1", JSON.stringify(rest));
     } catch {}
     track("booking_switch_to_quote", { step: cfg.steps[idx] });
@@ -636,6 +637,7 @@ export function initBooking(root: HTMLElement) {
     ];
     if (isBook) rows.push(["When", state.date ? `${formatLongDate(state.date)}, ${state.windowLabel} (arrival window)` : "—", "when"]);
     rows.push(["Contact", `${state.name || ""} · ${fmtPhone(state.phone || "")} · ${state.email || ""}`, "contact"]);
+    rows.push(["Texts", state.smsConsent === true ? "Yes, you can text me" : "No, call or email me", "contact"]);
     const price = ld ? `<div class="rv-row rv-price"><dt>${isBook ? "Price" : "Estimate"}</dt><dd>${esc(ld.price)}<span class="rv-note">${ld.price.startsWith("Priced") ? "Confirmed with you before we load" : `${esc(ld.priceNote)} · confirmed on-site`}</span></dd><span></span></div>` : "";
     $("[data-review]")!.innerHTML =
       rows.map(([k, v, step]) => `<div class="rv-row"><dt>${k}</dt><dd>${esc(v)}</dd><button type="button" class="rv-edit" data-goto="${step}" aria-label="Edit ${k.toLowerCase()}">Edit</button></div>`).join("") + price;
@@ -700,7 +702,7 @@ export function initBooking(root: HTMLElement) {
         location: `${b.address}, ${b.city}, MO ${b.zip}`, url: b.manageUrl,
       });
     }
-    const sent = await notifyBooking("confirmed", id, t);
+    const sent = await notifyBooking("confirmed", id, t, { texts: state.smsConsent === true });
     data.notifications = { customerEmail: Boolean(sent && sent.customerEmail) };
   }
 
@@ -712,6 +714,7 @@ export function initBooking(root: HTMLElement) {
       access: state.access, stairs: state.stairs, carry: state.carry, special: state.special,
       name: state.name, phone: state.phone, email: state.email, date: state.date, windowId: state.windowId,
       photos: (state.photos || []).map((p) => p.id), acceptedTerms: rules.acceptedTerms() === null, website: honeypot,
+      smsConsent: state.smsConsent === true,
     };
     let res: Response;
     let data: any = {};
@@ -791,6 +794,7 @@ export function initBooking(root: HTMLElement) {
       description: state.description || "", items: state.items || "", demolitionDetails: state.demolitionDetails || "",
       stairs: state.stairs || "", carry: state.carry || "", access: state.access || "", special: state.special || "",
       name: state.name || "", phone: fmtPhone(state.phone || ""), email: state.email || "",
+      text_consent: state.smsConsent === true ? form.querySelector<HTMLInputElement>('[name="smsConsent"]')!.value : "No",
       photos: (state.photos || []).map((p) => new URL(p.url, location.origin).toString()).join("\n"),
     });
     // With the CRM on, the request goes to its Leads inbox as a job to quote.
@@ -807,6 +811,7 @@ export function initBooking(root: HTMLElement) {
             propertyType: state.propertyType, description: state.description, items: state.items, demolitionDetails: state.demolitionDetails,
             access: state.access, stairs: state.stairs, carry: state.carry, special: state.special,
             name: state.name, phone: state.phone, email: state.email, photos: (state.photos || []).map((p) => p.id), website: honeypot,
+            smsConsent: state.smsConsent === true,
           }),
         });
         const d = await r.json().catch(() => ({}));
@@ -930,7 +935,11 @@ export function initBooking(root: HTMLElement) {
   const want = q.get("step");
   // Only allow deep-linking forward to steps whose earlier steps are valid.
   let startAt = 0;
-  if (want && cfg.steps.includes(want)) {
+  if (!isBook && want === "contact") {
+    // A direct link to the contact step, so anyone (the phone carriers too) can see how people agree to texts.
+    // Sending still checks every step and goes back to whatever is missing.
+    startAt = cfg.steps.indexOf("contact");
+  } else if (want && cfg.steps.includes(want)) {
     for (let i = 0; i < cfg.steps.indexOf(want); i++) {
       if (!(STEP_FIELDS[cfg.steps[i]] || []).every((f) => !rules[f] || rules[f]() === null)) break;
       startAt = i + 1;

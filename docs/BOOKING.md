@@ -33,6 +33,12 @@ puts it on `<html data-booking-api>`. With it set:
 - **Quotes** go to the CRM (`/quote`, a job to quote plus a lead) and still to
   the Netlify `quote` form for its email notification. If the CRM can't be
   reached, the Netlify copy alone delivers it.
+- **Text messages:** the contact step has an optional box, never ticked in
+  advance (`src/lib/textConsent.ts`). The answer goes to the CRM as
+  `smsConsent`, and to the Netlify quote form as `text_consent`. Ava is only
+  told about a new booking, and so only texts a thank-you, when it's ticked.
+  Phone carriers check this page: use `https://stlouishjr.com/quote/?step=contact`
+  as the form link in the carrier registration.
 - Google Calendar is no longer written or read. The code below is kept:
   **to go back, set `crm.apiBase` to `null` and deploy.**
 
