@@ -57,7 +57,7 @@ export function createNotifier({ business, fetchImpl = fetch } = {}) {
   return {
     /** kind: "confirmed" | "rescheduled" | "cancelled" */
     async booking(kind, summary) {
-      const { rows, customerEmail, manageUrl, ics, headline, smsLine } = summary;
+      const { rows, customerEmail, manageUrl, ics, headline, companyRows = [], smsLine } = summary;
       const subjects = {
         confirmed: `You're booked: ${headline}`,
         rescheduled: `New time: ${headline}`,
@@ -76,7 +76,7 @@ export function createNotifier({ business, fetchImpl = fetch } = {}) {
 
       const [customer, company, sms] = await Promise.all([
         sendEmail({ to: customerEmail, subject: subjects[kind], text, html: htmlEmail(lead, rows, footer), attachments, replyTo: business.email }, fetchImpl),
-        sendEmail({ to: companyEmail, subject: `[Website booking ${kind}] ${headline}`, text: text.replace(lead, `Booking ${kind} via website.`), html: htmlEmail(`Booking ${kind}`, rows, `<a href="${escHtml(manageUrl)}">Manage</a>`), replyTo: customerEmail }, fetchImpl),
+        sendEmail({ to: companyEmail, subject: `[Website booking ${kind}] ${headline}`, text: [text.replace(lead, `Booking ${kind} via website.`), ...companyRows.map(([k, v]) => `${k}: ${v}`)].join("\n"), html: htmlEmail(`Booking ${kind}`, [...rows, ...companyRows], `<a href="${escHtml(manageUrl)}">Manage</a>`), replyTo: customerEmail }, fetchImpl),
         sendSms({ to: companySms, body: `Website booking ${kind}: ${smsLine}` }, fetchImpl),
       ]);
       return { customerEmail: customer, companyEmail: company, companySms: sms };

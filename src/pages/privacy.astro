@@ -1,23 +1,27 @@
 ---
 import LegalPage from "../components/LegalPage.astro";
 import { business, mailHref, telHref } from "../lib/site";
+import { TEXT_PRIVACY } from "../lib/textConsent";
 ---
 <LegalPage title="Privacy Policy" description={`How ${business.name} collects and uses information from this website.`} path="/privacy/" updated="December 23, 2026">
   <h2>What we collect</h2>
   <p>When you book or request a quote, we collect what you give us: your name, phone number, email, the job address, a description of the job, any photos you upload, and whether you agreed to texts. We use it to schedule, price and do the job, and to contact you about it.</p>
   <h2>Where it goes</h2>
   <ul>
-    <li><b>Our hosting provider</b> stores booking records and photos.</li>
-    <li><b>Our job software</b> (Haul-off Ops) keeps your booking or quote request, your contact details and whether you agreed to texts, so our crew knows where to go.</li>
+    <li><b>Our website host</b> (Netlify) runs this site and keeps a copy of quote requests.</li>
+    <li><b>Our job software</b> (Haul-off Ops) keeps your booking or quote request, your contact details, your photos and whether you agreed to texts, so our crew knows where to go.</li>
     <li><b>Email and text message providers</b> deliver confirmations, updates and replies.</li>
+    <li><b>Address lookup</b> (Google or OpenStreetMap's Photon) gets the street address as you type it, so we can suggest the full address.</li>
   </ul>
   <p>We don't sell your information, and we don't add you to marketing lists.</p>
   <h2 id="text-messages">Text messages</h2>
-  <p>We text you only if you check the text message box on our booking or quote form, tell us by phone or in person that we can, or text us first. The box is optional and never checked for you.</p>
-  <p>Our texts are about your request, appointments and service: confirmations, scheduling, arrival updates, quotes and answers to your questions. Some are sent automatically. Message frequency varies. Message and data rates may apply. Reply <b>STOP</b> at any time to opt out or <b>HELP</b> for help, or call <a href={telHref}>{business.phoneDisplay}</a>. Agreeing to texts is never a condition of any purchase.</p>
-  <p>We do not share or sell mobile numbers or text message consent to third parties or affiliates for marketing. We share your number only with the providers who deliver our messages and run our scheduling and customer service, so they can do that work for us.</p>
+  <p>{TEXT_PRIVACY}</p>
+  <p>We text you only if you check the text message box on our booking or quote form, tell us by phone or in person that we can, or text us first. The box is optional and never checked for you. Agreeing to texts is never a condition of any purchase.</p>
+  <p>Texts can be confirmations, scheduling, arrival updates, quotes and answers to your questions. Some are sent automatically. You can also call <a href={telHref}>{business.phoneDisplay}</a> for help or to stop them.</p>
+  <p>We share your number only with the providers who deliver our messages and run our scheduling and customer service, so they can do that work for us.</p>
   <h2>Analytics</h2>
   <p>We use Google Analytics to count visits and see which parts of the site work, like how many people start a booking. It sets cookies and Google receives basic information about your visit, such as pages viewed and your general area. We don't send your name, phone, email, address or booking links to Google Analytics. You can opt out with <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google's opt-out add-on</a> or by blocking cookies in your browser.</p>
+  <p>We also count taps on our phone number, so we know how many calls come from this site.</p>
   <h2>Embedded video</h2>
   <p>Our About page has a video hosted on YouTube. Nothing loads from YouTube until you press play. Then the video plays from YouTube's privacy-enhanced domain (youtube-nocookie.com), and YouTube's own privacy policy applies to that video.</p>
   <h2>Saved progress</h2>

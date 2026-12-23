@@ -57,6 +57,16 @@ test("confirmed: reads the booking back from the CRM and emails what the CRM say
   assert.ok(s.rows.some(([k, v]) => k === "Address" && v.includes("1115 Sharon Dr")));
 });
 
+test("only the company's copy says whether the customer agreed to texts", async () => {
+  for (const [texts, want] of [[true, /^Yes/], [false, /^No/]]) {
+    const { svc, sent } = setup();
+    await svc.notify({ kind: "confirmed", id: "BK-ABC123", t: "good-token", texts });
+    const { rows, companyRows } = sent[0].summary;
+    assert.match(companyRows.find(([k]) => k === "OK to text")[1], want);
+    assert.ok(!rows.some(([k]) => k === "OK to text"));
+  }
+});
+
 test("the same confirmation never sends twice", async () => {
   const { svc, sent } = setup();
   await svc.notify({ kind: "confirmed", id: "BK-ABC123", t: "good-token" });
