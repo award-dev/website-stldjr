@@ -22,12 +22,12 @@ export function localManageUrl(url: string) {
 }
 
 /** Ask the site to send its emails for a booking the CRM just changed. */
-export async function notifyBooking(kind: "confirmed" | "rescheduled" | "cancelled", id: string, t: string, timeoutMs = 8000) {
+export async function notifyBooking(kind: "confirmed" | "rescheduled" | "cancelled", id: string, t: string, { texts = false, timeoutMs = 8000 } = {}) {
   if (!usingCrm()) return null;
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
-    const res = await fetch("/api/crm-notify", { method: "POST", keepalive: true, signal: ctrl.signal, headers: { "content-type": "application/json" }, body: JSON.stringify({ kind, id, t }) });
+    const res = await fetch("/api/crm-notify", { method: "POST", keepalive: true, signal: ctrl.signal, headers: { "content-type": "application/json" }, body: JSON.stringify({ kind, id, t, texts }) });
     return await res.json().catch(() => null);
   } catch {
     return null;

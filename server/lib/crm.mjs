@@ -62,7 +62,7 @@ export function createCrmNotify({ apiBase, store, notifier, business, origin, ag
   }
 
   return {
-    async notify({ kind, id, t }) {
+    async notify({ kind, id, t, texts = false }) {
       if (!KINDS.includes(kind) || !/^[A-Z0-9-]{4,40}$/.test(String(id || "")) || !t || String(t).length > 200) {
         throw Object.assign(new Error("Bad request"), { status: 400, code: "bad_request" });
       }
@@ -80,9 +80,10 @@ export function createCrmNotify({ apiBase, store, notifier, business, origin, ag
       const effective = kind === "rescheduled" && !prev.sigs.length ? "confirmed" : kind;
 
       const result = await notifier.booking(effective, summaryFor(b, crmManageUrl(origin, b.id, t)));
-      // First confirmation of a new booking: let the agents know so Ava can text a thank-you.
+      // First confirmation of a new booking: let the agents know so Ava can text a thank-you,
+      // but only when the customer ticked the text message box.
       // Only the id and token go out; Ava reads the booking back from the CRM herself.
-      if (effective === "confirmed" && !prev.sigs.length && agentHook) {
+      if (effective === "confirmed" && !prev.sigs.length && agentHook && texts === true) {
         await fetchImpl(agentHook, {
           method: "POST",
           headers: { "content-type": "application/json" },

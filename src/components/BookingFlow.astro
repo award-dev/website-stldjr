@@ -5,6 +5,7 @@
 import Icon from "./Icon.astro";
 import LoadViz from "./LoadViz.astro";
 import OwnerNote from "./OwnerNote.astro";
+import { TEXT_CONSENT } from "../lib/textConsent";
 import { services, loads, minimum, pricing, business, telHref, booking, areas } from "../lib/site";
 
 interface Props { mode: "book" | "quote" }
@@ -296,6 +297,11 @@ const config = {
             <input id="f-email" name="email" type="email" class="input" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" required aria-describedby="e-email" />
             <p class="field-error" id="e-email" data-error="email"></p>
           </div>
+          <label class="check check--texts small">
+            <input type="checkbox" name="smsConsent" value={TEXT_CONSENT} autocomplete="off" />
+            <span class="check-box" aria-hidden="true"><Icon name="check" size={14} /></span>
+            <span>{TEXT_CONSENT} <b>Optional.</b> See our <a class="link" href="/privacy/#text-messages" target="_blank" rel="noopener">Privacy Policy<span class="sr-only"> (opens in a new tab)</span></a> and <a class="link" href="/terms/#text-messages" target="_blank" rel="noopener">Terms<span class="sr-only"> (opens in a new tab)</span></a>.</span>
+          </label>
         </div>
       </section>
 
@@ -442,6 +448,7 @@ const config = {
   .check { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; font-weight: 520; padding-top: 6px; }
   .check input { position: absolute; opacity: 0; width: 1px; height: 1px; }
   .check-box { flex: none; display: grid; place-items: center; width: 24px; height: 24px; margin-top: -1px; border-radius: 7px; border: 1.5px solid var(--line-strong); background: var(--white); color: transparent; transition: background-color var(--t-fast), border-color var(--t-fast), color var(--t-fast), transform var(--t-fast) var(--ease-out); }
+  .check--texts { font-weight: 400; color: var(--ink-2); }
   .check:active .check-box { transform: scale(0.92); }
   .check input:checked + .check-box { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-on-accent); }
   .check input:focus-visible + .check-box { outline: 2px solid var(--green-ink); outline-offset: 2px; }

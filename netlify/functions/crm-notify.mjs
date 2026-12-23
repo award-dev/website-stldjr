@@ -1,4 +1,4 @@
-// POST /api/crm-notify {kind, id, t} — after the browser books, moves or
+// POST /api/crm-notify {kind, id, t, texts} — after the browser books, moves or
 // cancels in the CRM, send the site's confirmation emails. See server/lib/crm.mjs.
 import booking from "../../config/booking.json" with { type: "json" };
 import { getBusiness, siteUrl } from "../../server/lib/config.mjs";
@@ -23,7 +23,7 @@ export default async (req) => {
       origin: siteUrl(req),
       agentHook: booking.crm?.agentHook ?? null,
     });
-    return json({ status: "ok", ...(await svc.notify({ kind: String(body.kind || ""), id: String(body.id || ""), t: String(body.t || "") })) });
+    return json({ status: "ok", ...(await svc.notify({ kind: String(body.kind || ""), id: String(body.id || ""), t: String(body.t || ""), texts: body.texts === true })) });
   } catch (err) {
     return fail(err);
   }

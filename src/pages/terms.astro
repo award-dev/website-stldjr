@@ -1,8 +1,8 @@
 ---
 import LegalPage from "../components/LegalPage.astro";
-import { business, pricing, booking } from "../lib/site";
+import { business, pricing, booking, mailHref, telHref } from "../lib/site";
 ---
-<LegalPage title="Terms of Service" description={`Terms for booking junk removal, cleanouts and demolition with ${business.name}.`} path="/terms/">
+<LegalPage title="Terms of Service" description={`Terms for booking junk removal, cleanouts and demolition with ${business.name}.`} path="/terms/" updated="December 23, 2026">
   <h2>Bookings</h2>
   <p>An online booking reserves an arrival window. The crew arrives within that window; the job itself may run past it.</p>
   <h2>Pricing</h2>
@@ -13,4 +13,14 @@ import { business, pricing, booking } from "../lib/site";
   <p>For demolition work, you're responsible for telling us about anything structural, anything being kept, and for having utilities to the work area shut off unless we agree otherwise in writing.</p>
   <h2>Rescheduling and cancelling</h2>
   <p>{booking.cancellationPolicy || "Use the link in your confirmation to reschedule or cancel, or call us."}</p>
+  <h2 id="text-messages">Text message terms</h2>
+  <p>{business.name} sends texts to people who check the text message box on our booking or quote form, tell us by phone or in person that we can text them, or text us first. The texts are about your request, appointments and service: confirmations, scheduling, arrival updates, quotes and answers to your questions.</p>
+  <ul>
+    <li>Message frequency varies. Message and data rates may apply.</li>
+    <li>Reply <b>STOP</b> to opt out. We won't text you again unless you ask us to.</li>
+    <li>Reply <b>HELP</b> for help, call <a href={telHref}>{business.phoneDisplay}</a> or email <a href={mailHref}>{business.email}</a>.</li>
+    <li>Agreeing to texts is not a condition of any purchase. You can book or get a quote without it.</li>
+    <li>Carriers are not liable for delayed or undelivered messages.</li>
+  </ul>
+  <p>Our <a href="/privacy/#text-messages">Privacy Policy</a> says how we handle your number.</p>
 </LegalPage>

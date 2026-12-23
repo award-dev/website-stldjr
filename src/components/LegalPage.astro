@@ -1,7 +1,7 @@
 ---
+// Plain-language drafts: have a Missouri attorney review them, and set `updated` whenever the wording changes.
 import Base from "../layouts/Base.astro";
 import PageHero from "./PageHero.astro";
-import OwnerNote from "./OwnerNote.astro";
 interface Props { title: string; description: string; path: string; updated?: string }
 const { title, description, path, updated } = Astro.props;
 ---
@@ -9,7 +9,6 @@ const { title, description, path, updated } = Astro.props;
   <PageHero title={title} crumbs={[{ name: "Home", href: "/" }, { name: title, href: path }]} />
   <section class="section-tight">
     <div class="shell legal prose">
-      <OwnerNote>Template for review. Have this checked by a qualified professional before launch and set the effective date.</OwnerNote>
       {updated && <p class="small muted">Last updated: {updated}</p>}
       <slot />
     </div>
