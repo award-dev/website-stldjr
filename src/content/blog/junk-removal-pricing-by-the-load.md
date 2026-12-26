@@ -8,15 +8,17 @@ service: junk-removal
 illustration: true
 ---
 
-Mid-December is when a lot of St. Louis homeowners finally look at the garage, the basement or the spare room and say, "That has to go before everybody shows up." The first question that follows is almost always the same: what's this going to cost?
+Sooner or later, you look at the garage, the basement or the spare room and say, "That has to go." The first question that follows is almost always the same: what's this going to cost?
 
 Here's a straight answer on how our pricing works, plus a simple way to guess your own load size before you call.
 
 ## What "priced by the load" means
 
-We don't charge by the hour or by the item. We charge by how much space your stuff takes up in our truck.
+We don't charge by the hour, and we don't price most things by the item. We charge by how much space your stuff takes up in our truck.
 
 That's it. A bulky old couch takes up more room than a box of books, so it counts for more of the truck. Heavy but compact things take less space. The more of the truck your items fill, the bigger the load.
+
+Two things cost extra: heavy material like concrete, brick, dirt or shingles adds about $75 per quarter load, and anything with Freon, like a fridge, freezer or AC unit, is $25 per item.
 
 ### From a 1/4 load to a full 17-yard truck
 
@@ -76,7 +78,7 @@ Loads go to a landfill facility that sorts and separates materials, so it isn't 
 
 We're a family-run crew based in Florissant, serving St. Louis City, St. Louis County (north, south, central and west) and St. Charles County. We're licensed and insured, and we've done 1,000+ jobs since 2023.
 
-Our hours are Monday to Friday, 7 AM to 5 PM, so if you want things cleared out before holiday company, it's smart to grab a spot early.
+Our hours are Monday to Friday, 7 AM to 5 PM, so if you need things cleared out by a certain date, it's smart to grab a spot early.
 
 ## Ready to clear it out?
 
