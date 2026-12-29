@@ -45,6 +45,7 @@
     "/services/junk-removal/appliance-removal/",
     "/services/junk-removal/commercial-junk-removal/",
     "/services/cleanouts/garage-cleanout/",
+    "/services/cleanouts/basement-cleanout/",
     "/services/cleanouts/estate-cleanout/",
     "/contact/",
     "/book/"
@@ -78,6 +79,9 @@
     "/services/junk-removal/above-ground-pool-removal/",
     "/services/junk-removal/office-junk-removal/",
     "/services/junk-removal/commercial-junk-removal/",
+    "/blog/christmas-trash-pickup-st-louis/",
+    "/blog/after-christmas-clear-out/",
+    "/blog/junk-removal-pricing-by-the-load/",
     "/contact/",
     "/book/"
   ],
@@ -99,6 +103,8 @@
     "/services/cleanouts/storage-unit-cleanout/",
     "/services/cleanouts/moving-cleanout/",
     "/services/cleanouts/commercial-cleanout/",
+    "/blog/clearing-loved-ones-home-holidays/",
+    "/blog/holiday-garage-cleanout/",
     "/contact/",
     "/book/"
   ],
@@ -768,6 +774,7 @@
     "/service-areas/chesterfield/",
     "/service-areas/ballwin/",
     "/pricing/",
+    "/blog/holiday-furniture-removal-tips/",
     "/contact/",
     "/book/"
   ],
@@ -777,6 +784,7 @@
     "/services/junk-removal/mattress-removal/",
     "/services/junk-removal/piano-removal/",
     "/pricing/",
+    "/blog/holiday-furniture-removal-tips/",
     "/contact/",
     "/book/"
   ],
@@ -793,6 +801,7 @@
     "/services/junk-removal/refrigerator-removal/",
     "/services/junk-removal/furniture-removal/",
     "/pricing/",
+    "/blog/holiday-appliance-swap-old-fridge/",
     "/contact/",
     "/book/"
   ],
@@ -801,6 +810,7 @@
     "/services/junk-removal/appliance-removal/",
     "/services/junk-removal/furniture-removal/",
     "/pricing/",
+    "/blog/holiday-appliance-swap-old-fridge/",
     "/contact/",
     "/book/"
   ],
@@ -809,6 +819,7 @@
     "/services/junk-removal/furniture-removal/",
     "/services/junk-removal/office-junk-removal/",
     "/pricing/",
+    "/blog/after-christmas-clear-out/",
     "/contact/",
     "/book/"
   ],
@@ -899,6 +910,7 @@
     "/services/cleanouts/storage-unit-cleanout/",
     "/service-areas/maryland-heights/",
     "/pricing/",
+    "/blog/holiday-garage-cleanout/",
     "/contact/",
     "/book/"
   ],
@@ -909,6 +921,7 @@
     "/services/cleanouts/estate-cleanout/",
     "/service-areas/webster-groves/",
     "/pricing/",
+    "/blog/holiday-garage-cleanout/",
     "/contact/",
     "/book/"
   ],
@@ -920,6 +933,7 @@
     "/services/cleanouts/attic-cleanout/",
     "/service-areas/webster-groves/",
     "/pricing/",
+    "/blog/clearing-loved-ones-home-holidays/",
     "/contact/",
     "/book/"
   ],

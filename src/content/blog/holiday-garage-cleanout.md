@@ -53,7 +53,7 @@ You don't need to drag bags to the curb or rent a dumpster that sits in your dri
 
 We price by the load, from a 1/4 load up to a full 17-yard truck. A few small items fall under our $125 minimum pickup. The most important part: the price is confirmed before anything is loaded, so you're never surprised at the end.
 
-You can see more on our [pricing page](/pricing/), or learn about our [garage and basement cleanouts](/services/cleanouts/).
+You can see more on our [pricing page](/pricing/), or learn about our [garage cleanouts](/services/cleanouts/garage-cleanout/) and [basement cleanouts](/services/cleanouts/basement-cleanout/).
 
 ## Who We Are
 

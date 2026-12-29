@@ -1,0 +1,21 @@
+---
+/** "From the blog" links on service pages. Renders nothing without posts. */
+import { postHref, type Post } from '../lib/blog';
+interface Props { posts: Post[] }
+const { posts } = Astro.props;
+---
+{posts.length > 0 && (
+  <section class="section-tight" aria-labelledby="posts-h">
+    <div class="shell posts">
+      <h2 id="posts-h" class="display-md">From the blog</h2>
+      <ul class="posts__list">
+        {posts.map((p) => <li><h3 class="title"><a class="link-u accent" href={postHref(p)}>{p.data.title}</a></h3><p class="muted">{p.data.description}</p></li>)}
+      </ul>
+    </div>
+  </section>
+)}
+<style>
+  .posts { display: grid; gap: 16px; }
+  .posts__list { list-style: none; margin: 0; padding: 0; max-width: 72ch; border-top: 1px solid var(--color-line); }
+  .posts__list li { display: grid; gap: 4px; padding: 18px 0; border-bottom: 1px solid var(--color-line); }
+</style>

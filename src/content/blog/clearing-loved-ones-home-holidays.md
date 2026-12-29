@@ -75,7 +75,7 @@ It might be time if:
 - The house needs to be empty for a sale or a landlord
 - Nobody has the strength, physically or emotionally, to do the last part
 
-Our [estate and whole-home cleanouts](/services/cleanouts/) cover St. Louis City, St. Louis County and St. Charles County. We price by the load, and you'll know the price before anything is loaded. We're licensed and insured, and if there's an old shed or deck that needs to come down too, the same crew can handle it. Loads go to a landfill facility that sorts and separates materials.
+Our [estate cleanouts](/services/cleanouts/estate-cleanout/) cover St. Louis City, St. Louis County and St. Charles County. We price by the load, and you'll know the price before anything is loaded. We're licensed and insured, and if there's an old shed or deck that needs to come down too, the same [demolition crew](/services/demolition/) can handle it. Loads go to a landfill facility that sorts and separates materials.
 
 We work Monday through Friday, and you can [book online](/book/) with a real arrival window, so you can plan around family schedules.
 

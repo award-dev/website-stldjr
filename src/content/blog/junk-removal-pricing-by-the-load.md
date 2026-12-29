@@ -70,7 +70,7 @@ Take a couple of pictures of the pile and text them to (314) 379-7955. We'll giv
 
 ## What we haul
 
-Our [junk removal](/services/junk-removal/) covers furniture, appliances, and household and business junk. We also handle garage, basement, estate and move-out cleanouts, plus demolition and construction debris, all from one crew.
+Our [junk removal](/services/junk-removal/) covers furniture, appliances, and household and business junk. We also handle [garage, basement, estate and move-out cleanouts](/services/cleanouts/), plus [demolition](/services/demolition/) and [construction debris](/services/construction-debris-removal/), all from one crew.
 
 Loads go to a landfill facility that sorts and separates materials, so it isn't all just dumped in one hole.
 

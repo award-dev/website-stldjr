@@ -11,6 +11,8 @@ import business from '../../config/business.json';
 const fill = (s: string) => s.replaceAll('{phone}', business.phoneDisplay).replaceAll('{maxYards}', String(pricing.maxCubicYards));
 const homeFaqs: Faq[] = faqsFile.items.filter((f) => (f as { home?: boolean }).home).map((f) => ({ q: f.q, a: fill(f.a) }));
 const t = business.trust;
+const usd = (n: number) => `$${n}`;
+const fullLoad = pricing.loads.find((l) => l.id === 'full')!;
 
 export const content = {
   /** Five-second intro loader (once per visit). The last word is accented. Turned off: the site opens straight to the page. */
@@ -30,14 +32,14 @@ export const content = {
   },
 
   home: {
-    /** The whole <title> (no brand appended): the business name, then the main search. */
-    title: `${business.name} in St. Louis, MO`,
-    description: `St. Louis junk removal, demolition and cleanouts from a ${business.address.city}-based crew, priced by the load. See what each truck size costs and book online.`,
+    /** The whole <title> (no brand appended): the main search, then the full business name. */
+    title: `Junk Removal in St. Louis | ${business.name}`,
+    description: `Junk removal in St. Louis from ${usd(pricing.minimum.price)}, priced by the load. Demolition and cleanouts too, from a ${business.address.city}-based crew. See prices and book online.`,
     areaLine: 'St. Louis City, St. Louis County & St. Charles County',
     kicker: 'Junk removal & demolition in St. Louis, MO',
     headline: 'Point at the mess.',
     headlineAccent: "We'll handle the rest.",
-    lead: `Junk removal, demolition and cleanouts across St. Louis, from our home base in ${business.address.city}. You pay for how much of the truck you fill: pick a size, see the price, book a time.`,
+    lead: `Junk removal across St. Louis from our home base in ${business.address.city}. You pay for how much of the truck you fill: ${usd(pricing.minimum.price)} for a few small items, up to ${usd(fullLoad.price)} for all ${pricing.maxCubicYards} yards. Demolition and cleanouts too.`,
     /** Background photo behind the hero copy. */
     heroPhoto: 'crew/team.webp',
     heroVideos: [] as string[],

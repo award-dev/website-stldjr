@@ -3,10 +3,12 @@ import servicesCfg from '../../config/services.json';
 import faqsFile from '../../config/faqs.json';
 import pricing from '../../config/pricing.json';
 import business from '../../config/business.json';
+import sectionsFile from '../../site-data/service-sections.json';
+import { fillCopy, type CopySection } from '../lib/copy';
 
 /**
  * One entry per service page (/services/<slug>/). Copy, scope and FAQs come from config/services.json and
- * config/faqs.json (owner-approved); this file adds the page-level SEO fields and photo picks.
+ * config/faqs.json (owner-approved), longer copy from site-data/service-sections.json; this file adds the page-level SEO fields and photo picks.
  */
 export interface Service {
   slug: string;
@@ -29,6 +31,10 @@ export interface Service {
   pair?: string;
   videos: string[];
   faqs: Faq[];
+  /** Longer copy blocks, from site-data/service-sections.json (tokens: src/lib/copy.ts). */
+  sections: CopySection[];
+  /** List the recorded jobs of this service (site-data/locations.json) on its page. */
+  showJobs: boolean;
   bookingService: string;
   suggestedLoad: string;
 }
@@ -64,13 +70,15 @@ const extra: Record<string, Pick<Service, 'slug' | 'category' | 'label' | 'noun'
   },
 };
 
+const longCopy = sectionsFile as Record<string, { showJobs?: boolean; sections: CopySection[] }>;
+
 export const services: Service[] = servicesCfg.groups.map((g) => {
   const x = extra[g.id];
   if (!x) throw new Error(`No page fields for service group ${g.id}`);
   return {
     ...x,
     title: g.name,
-    metaDescription: g.metaDescription,
+    metaDescription: fillCopy(g.metaDescription),
     intro: g.intro,
     headline: g.headline,
     howPriced: g.howPriced,
@@ -78,6 +86,8 @@ export const services: Service[] = servicesCfg.groups.map((g) => {
     scope: g.items.map((i) => ({ title: i.name, body: i.text })),
     videos: [],
     faqs: g.faqIds.map(faq),
+    sections: longCopy[x.slug]?.sections ?? [],
+    showJobs: longCopy[x.slug]?.showJobs ?? false,
     bookingService: g.bookingService,
     suggestedLoad: g.suggestedLoad,
   };

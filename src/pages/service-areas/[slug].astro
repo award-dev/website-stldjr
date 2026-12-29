@@ -123,6 +123,9 @@ const schema = [
           <ul class="facts">
             {l.local_facts.permits.map((f) => <li><p>{f.fact}</p><a class="src" href={f.source} target="_blank" rel="noopener">Source: {host(f.source)}<span class="sr-only"> (opens in a new tab)</span></a></li>)}
           </ul>
+          {hasDemo && (cityPages.indexOf(l) % 2
+            ? <p class="body">Tearing something out in {l.name}? Here's how our <a class="link-u accent" href="/services/demolition/">St. Louis demolition crew</a> works and what changes the price.</p>
+            : <p class="body">Hiring a <a class="link-u accent" href="/services/demolition/">demolition contractor</a> for a job in {l.name}? See what we take down and what has to happen first.</p>)}
         </section>
       )}
 

@@ -2,7 +2,7 @@
 // Generates site-data/link-map.json from the data files (local-seo kit, references/linking.md).
 // The pages implement this map; the seo-auditor agent compares built pages against it.
 //   node scripts/link-map.mjs
-import { readFileSync, writeFileSync } from "node:fs";
+import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 
 const read = (f) => JSON.parse(readFileSync(new URL(`../${f}`, import.meta.url), "utf8"));
 const groups = read("config/services.json").groups;
@@ -50,7 +50,20 @@ for (const s of subs) {
   add(`/services/${s.parent}/`, subPath(s));
   add(subPath(s), `/services/${s.parent}/`, ...s.related.map((r) => (bySlug.has(r) ? subPath(bySlug.get(r)) : `/services/${s.parent}/${r}/`)), ...withJobs.map((l) => (l.tier === "group" ? `/service-areas/${l.group}/` : cityPath(l))), "/pricing/");
 }
-// 6. Every page links to Contact and booking (header/footer), plus click-to-call.
+// 6. Service pages and sub-pages -> blog posts: the 3 newest published posts filed under a service (post `service`
+//    field), and the posts a sub-page names ("posts" in site-data/subservices.json).
+const blogDir = new URL("../src/content/blog/", import.meta.url);
+const posts = readdirSync(blogDir).filter((f) => f.endsWith(".md")).map((f) => {
+  const front = readFileSync(new URL(f, blogDir), "utf8").split(/^---$/m)[1] ?? "";
+  const field = (k) => front.match(new RegExp(`^${k}:\\s*["']?([^"'\\n]+)`, "m"))?.[1].trim();
+  return { id: f.replace(/\.md$/, ""), date: field("date") ?? "", service: field("service"), draft: field("draft") === "true" };
+}).filter((p) => !p.draft).sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
+for (const g of groups) {
+  const slug = servicePath(g).split("/")[2];
+  add(servicePath(g), ...posts.filter((p) => p.service === slug || p.service === g.id).slice(0, 3).map((p) => `/blog/${p.id}/`));
+}
+for (const s of subs) add(subPath(s), ...posts.filter((p) => s.posts?.includes(p.id)).map((p) => `/blog/${p.id}/`));
+// 7. Every page links to Contact and booking (header/footer), plus click-to-call.
 for (const k of Object.keys(map)) add(k, ...always);
 
 writeFileSync(new URL("../site-data/link-map.json", import.meta.url), JSON.stringify(map, null, 2) + "\n");

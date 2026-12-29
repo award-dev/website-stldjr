@@ -64,7 +64,7 @@ Sometimes the easy answer is to have it carried out. That's usually the case whe
 - **Timing matters.** You need it gone before delivery or before family shows up.
 - **It's not worth donating.** Worn out, broken or stained.
 
-That's the work we do every week. Our [junk removal service](/services/junk-removal/) covers furniture, appliances and household junk across St. Louis City, St. Louis County and St. Charles County. We carry it out, so you don't have to drag anything to the curb.
+That's the work we do every week. Our [junk removal service](/services/junk-removal/) covers [furniture](/services/junk-removal/furniture-removal/), appliances and household junk across St. Louis City, St. Louis County and St. Charles County. We carry it out, so you don't have to drag anything to the curb.
 
 ### How our pricing works
 

@@ -7,6 +7,9 @@ import Base from '../../../layouts/Base.astro';
 import PageHero from '../../../components/PageHero.astro';
 import Faq from '../../../components/Faq.astro';
 import SubServiceBody from '../../../components/SubServiceBody.astro';
+import RelatedPosts from '../../../components/RelatedPosts.astro';
+import { fillCopy } from '../../../lib/copy';
+import { getPosts } from '../../../lib/blog';
 import { subservices, subPath, type SubService } from '../../../data/subservices';
 import { site, services } from '../../../data/site';
 import { faqItems, faqSchema, business, loads } from '../../../lib/site';
@@ -49,6 +52,14 @@ const pool = locations.filter((l) => l.tier !== 'mention' && !jobTowns.some((t) 
 const seed = [...sub.slug].reduce((n, c) => n + c.charCodeAt(0), 0);
 const moreTowns = jobTowns.length >= 2 ? [] : pool.map((l, i) => ({ l, k: (i * 7 + seed) % pool.length })).sort((x, y) => x.k - y.k).slice(0, 4 - jobTowns.length).map((x) => x.l);
 const intro = sub.intro.replace('{insured}', business.trust.insured ? `licensed and insured with a ${business.trust.insuranceDetails}` : 'licensed');
+const posts = (await getPosts()).filter((p) => sub.posts?.includes(p.id));
+// Link text back to the service page, picked per page so sibling pages don't all use the same words.
+const parentLinks: Record<string, string[]> = {
+  demolition: ['Demolition contractor in St. Louis', 'All demolition services in St. Louis', 'What our St. Louis demolition crew takes down'],
+  cleanouts: ['All cleanout services in St. Louis', 'Whole-house and property cleanouts'],
+  'junk-removal': ['All junk removal services in St. Louis', 'Junk removal in St. Louis: how it works'],
+};
+const parentLink = parentLinks[parent.slug]?.[seed % parentLinks[parent.slug].length] ?? `All ${parent.title.toLowerCase()} services in St. Louis`;
 const serviceSchema = {
   '@type': 'Service',
   '@id': `${url}#service`,
@@ -61,7 +72,7 @@ const serviceSchema = {
   isRelatedTo: { '@id': `${site.url}${parentPath}#service` },
 };
 ---
-<Base title={sub.metaTitle} description={sub.metaDescription} breadcrumbs={crumbs} schema={[serviceSchema, ...(faqs.length ? [faqSchema(faqs)] : [])]}>
+<Base title={fillCopy(sub.metaTitle)} description={fillCopy(sub.metaDescription)} breadcrumbs={crumbs} schema={[serviceSchema, ...(faqs.length ? [faqSchema(faqs)] : [])]}>
   <PageHero title={sub.h1} lead={intro} crumbs={crumbs} background={parent.cover} eyebrow={isDemo ? site.slogan : undefined}>
     <div class="btn-row">
       {isDemo ? (
@@ -73,7 +84,7 @@ const serviceSchema = {
     </div>
   </PageHero>
   {photos.length === 0 && <Fragment set:html={`<!-- TODO(seo): need ${/^[aeiou]/i.test(sub.name) ? 'an' : 'a'} ${sub.name.toLowerCase()} job photo with the town and date -->`} />}
-  <SubServiceBody sub={sub} />
+  <SubServiceBody sections={sub.sections} />
 
   {photos.length > 0 && (
     <section class="section-tight" aria-labelledby="photos-h">
@@ -114,11 +125,13 @@ const serviceSchema = {
     </section>
   )}
 
+  <RelatedPosts posts={posts} />
+
   <section class="section-tight" aria-labelledby="related-h">
     <div class="shell sub-more">
       <h2 id="related-h" class="display-md">Related services</h2>
       <ul class="sub-related">
-        <li><a class="link-u accent" href={parentPath}>All {parent.slug === 'cleanouts' ? 'cleanout' : parent.title.toLowerCase()} services in St. Louis</a></li>
+        <li><a class="link-u accent" href={parentPath}>{parentLink}</a></li>
         {related.map((r) => <li><a class="link-u accent" href={subPath(r)}>{r.name}</a></li>)}
         <li><a class="link-u accent" href="/pricing/">{isDemo ? 'Hauling prices by the load' : 'Junk removal prices by the load'}</a></li>
       </ul>

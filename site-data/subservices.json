@@ -43,7 +43,7 @@
         "body": [
           "Water, gas and electric to the area have to be shut off and capped first. Permit rules depend on your city and the job, and we'll walk you through what yours needs. We don't pull City of St. Louis demolition permits.",
           "Lead paint was sold for homes until 1978, so test old painted surfaces before they're torn out.",
-          "We don't do asbestos testing or abatement, and we can't haul asbestos. Testing is handled by an inspector before demolition. Leftover remodel debris that's already torn out is a plain haul: [construction debris removal](/services/construction-debris-removal/)."
+          "We don't do asbestos testing or abatement, and we can't haul asbestos. Testing is handled by an inspector before demolition. Leftover remodel debris that's already torn out is a plain haul: [construction debris removal](/services/construction-debris-removal/). For decks, garages, concrete and everything outside, see [all the demolition we do](/services/demolition/)."
         ]
       }
     ],
@@ -170,7 +170,7 @@
         "h2": "Tenant improvement strip-outs",
         "body": [
           "A tenant improvement strip-out is the usual job: partition walls, drop ceilings, flooring, restroom fixtures, counters and built-ins come out so the next build-out starts with a clean shell. A whole suite can be cleared to the walls and slab, or just part of it.",
-          "Outside the building, a [concrete slab or patio](/services/demolition/concrete-removal/), a detached garage, a shed or a deck at a commercial property is quoted the same way. We don't do wrecking, implosion, high-rise or heavy industrial work."
+          "Outside the building, a [concrete slab or patio](/services/demolition/concrete-removal/), a detached garage, a shed or a deck at a commercial property is quoted the same way: see our [St. Louis demolition services](/services/demolition/). We don't do wrecking, implosion, high-rise or heavy industrial work."
         ]
       },
       {
@@ -284,7 +284,7 @@
         "id": "cost",
         "h2": "How much does garage demolition cost?",
         "body": [
-          "Taking the garage down is labor, quoted per job from photos. The debris is hauled by the load, from {quarter} for a quarter of the truck to {full} for a full {maxYards}-yard truck, and a bigger garage can take more than one load. Each load is priced the same way."
+          "Taking the garage down is labor, quoted per job from photos. The debris is hauled by the load, from {quarter} for a quarter of the truck to {full} for a full {maxYards}-yard truck, and a bigger garage can take more than one load. Each load is priced the same way. More on [what changes a demolition price](/services/demolition/#changes-h)."
         ]
       },
       {
@@ -322,7 +322,7 @@
         "h2": "Whole-house demolition, not wrecking",
         "body": [
           "This is taking down a house and hauling it away. We don't do wrecking-ball or implosion work, high-rises or heavy industrial teardowns.",
-          "Only need the inside out with the walls left standing? That's [interior demolition](/services/demolition/interior-demolition/). A detached garage or outbuilding is [garage demolition](/services/demolition/garage-demolition/)."
+          "Something smaller than a house? Kitchens, decks, garages, concrete and the rest are on our [demolition contractor](/services/demolition/) page. If you want the walls left standing and everything inside gone, that's a [whole-house gut](/services/demolition/whole-house-gut/)."
         ]
       },
       {
@@ -491,8 +491,8 @@
     "short": "Couches, beds, dressers, desks and tables carried out from any room.",
     "serviceType": "Furniture removal",
     "h1": "Furniture removal in St. Louis, MO",
-    "metaTitle": "Furniture Removal in St. Louis, MO",
-    "metaDescription": "Furniture removal in St. Louis: couches, beds, dressers, desks and tables carried out from any room and hauled off. Priced by the load. Book online.",
+    "metaTitle": "Furniture Removal in St. Louis From {quarter}",
+    "metaDescription": "Furniture removal in St. Louis: couches, beds, dressers and tables carried out from any room. {quarter} a quarter load, {minimum} minimum pickup. Book online.",
     "intro": "We carry out old furniture from any room in the house, load it and haul it away, across St. Louis City, St. Louis County and St. Charles County. You pay for the space it takes up in our truck, and you hear the price before anything is loaded.",
     "jobMatch": "furniture|sleigh bed|dresser|armoire|desk",
     "faqIds": [
@@ -531,7 +531,10 @@
       }
     ],
     "load": "quarter",
-    "featured": true
+    "featured": true,
+    "posts": [
+      "holiday-furniture-removal-tips"
+    ]
   },
   {
     "parent": "junk-removal",
@@ -579,7 +582,10 @@
         ]
       }
     ],
-    "load": "quarter"
+    "load": "quarter",
+    "posts": [
+      "holiday-furniture-removal-tips"
+    ]
   },
   {
     "parent": "junk-removal",
@@ -635,8 +641,8 @@
     "short": "Washers, dryers, stoves, dishwashers, water heaters and fridges.",
     "serviceType": "Appliance removal",
     "h1": "Appliance removal in St. Louis, MO",
-    "metaTitle": "Appliance Removal in St. Louis, MO",
-    "metaDescription": "Appliance removal in St. Louis: washers, dryers, stoves, dishwashers, fridges and water heaters hauled away, from the basement too. Priced by the load.",
+    "metaTitle": "Appliance Removal in St. Louis From {quarter}",
+    "metaDescription": "Appliance removal in St. Louis: washers, dryers, stoves, fridges and water heaters, basement included. {quarter} a quarter load. Pick a time and book online.",
     "intro": "We remove old appliances and haul them off: washers, dryers, stoves, dishwashers, refrigerators, freezers and water heaters, anywhere in the St. Louis area. We take them from wherever they sit, basement laundry rooms included.",
     "jobMatch": "washer|dryer|appliance|stove|water heater",
     "faqIds": [
@@ -673,7 +679,10 @@
       }
     ],
     "load": "quarter",
-    "featured": true
+    "featured": true,
+    "posts": [
+      "holiday-appliance-swap-old-fridge"
+    ]
   },
   {
     "parent": "junk-removal",
@@ -720,7 +729,10 @@
         ]
       }
     ],
-    "load": "quarter"
+    "load": "quarter",
+    "posts": [
+      "holiday-appliance-swap-old-fridge"
+    ]
   },
   {
     "parent": "junk-removal",
@@ -766,7 +778,10 @@
         ]
       }
     ],
-    "load": "quarter"
+    "load": "quarter",
+    "posts": [
+      "after-christmas-clear-out"
+    ]
   },
   {
     "parent": "junk-removal",
@@ -1210,11 +1225,12 @@
     "short": "Shelving, tools, bins and old bikes, out so the car fits again.",
     "serviceType": "Garage cleanout",
     "h1": "Garage cleanouts in St. Louis, MO",
-    "metaTitle": "Garage Cleanout in St. Louis, MO",
+    "metaTitle": "Garage Cleanout Services in St. Louis, MO",
     "metaDescription": "Garage cleanouts in St. Louis: shelving, old tools, bins, bikes and boxes loaded and hauled in one visit, and the floor swept. Priced by the load.",
     "intro": "We clear out garages in one visit: shelving, old tools, bins, bikes, boxes and whatever has piled up, loaded and hauled away, then the floor swept. We work across St. Louis City, St. Louis County and St. Charles County, and the job is priced by how much of the truck it fills.",
     "jobMatch": "garage",
     "faqIds": [
+      "load-size",
       "recycling"
     ],
     "related": [
@@ -1233,10 +1249,20 @@
         ]
       },
       {
+        "id": "ready",
+        "h2": "How do you get a garage ready for a cleanout?",
+        "body": [
+          "Move what you're keeping to one side or one corner, and that's most of it. You don't have to sort the rest, bag it or drag it to the curb.",
+          "Go through the shelves and drawers for things that are easy to miss, like car titles, spare keys and the good tools. Tell us if anything has to be unbolted from a wall.",
+          "Want to see one done? Here's [a packed one-car garage we cleared, before and after](/blog/holiday-garage-cleanout/)."
+        ]
+      },
+      {
         "id": "cost",
         "h2": "How much does a garage cleanout cost?",
         "body": [
           "By the load. {fit:half:garage} {fit:full:garage} A partly full garage can be a quarter load at {quarter}. {examplesNote}",
+          "Got an old garage fridge or freezer? {freon} Leftover brick, concrete or shingles from a project? {heavy}",
           "Upload a few photos when you book. If the garage needs more or less truck than you picked, we tell you before we start, not after."
         ]
       },
@@ -1247,13 +1273,24 @@
           "We show up in your arrival window, walk the garage with you, confirm the price and start loading. Most of the time is carrying, and the crew moves fast. When the truck's loaded, we sweep the floor we cleared.",
           "Garage itself coming down? That's [garage demolition](/services/demolition/garage-demolition/). Basement too? See [basement cleanouts](/services/cleanouts/basement-cleanout/)."
         ]
+      },
+      {
+        "id": "timing",
+        "h2": "When can you clear out a garage?",
+        "body": [
+          "{hours}, in an arrival window you pick online. If there's an opening today, you'll see it on the booking page. You don't have to be home: leave us a way in, tell us what stays, and we call with the price before we load.",
+          "<!-- TODO(seo): need how long a one-car and a two-car garage cleanout usually take -->"
+        ]
       }
     ],
     "load": "half",
     "aliases": [
       "Garage cleanout"
     ],
-    "featured": true
+    "featured": true,
+    "posts": [
+      "holiday-garage-cleanout"
+    ]
   },
   {
     "parent": "cleanouts",
@@ -1268,7 +1305,8 @@
     "intro": "We clear out basements: old furniture, boxes, shelving, exercise equipment and years of storage, carried up the stairs and hauled away, anywhere in the St. Louis area. You don't lift anything, and the price is confirmed before we load.",
     "jobMatch": "basement",
     "faqIds": [
-      "inside"
+      "inside",
+      "more-than-expected"
     ],
     "related": [
       "garage-cleanout",
@@ -1285,10 +1323,32 @@
         ]
       },
       {
+        "id": "ready",
+        "h2": "What should you set aside before a basement cleanout?",
+        "body": [
+          "Pull out the boxes you haven't opened in years and give them a quick look. Photos, papers, tax records and keepsakes tend to end up in the basement. Put what you're keeping in one corner or one room, and tell us it stays.",
+          "Point out anything that isn't junk but looks like it: the sump pump, spare tile for the house, the storm windows. Then check for what we can't haul. {notAccepted}"
+        ]
+      },
+      {
+        "id": "how",
+        "h2": "How does a basement cleanout work?",
+        "body": [
+          "You point, we carry. No trips up the stairs for you."
+        ],
+        "steps": [
+          "Book online and pick a load size. Photos of the basement and the stairs help us plan.",
+          "We show up in your arrival window, walk the basement with you and confirm the price.",
+          "We carry everything up and out, load the truck and sweep the floor we cleared.",
+          "We haul it off. {recycling}"
+        ]
+      },
+      {
         "id": "cost",
         "h2": "How much does a basement cleanout cost?",
         "body": [
-          "By the load: {quarter}, {half}, {threeQuarter} or {full} for the full {maxYards}-yard truck. {fit:three-quarter:basement} If it's more than a truckload, the second load is priced the same way. {examplesNote}"
+          "By the load: {quarter}, {half}, {threeQuarter} or {full} for the full {maxYards}-yard truck. {fit:three-quarter:basement} If it's more than a truckload, the second load is priced the same way. {examplesNote}",
+          "Just a couch and a few chairs down there? That can be a quarter load. Got a basement fridge, freezer or dehumidifier? {freon}"
         ]
       },
       {
@@ -1298,9 +1358,22 @@
           "Wet carpet, soaked boxes and ruined furniture are a cleanout. We haul it out so the floor can dry. If the drywall, paneling or ceiling has to come out too, that's a [basement tear-out](/services/demolition/basement-tear-out/), quoted from photos.",
           "Heavy machines down there? See [exercise equipment removal](/services/junk-removal/exercise-equipment-removal/)."
         ]
+      },
+      {
+        "id": "timing",
+        "h2": "Finishing the basement or selling the house?",
+        "body": [
+          "Clear it before the contractor or the photographer shows up. We work {hours}, and the booking page shows every open window, same day when the schedule allows. Tell us your date when you book.",
+          "Whole house to empty, not just the basement? That's an [estate cleanout](/services/cleanouts/estate-cleanout/) or a [move-out cleanout](/services/cleanouts/moving-cleanout/).",
+          "<!-- TODO(seo): need how long a typical basement cleanout takes -->"
+        ]
       }
     ],
-    "load": "three-quarter"
+    "load": "three-quarter",
+    "featured": true,
+    "posts": [
+      "holiday-garage-cleanout"
+    ]
   },
   {
     "parent": "cleanouts",
@@ -1311,11 +1384,13 @@
     "serviceType": "Estate cleanout",
     "h1": "Estate cleanouts in St. Louis, MO",
     "metaTitle": "Estate Cleanout Services in St. Louis, MO",
-    "metaDescription": "Estate cleanouts in St. Louis: we work around the family, set aside what you're keeping and clear the rest of the house. Priced by the load, one crew.",
+    "metaDescription": "Estate cleanouts in St. Louis: we work around the family, set aside what you're keeping and clear the rest. Priced by the load, confirmed before we load.",
     "intro": "We clear out estates after a loved one passes or moves into care: furniture, belongings and years of storage, room by room, across St. Louis City, St. Louis County and St. Charles County. The family decides what stays. We take the rest and work around you, not the other way round.",
     "jobMatch": "estate|whole-house|downsizing",
     "faqIds": [
-      "more-than-expected"
+      "more-than-expected",
+      "home",
+      "estimates"
     ],
     "related": [
       "hoarder-cleanout",
@@ -1333,24 +1408,68 @@
         ]
       },
       {
+        "id": "process",
+        "h2": "How does an estate cleanout work?",
+        "body": [
+          "You make the decisions, we do the carrying. From first call to empty rooms, it goes like this."
+        ],
+        "steps": [
+          "Book online, or send photos for a free quote. A few pictures of each room, plus the basement and garage, tell us how much truck to plan for.",
+          "Walk the house with us, or go over it by phone. You say what stays, and any room you mark off-limits stays shut.",
+          "We tell you the price before anything is loaded. If it's more than you expected, you can say no or keep things back.",
+          "We carry it out from every floor, load the truck and sweep the space we cleared.",
+          "We haul it off. {recycling}"
+        ]
+      },
+      {
+        "id": "set-aside",
+        "h2": "What should you set aside before an estate cleanout?",
+        "body": [
+          "Start with what can't be replaced: photos, letters, family Bibles, jewelry, military items and handmade quilts. Then the papers: wills, deeds, titles, insurance policies and bank statements. Take them home if you can, or put them in one room and tell us to leave it alone.",
+          "Next, let family claim what they want and put aside anything you plan to donate. Our guide to [clearing a loved one's home](/blog/clearing-loved-ones-home-holidays/) goes room by room.",
+          "Garages and basements often hide things we can't haul. {notAccepted} Ask your city about household hazardous waste drop-off for those."
+        ]
+      },
+      {
         "id": "cost",
         "h2": "How much does an estate cleanout cost?",
         "body": [
           "Priced by the load, like everything we haul. {fit:full:estate} A full house often runs more than one truck, and each load is priced the same way: {full} for a full {maxYards}-yard truck. {examplesNote}",
-          "{confirm}"
+          "If the family has already taken most of it, you may need less truck. {fit:three-quarter:downsizing} A half load is {half} and a quarter is {quarter}.",
+          "Two things can add to that. {freon} {access}"
         ]
       },
       {
         "id": "help",
-        "h2": "Out-of-town family, realtors and executors",
+        "h2": "Out-of-town family and executors",
         "body": [
-          "You don't need to be there. Many estates are handled by family who live out of town, a realtor or an executor. Tell us how to get in and what stays, and we call to confirm the price before we load.",
+          "You don't need to be there. Many estates are handled by family who live out of town, or by an executor. Tell us how to get in and what stays, and we call to confirm the price before we load.",
+          "It helps to pick one person to make the calls on what stays and what goes. We'll work from that person's list, so nobody has to settle it in the driveway."
+        ]
+      },
+      {
+        "id": "realtors",
+        "h2": "Realtors: getting an estate ready to list",
+        "body": [
+          "Listing still full of furniture? Send photos and your listing or closing date with the booking, and we'll quote it from there. We're {insured}.",
+          "If the carpet, cabinets or an old shed has to go before the listing photos, the same crew does that too. See [carpet removal](/services/junk-removal/carpet-removal/), [cabinet removal](/services/demolition/cabinet-removal/) and [shed demolition](/services/demolition/shed-demolition/)."
+        ]
+      },
+      {
+        "id": "timing",
+        "h2": "How soon can you clear out an estate?",
+        "body": [
+          "As soon as the next open arrival window. The booking page shows what's open, same day when the schedule allows, and we work {hours}. If there's a sale date or a lease ending, tell us when you book.",
+          "<!-- TODO(seo): need how long a typical whole-house estate cleanout takes, and whether the crew can hold several days for one house -->",
           "Basement or garage packed too? Those are part of the same job: [basement cleanouts](/services/cleanouts/basement-cleanout/) and [garage cleanouts](/services/cleanouts/garage-cleanout/)."
         ]
       }
     ],
     "load": "full",
-    "featured": true
+    "featured": true,
+    "posts": [
+      "clearing-loved-ones-home-holidays"
+    ]
   },
   {
     "parent": "cleanouts",
@@ -2011,7 +2130,7 @@
         "id": "before",
         "h2": "Before a gut starts",
         "body": [
-          "Every utility in the area has to be shut off and capped. Permits vary from city to city. Tell us where the job is and we'll walk you through it.",
+          "Every utility in the area has to be shut off and capped. Permits vary from city to city. Tell us where the job is and we'll walk you through it, or check [demolition permits by city](/services/demolition/#permits-h).",
           "A gut disturbs every wall, ceiling and floor at once, so test first. That calls for an asbestos inspection before work starts. Testing and abatement aren't part of what we do, and we can't haul asbestos. Homes built before 1978 can have lead paint, so have painted surfaces tested before demo day and tell us what the results say."
         ]
       },

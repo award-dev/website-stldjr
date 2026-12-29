@@ -95,7 +95,8 @@ const homeBase = placeHref(site.city);
             <Fragment>
               <a class="link-u accent" href={subPath(s)}>{s.name.split(' ').map((w) => (/^[A-Z0-9]{2,}$/.test(w) ? w : w.toLowerCase())).join(' ')}</a>{i < all.length - 2 ? ', ' : i === all.length - 2 ? ' and ' : '.'}
             </Fragment>
-          ))}
+          ))}{' '}
+          Something to tear out? See what we do as a <a class="link-u accent" href="/services/demolition/">demolition contractor in St. Louis</a>. Remodel already done? The pile it left is <a class="link-u accent" href="/services/construction-debris-removal/">construction debris removal</a>.
         </p>
       )}
     </div>
