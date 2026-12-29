@@ -8,7 +8,7 @@ interface Props { pairs: { key: string; title: string; before: Project; after: P
 const { pairs } = Astro.props;
 const photo = (p: Project) => ({
   src: jobImage(p.file), alt: p.alt, widths: fitWidths(jobImage(p.file), [400, 640, 960]), quality: PHOTO_QUALITY,
-  sizes: '(min-width: 900px) 400px, 78vw', loading: 'lazy' as const, draggable: 'false' as const,
+  sizes: '(min-width: 900px) 420px, 78vw', loading: 'lazy' as const, draggable: 'false' as const,
 });
 ---
 <div class="ps" data-photo-stack>
@@ -32,18 +32,20 @@ const photo = (p: Project) => ({
 </div>
 
 <style>
-  .ps { display: grid; gap: 28px; justify-items: center; }
-  .ps__stack { position: relative; width: min(400px, 78vw); aspect-ratio: 4 / 5; margin: 8px 24px 0 0; cursor: pointer; }
+  .ps { display: grid; gap: 20px; justify-items: center; }
+  .ps__stack { position: relative; width: min(420px, 78vw); aspect-ratio: 3 / 4; margin-bottom: 24px; cursor: pointer; }
   .ps__card {
     position: absolute; inset: 0; margin: 0; overflow: hidden; border-radius: var(--radius-lg); background: var(--color-card);
     box-shadow: 0 24px 50px -24px rgb(0 0 0 / .9), 0 0 0 1px var(--color-line);
-    transform: translateX(calc(var(--p) * 18px)) rotate(calc(var(--p) * 3.5deg)) scale(calc(1 - var(--p) * .04));
+    /* Square and centred: each card behind is a little narrower and sits 12px lower. */
+    transform-origin: 50% 100%;
+    transform: translateY(calc(var(--p) * 12px)) scale(calc(1 - var(--p) * .05));
     z-index: calc(20 - var(--p));
-    transition: transform .55s cubic-bezier(.3, 1.25, .5, 1);
+    transition: transform .55s cubic-bezier(.2, .8, .2, 1);
   }
   /* Only the top three show, so the rest don't download until someone flips to them. */
   .ps__card[data-far] { display: none; }
-  .ps__card.away { transform: translateX(-112%) rotate(-10deg); transition: transform .28s ease-in; }
+  .ps__card.away { opacity: 0; transform: translateX(-60px); transition: transform .28s ease-in, opacity .28s ease-in; }
   .ps__card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; user-select: none; }
   .ps__after { position: absolute; inset: 0; clip-path: inset(0 0 0 100%); transition: clip-path .65s cubic-bezier(.6, 0, .2, 1); }
   .ps__card[aria-hidden] .ps__after { display: none; }
