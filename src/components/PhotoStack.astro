@@ -1,0 +1,111 @@
+---
+// Before/after job photos in a stack: tap to see the finished job, then flip to the next one.
+import { Image } from 'astro:assets';
+import { jobImage, fitWidths, PHOTO_QUALITY } from '../lib/images';
+import type { Project } from '../data/projects';
+
+interface Props { pairs: { key: string; title: string; before: Project; after: Project }[] }
+const { pairs } = Astro.props;
+const photo = (p: Project) => ({
+  src: jobImage(p.file), alt: p.alt, widths: fitWidths(jobImage(p.file), [400, 640, 960]), quality: PHOTO_QUALITY,
+  sizes: '(min-width: 900px) 400px, 78vw', loading: 'lazy' as const, draggable: 'false' as const,
+});
+---
+<div class="ps" data-photo-stack>
+  <div class="ps__stack" data-cards>
+    {pairs.map((p, i) => (
+      <figure class="ps__card" style={`--p:${i}`} data-title={p.title} data-far={i > 2 ? '' : undefined} aria-hidden={i > 0 ? 'true' : undefined}>
+        <Image {...photo(p.before)} />
+        <div class="ps__after" aria-hidden="true"><Image {...photo(p.after)} /></div>
+        <span class="ps__tag" data-tag aria-hidden="true">Before</span>
+      </figure>
+    ))}
+  </div>
+  <div class="ps__foot">
+    <p class="ps__title" data-name>{pairs[0]?.title}</p>
+    <div class="ps__row">
+      <button type="button" class="btn btn-accent" data-flip>Show after</button>
+      {pairs.length > 1 && <button type="button" class="btn btn-ghost" data-next>Next job</button>}
+    </div>
+    <p class="sr-only" role="status" data-say></p>
+  </div>
+</div>
+
+<style>
+  .ps { display: grid; gap: 28px; justify-items: center; }
+  .ps__stack { position: relative; width: min(400px, 78vw); aspect-ratio: 4 / 5; margin: 8px 24px 0 0; cursor: pointer; }
+  .ps__card {
+    position: absolute; inset: 0; margin: 0; overflow: hidden; border-radius: var(--radius-lg); background: var(--color-card);
+    box-shadow: 0 24px 50px -24px rgb(0 0 0 / .9), 0 0 0 1px var(--color-line);
+    transform: translateX(calc(var(--p) * 18px)) rotate(calc(var(--p) * 3.5deg)) scale(calc(1 - var(--p) * .04));
+    z-index: calc(20 - var(--p));
+    transition: transform .55s cubic-bezier(.3, 1.25, .5, 1);
+  }
+  /* Only the top three show, so the rest don't download until someone flips to them. */
+  .ps__card[data-far] { display: none; }
+  .ps__card.away { transform: translateX(-112%) rotate(-10deg); transition: transform .28s ease-in; }
+  .ps__card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; user-select: none; }
+  .ps__after { position: absolute; inset: 0; clip-path: inset(0 0 0 100%); transition: clip-path .65s cubic-bezier(.6, 0, .2, 1); }
+  .ps__card[aria-hidden] .ps__after { display: none; }
+  .ps__card.done .ps__after { clip-path: inset(0); }
+  .ps__tag { position: absolute; left: 14px; top: 14px; padding: 6px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; background: rgb(0 0 0 / .72); }
+  .ps__card.done .ps__tag { background: var(--color-accent); color: var(--color-on-accent); }
+  .ps__foot { display: grid; gap: 16px; justify-items: center; text-align: center; }
+  .ps__title { font-family: var(--font-display); font-weight: 600; font-size: 1.15rem; letter-spacing: -.02em; }
+  .ps__row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+  .ps__row .btn { min-width: 148px; }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-photo-stack]').forEach((root) => {
+    const get = (s: string) => root.querySelector<HTMLElement>(s);
+    const flip = get('[data-flip]')!;
+    const say = get('[data-say]')!;
+    let cards = [...root.querySelectorAll<HTMLElement>('.ps__card')];
+    let busy = false;
+
+    const isDone = (c: HTMLElement) => c.classList.contains('done');
+    function show(c: HTMLElement, done: boolean) {
+      c.classList.toggle('done', done);
+      c.querySelector('[data-tag]')!.textContent = done ? 'After' : 'Before';
+      c.querySelector(':scope > img')!.setAttribute('aria-hidden', String(done));
+      c.querySelector('.ps__after')!.setAttribute('aria-hidden', String(!done));
+    }
+    function lay() {
+      cards.forEach((c, i) => {
+        c.style.setProperty('--p', String(i));
+        c.toggleAttribute('data-far', i > 2);
+        if (i) c.setAttribute('aria-hidden', 'true');
+        else c.removeAttribute('aria-hidden');
+      });
+      get('[data-name]')!.textContent = cards[0].dataset.title!;
+      flip.textContent = isDone(cards[0]) ? 'Show before' : 'Show after';
+    }
+    const announce = () => { say.textContent = `${cards[0].dataset.title}: ${isDone(cards[0]) ? 'after' : 'before'}`; };
+
+    function turn() {
+      if (busy) return;
+      show(cards[0], !isDone(cards[0]));
+      flip.textContent = isDone(cards[0]) ? 'Show before' : 'Show after';
+      announce();
+    }
+    async function next() {
+      if (busy) return;
+      busy = true;
+      const top = cards.shift()!;
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        top.classList.add('away');
+        await new Promise((r) => setTimeout(r, 280));
+      }
+      cards.push(top);
+      show(top, false);
+      top.classList.remove('away');
+      lay();
+      announce();
+      busy = false;
+    }
+    flip.addEventListener('click', turn);
+    get('[data-cards]')!.addEventListener('click', turn);
+    get('[data-next]')?.addEventListener('click', next);
+  });
+</script>

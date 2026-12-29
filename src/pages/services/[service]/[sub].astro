@@ -1,4 +1,5 @@
 ---
+import { arrow } from '../../../lib/arrow';
 // Service sub-pages (/services/<parent>/<slug>/) for junk removal, cleanouts and demolition, driven by
 // site-data/subservices.json.
 // Job photos come from projects.ts entries that list this page in `subs`; pages without any keep a TODO. FAQs only from confirmed items.
@@ -59,7 +60,6 @@ const serviceSchema = {
   areaServed: site.serviceArea.map((a) => ({ '@type': a.type, name: `${a.name}, ${site.region}` })),
   isRelatedTo: { '@id': `${site.url}${parentPath}#service` },
 };
-const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>';
 ---
 <Base title={sub.metaTitle} description={sub.metaDescription} breadcrumbs={crumbs} schema={[serviceSchema, ...(faqs.length ? [faqSchema(faqs)] : [])]}>
   <PageHero title={sub.h1} lead={intro} crumbs={crumbs} background={parent.cover} eyebrow={isDemo ? site.slogan : undefined}>

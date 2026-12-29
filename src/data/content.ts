@@ -43,7 +43,8 @@ export const content = {
     heroVideos: [] as string[],
     railExclude: [] as string[],
     marquee: ['Junk removal', 'Cleanouts', 'Demolition', 'Construction debris', 'Hot tubs', 'Sheds & decks', 'Appliances', 'Estates'],
-    pairs: ['webster-groves-bathroom', 'house-cleanout-basement-bedroom'] as string[],
+    /** Before/after stack, first card first. Keys are the `pair` names in projects.ts; titles are in site.ts. */
+    pairs: ['maryland-heights-garage', 'webster-groves-bathroom', 'manchester-storage-unit', 'st-charles-bathroom', 'house-cleanout-basement-bedroom'] as string[],
     wall: ['junk-removal/couch-carry.webp', 'demolition/ladue-curved-shower-demo.jpg', 'demolition/crew-removing-door-trim.jpg', 'crew/truck.webp', 'junk-removal/ofallon-carpet-removal-living-room.jpg', 'junk-removal/florissant-sleigh-bed-removal.jpg', 'demolition/st-louis-kitchen-demo.jpg', 'construction-debris/loaded-bed.webp', 'cleanouts/sweep.webp', 'crew/team.webp'],
     steps: [
       ['Pick a load size', `Choose 1/4, 1/2, 3/4 or a full ${pricing.maxCubicYards}-yard truck and see the price. Add a few photos if you're not sure.`],

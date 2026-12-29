@@ -239,6 +239,16 @@ export function initBooking(root: HTMLElement) {
     setError(f, msg);
     return !msg;
   }
+  /** One short shake on whatever needs a look (nothing moves with reduced motion on). */
+  function shake(el: Element | null | undefined) {
+    if (!(el instanceof HTMLElement) || reduced()) return;
+    el.classList.remove("shake");
+    void el.offsetWidth;
+    el.classList.add("shake");
+    el.addEventListener("animationend", (e) => { if (e.target === el) el.classList.remove("shake"); }, { once: true });
+  }
+  const shakeField = (f: string) => shake($(`[data-error="${f}"]`)?.closest(".field") || $(`[data-field="${f}"]`) || $(`[data-error="${f}"]`));
+
   function validateStep(step: string, focus = true) {
     const fields = STEP_FIELDS[step] || [];
     const bad = fields.filter((f) => !validateField(f));
@@ -246,6 +256,7 @@ export function initBooking(root: HTMLElement) {
       const first = bad[0];
       const el = (form.querySelector(`[name="${first}"]:not([type=hidden])`) as HTMLElement) || $(`[data-field="${first}"] input`) || $(`[data-error="${first}"]`);
       el?.focus?.({ preventScroll: false });
+      bad.forEach(shakeField);
       if (first === "slot") $("[data-days]")?.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" });
       track(isBook ? "booking_validation_error" : "quote_validation_error", { step, field: first });
     }
@@ -662,6 +673,17 @@ export function initBooking(root: HTMLElement) {
     el.hidden = false;
     el.setAttribute("role", "alert");
     el.scrollIntoView({ block: "center", behavior: reduced() ? "auto" : "smooth" });
+    shake(nextBtn);
+  }
+
+  /** The button shows a tick just long enough to read, then the confirmation screen opens. */
+  async function showSent(label: string) {
+    setBusy(true, label);
+    spinner.hidden = true;
+    $("[data-sent-tick]")!.removeAttribute("hidden");
+    nextBtn.dataset.sent = "";
+    $("[data-announce]")!.textContent = label;
+    await new Promise((r) => setTimeout(r, 700));
   }
 
   async function waitForUploads() {
@@ -732,7 +754,9 @@ export function initBooking(root: HTMLElement) {
       done = true;
       clearSaved();
       track("booking_complete", { service: state.service, load: state.load, mode: data.mode });
+      setBusy(true, "Booking…");
       if (usingCrm()) await fromCrm(data);
+      await showSent("Booked");
       return renderBooked(data);
     }
     track("booking_error", { code: data.code || `http_${res.status}` });
@@ -819,7 +843,7 @@ export function initBooking(root: HTMLElement) {
           setBusy(false, "Send quote request");
           const first = Object.keys(d.fields)[0];
           show(cfg.steps.indexOf(FIELD_STEP[first] || "review"), -1);
-          setTimeout(() => Object.entries(d.fields).forEach(([f, m]) => setError(f, String(m))), 60);
+          setTimeout(() => Object.entries(d.fields).forEach(([f, m]) => { setError(f, String(m)); shakeField(f); }), 60);
           toast(d.message || "Some details need fixing.", { tone: "error" });
           return;
         }
@@ -839,6 +863,7 @@ export function initBooking(root: HTMLElement) {
       done = true;
       clearSaved();
       track("quote_complete", { service: state.service, load: state.load });
+      await showSent("Sent");
       renderQuoted();
     } catch (e: any) {
       setBusy(false, "Send quote request");
