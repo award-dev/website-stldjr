@@ -1,4 +1,5 @@
 ---
+import { arrow } from '../lib/arrow';
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import ServiceCards from '../components/ServiceCards.astro';
@@ -9,9 +10,9 @@ import NextAvailable from '../components/NextAvailable.astro';
 import ServiceAreaBlock from '../components/ServiceAreaBlock.astro';
 import Reviews from '../components/Reviews.astro';
 import Gallery from '../components/react/Gallery.tsx';
-import BeforeAfter from '../components/react/BeforeAfter.tsx';
-import { jobImage, projectFor, fitWidths, PHOTO_QUALITY, pairs } from '../lib/images';
-import { galleryPhotos, pairImages } from '../lib/media';
+import PhotoStack from '../components/PhotoStack.astro';
+import { jobImage, projectFor, fitWidths, pairs } from '../lib/images';
+import { galleryPhotos } from '../lib/media';
 import { services, site, primaryAction, secondaryAction, pairTitles } from '../data/site';
 import { content } from '../data/content';
 import { pricing, minimum, loads, faqSchema } from '../lib/site';
@@ -21,15 +22,15 @@ import { placeHref } from '../lib/locations';
 
 const h = content.home;
 const wall = await galleryPhotos(h.wall.map(projectFor));
-const homePairs = await Promise.all(
-  pairs().filter((p) => h.pairs.includes(p.key)).map(async (p) => ({ key: p.key, ...(await pairImages(p.before, p.after)) })),
-);
+const homePairs = h.pairs
+  .map((key) => pairs().find((p) => p.key === key))
+  .filter((p) => p !== undefined)
+  .map((p) => ({ ...p, title: pairTitles[p.key] ?? 'Before and after' }));
 const heroImg = jobImage(h.heroPhoto);
 const g = await googleReviews();
 const googleLine = g?.rating && g.count ? `${g.rating.toFixed(1)} stars on Google (${g.count} reviews)` : '';
 const trust = [googleLine, site.credentials, h.areaLine].filter(Boolean).join(' · ');
 const fromPrice = loads[0]?.priceLine.amount;
-const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>';
 // The city page for our home base (business.json address), linked from "Where we work" with the words people search.
 const homeBase = placeHref(site.city);
 ---
@@ -44,7 +45,7 @@ const homeBase = placeHref(site.city);
         {trust && <p class="tag"><span class="dot"></span>{trust}</p>}
         <h1 id="hero-h" class="hero__h1">
           <span class="hero__kicker">{h.kicker}</span>
-          <span class="display-xl hero__big">{h.headline}<br /><span class="accent">{h.headlineAccent}</span></span>
+          <span class="display-xl hero__big"><span class="rise"><span>{h.headline}</span></span>{' '}<span class="rise accent"><span>{h.headlineAccent}</span></span></span>
         </h1>
         <p class="lead">{h.lead}</p>
         <div class="btn-row">
@@ -102,21 +103,13 @@ const homeBase = placeHref(site.city);
 
   {homePairs.length > 0 && (
     <section class="section-tight" aria-labelledby="ba-h">
-      <div class="shell">
-        <div class="head-row">
-          <div class="head" data-reveal>
-            <h2 id="ba-h" class="display-lg">Before &amp; after</h2>
-            <p class="lead">A bathroom we tore out and a basement bedroom we cleared out, both in Webster Groves. Drag the handle on each to see the room before and after.</p>
-          </div>
-          <a href="/service-areas/webster-groves/" class="link-arrow" data-reveal>More about Webster Groves<Fragment set:html={arrow} /></a>
+      <div class="shell ba-split">
+        <div class="head" data-reveal>
+          <h2 id="ba-h" class="display-lg">Before &amp; after</h2>
+          <p class="lead">Photos from our own jobs around St. Louis. Tap a photo to see it after we were done, then flip to the next one.</p>
+          <a href="/projects/#before-after" class="link-arrow">See every before and after<Fragment set:html={arrow} /></a>
         </div>
-        <div class="pairs">
-          {homePairs.map((p, i) => (
-            <div data-reveal style={`--d:${i * 90}ms`}>
-              <BeforeAfter client:visible before={p.before} after={p.after} title={pairTitles[p.key] ?? 'Before and after'} />
-            </div>
-          ))}
-        </div>
+        <div data-reveal style="--d:90ms"><PhotoStack pairs={homePairs} /></div>
       </div>
     </section>
   )}
@@ -224,7 +217,12 @@ const homeBase = placeHref(site.city);
   .hero__copy { display: grid; gap: 28px; align-content: center; min-width: 0; }
   .hero__h1 { display: grid; gap: 18px; }
   .hero__kicker { font-family: var(--font-sans); font-size: clamp(1rem, .95rem + .3vw, 1.2rem); font-weight: 500; letter-spacing: 0; color: var(--color-accent-ink); }
-  .hero__big { display: block; font-size: clamp(2.8rem, 1.2rem + 5.4vw, 6rem); }
+  .hero__big { display: grid; font-size: clamp(2.8rem, 1.2rem + 5.4vw, 6rem); }
+  /* The headline rises in once, line by line, when the page opens. */
+  .rise { display: block; overflow: clip; padding-block: .06em .16em; margin-block: -.06em -.16em; }
+  .rise > span { display: block; animation: rise .8s var(--ease-out-expo) both; }
+  .rise + .rise > span { animation-delay: .12s; }
+  @keyframes rise { from { transform: translateY(115%); } }
   .hero__sub { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
   .hero__tool { min-width: 0; max-width: 560px; width: 100%; justify-self: end; }
   @media (max-width: 1023px) { .hero__tool { justify-self: start; } }
@@ -246,8 +244,9 @@ const homeBase = placeHref(site.city);
   .facts dt { font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 1.5rem + 1.6vw, 2.8rem); letter-spacing: -0.04em; line-height: 1; color: var(--color-accent-ink); }
   .facts dd { margin: 0; color: var(--color-muted); font-size: 15px; }
 
-  .pairs { display: grid; gap: 40px 24px; }
-  @media (min-width: 900px) { .pairs { grid-template-columns: 1fr 1fr; } }
+  .ba-split { display: grid; gap: 32px 72px; align-items: center; }
+  .ba-split .head { margin-bottom: 0; }
+  @media (min-width: 900px) { .ba-split { grid-template-columns: minmax(0, 1fr) 420px; } }
   .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
   @media (min-width: 640px) { .steps { grid-template-columns: 1fr 1fr; } }
   @media (min-width: 1100px) { .steps { grid-template-columns: repeat(4, 1fr); } }

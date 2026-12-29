@@ -1,4 +1,5 @@
 ---
+import { arrow } from '../lib/arrow';
 // Real reviews only: Google reviews (word for word, credited) or manual entries from config/reviews.json.
 // Google: fetched at build time (src/lib/reviews.ts); if that failed, loaded in the browser from /api/reviews.
 import { reviews, business } from '../lib/site';
@@ -15,7 +16,6 @@ const writeUrl = business.links.googleReviewUrl;
 const fmt = (r: GoogleReview) => r.relative || (r.date ? new Date(r.date).toLocaleDateString('en-US', { month: 'short', year: 'numeric' }) : '');
 const star = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.8-4.3 4.1 1 5.8L12 16.7l-5.2 2.8 1-5.8-4.3-4.1 5.9-.8L12 3.5Z"/></svg>';
 const stars = (n: number) => Array.from({ length: 5 }, (_, i) => `<span class="${i < n ? 'on' : 'off'}">${star}</span>`).join('');
-const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>';
 ---
 <div class="rv" data-reviews={live && !g ? 'live' : undefined} data-limit={limit}>
   <div class="rv__summary" data-rv-summary hidden={!g?.rating}>

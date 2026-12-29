@@ -1,4 +1,5 @@
 ---
+import { arrow } from '../lib/arrow';
 import { Image, getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
@@ -41,7 +42,6 @@ const aboutPage = {
   },
 };
 const v = a.vendor;
-const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>';
 const ext = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8" /></svg>';
 ---
 <Base title={a.metaTitle} description={a.description} breadcrumbs={crumbs} schema={[aboutPage]}>

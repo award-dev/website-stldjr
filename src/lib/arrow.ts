@@ -1,0 +1,2 @@
+/** The arrow in buttons and links: a chevron that grows a shaft when someone points at it, tabs to it or presses it. Motion in global.css. */
+export const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path class="arrow-shaft" d="M5 12h14" pathLength="1" /><path class="arrow-head" d="M13 6l6 6-6 6" /></svg>';

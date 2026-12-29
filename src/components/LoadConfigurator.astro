@@ -1,4 +1,5 @@
 ---
+import { arrow } from '../lib/arrow';
 import LoadViz from "./LoadViz.astro";
 import Icon from "./Icon.astro";
 import OwnerNote from "./OwnerNote.astro";
@@ -62,7 +63,7 @@ const payload = loads.map((l) => ({
 
   <div class="cfg-cta">
     <a href={`/book/?load=${start.id}`} class="btn btn--green btn--lg" data-link="book" data-track="cta_click" data-track-cta="book" data-track-location={`configurator-${variant}`}>
-      <span data-out="bookLabel">Book a {start.short} load</span><Icon name="arrow" class="arrow" />
+      <span data-out="bookLabel">Book a {start.short} load</span><Fragment set:html={arrow} />
     </a>
     <a href={`/quote/?load=${start.id}`} class="btn btn--ghost btn--lg" data-link="quote" data-track="cta_click" data-track-cta="quote" data-track-location={`configurator-${variant}`}>Get a quote</a>
   </div>

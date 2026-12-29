@@ -1,4 +1,5 @@
 ---
+import { arrow } from '../lib/arrow';
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import { site } from '../data/site';
@@ -11,7 +12,6 @@ const countyRegions = andList(areas.regions.filter((r) => r.id.startsWith('count
 const openHours = hoursSummary().filter((h) => h.hours !== 'Closed').map((h) => `${h.days}, ${h.hours}`).join('; ');
 const crumbs = [{ name: 'Home', href: '/' }, { name: 'Contact', href: '/contact/' }];
 const contactPage = { '@type': 'ContactPage', name: 'Contact', url: `${site.url}/contact/`, about: { '@id': `${site.url}/#business` } };
-const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>';
 ---
 <Base title={pg.title} description={pg.description} breadcrumbs={crumbs} schema={[contactPage]} cta={false}>
   <PageHero title={pg.heading} lead={pg.lead} crumbs={crumbs} />

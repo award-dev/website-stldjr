@@ -94,7 +94,6 @@
   }
   .btn:active { transform: scale(.97); }
   .btn svg { width: 18px; height: 18px; flex-shrink: 0; transition: transform .35s var(--ease-out-expo); }
-  .btn:hover svg.arrow { transform: translateX(3px); }
   .btn-accent { background: var(--color-accent); color: var(--color-on-accent); box-shadow: 0 10px 40px -12px rgb(var(--accent-2-rgb) / 0.75); }
   .btn-accent:hover { background: var(--color-accent-2); box-shadow: 0 14px 50px -10px rgb(var(--accent-2-rgb) / 0.9); transform: translateY(-2px); }
   .btn-ghost { background: rgb(255 255 255 / 0.07); color: var(--color-fg); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.16); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
@@ -104,7 +103,12 @@
 
   .link-arrow { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--color-fg); }
   .link-arrow svg { width: 18px; height: 18px; color: var(--color-accent-ink); transition: transform .35s var(--ease-out-expo); }
-  .link-arrow:hover svg { transform: translateX(4px); }
+
+  /* The arrow opens up: a chevron at rest, a full arrow under a mouse, the keyboard or a thumb. */
+  .arrow-shaft { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; transition: stroke-dashoffset .35s var(--ease-out-expo), opacity .1s; }
+  .arrow-head { transform: translateX(-6px); transition: transform .35s var(--ease-out-expo); }
+  :is(.btn, .link-arrow):is(:hover, :focus-visible, :active) .arrow-shaft { stroke-dashoffset: 0; opacity: 1; }
+  :is(.btn, .link-arrow):is(:hover, :focus-visible, :active) .arrow-head { transform: none; }
   .link-u { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .4s var(--ease-out-expo); }
   .link-u:hover { background-size: 100% 1px; }
 

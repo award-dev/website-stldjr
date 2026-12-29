@@ -1,4 +1,5 @@
 ---
+import { arrow } from '../../lib/arrow';
 import { Image, getImage } from 'astro:assets';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
@@ -51,7 +52,6 @@ const posting = {
   isPartOf: { '@id': `${site.url}/blog/#blog` },
   ...(service ? { about: { '@id': `${site.url}/services/${service.slug}/#service` } } : {}),
 };
-const arrow = '<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6" /></svg>';
 ---
 <Base title={d.title} description={d.description} breadcrumbs={crumbs} schema={[posting]} shareImage={d.cover} ogAlt={d.coverAlt} ogType="article">
   <PageHero title={d.title} lead={d.description} crumbs={crumbs} image={d.cover} imageAlt={d.coverAlt} longTitle>

@@ -332,6 +332,7 @@ const config = {
         <button type="submit" class="btn btn--green btn--lg btn--block" data-next>
           <span data-next-label>Continue</span>
           <span class="spinner" data-spinner hidden></span>
+          <span class="sent-tick" data-sent-tick aria-hidden="true" hidden><svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7" pathLength="1" /></svg></span>
         </button>
       </div>
     </form>
@@ -455,6 +456,7 @@ const config = {
   .submit-error { padding: 16px; border-radius: var(--r-2); background: var(--danger-soft); color: #5c140f; }
 
   /* Actions: sticky on phones so Continue is always under the thumb */
+  .bk-actions [hidden] { display: none; }
   .bk-actions { position: sticky; bottom: 0; z-index: 4; padding: 12px 0 calc(12px + env(safe-area-inset-bottom)); margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter); background: linear-gradient(to top, var(--paper) 70%, transparent); }
   @media (min-width: 1020px) { .bk-actions { position: static; background: none; margin: 0; padding: 8px 0 0; } .bk-actions .btn { width: auto; min-width: 240px; } }
 

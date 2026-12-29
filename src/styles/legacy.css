@@ -184,8 +184,6 @@ ul[role="list"], ol[role="list"] { list-style: none; padding: 0; margin: 0; }
 .btn--lg { min-height: 56px; padding: 0 28px; font-size: 1.03rem; }
 .btn--sm { min-height: 40px; padding: 0 16px; font-size: 0.9rem; }
 .btn--block { width: 100%; }
-.btn .arrow { transition: transform var(--t-med) var(--ease-out); }
-.btn:hover .arrow { transform: translateX(3px); }
 
 .link {
   color: var(--green-ink);
@@ -269,6 +267,16 @@ ul[role="list"], ol[role="list"] { list-style: none; padding: 0; margin: 0; }
   font-weight: 500;
 }
 .field-error:empty { display: none; }
+
+/* A field that needs a look gives one short shake beside its message. */
+.shake { animation: shake .42s; }
+@keyframes shake { 20% { transform: translateX(-7px); } 40% { transform: translateX(6px); } 60% { transform: translateX(-4px); } 80% { transform: translateX(2px); } }
+
+/* The send button once the request is in. */
+.sent-tick svg { display: block; width: 22px; height: 22px; }
+.sent-tick path { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; animation: sent-draw .4s .05s both; }
+@keyframes sent-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.btn[data-sent]:disabled { opacity: 1; }
 
 /* Choice tiles (radio/checkbox as large touch targets) */
 .choices { display: grid; gap: 10px; }
