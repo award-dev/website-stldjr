@@ -59,7 +59,7 @@
     "h1": "Kitchen demolition in St. Louis, MO",
     "metaTitle": "Kitchen Demolition in St. Louis, MO",
     "metaDescription": "Kitchen demolition in St. Louis: cabinets, countertops, backsplash, flooring and appliances torn out and hauled so the room is ready for your remodel.",
-    "intro": "We take out cabinets, countertops, backsplash, flooring and appliances and haul them away, so the kitchen is ready for the remodel. The work covers St. Louis City, St. Louis County and St. Charles County, the labor is quoted from photos, and the haul is priced by the load.",
+    "intro": "We take kitchens apart for remodels: cabinets, countertops, backsplash, flooring and old appliances, hauled off on our own truck so your contractor walks into an empty room. Send photos of each wall and we'll quote the labor.",
     "jobMatch": "kitchen",
     "faqIds": [
       "construction-debris"
@@ -83,16 +83,32 @@
         "id": "cost",
         "h2": "How much does kitchen demolition cost?",
         "body": [
-          "Taking the kitchen apart is labor, quoted per job from photos. The haul is by the load, from {quarter} for a quarter of the truck to {full} for a full one. {fit:three-quarter:kitchen} {examplesNote}",
-          "{heavy} Old appliances can go on the same truck. {freon}"
+          "Two numbers: labor to take it apart, and the truck. {fit:three-quarter:kitchen} {examplesNote}",
+          "Weight is what surprises people. Granite and quartz run close to 20 pounds a square foot at the usual thickness, and a tile floor set in mortar is heavier than it looks. {heavy} {freon}"
+        ]
+      },
+      {
+        "id": "order",
+        "h2": "What order does a kitchen come out in?",
+        "body": [
+          "Most kitchens come apart from the loose things to the fixed ones. It helps to know, because each step is a place you can tell us to stop."
+        ],
+        "steps": [
+          "Appliances, once the gas and water are disconnected.",
+          "Sink and countertops. Stone usually comes off in sections.",
+          "Wall cabinets, then base cabinets and the island.",
+          "Backsplash. The drywall behind old tile often comes with it, so plan on patching.",
+          "Soffits, if they're going. They can hide ducts, pipes or wiring, so somebody should look inside before they're cut.",
+          "Flooring last. A floor that runs under the cabinets is easier to take up once they're gone."
         ]
       },
       {
         "id": "prep",
         "h2": "Getting ready for a kitchen tear-out",
         "body": [
-          "Shut off and cap the water and gas to the kitchen, and the electric to the circuits we're cutting. Empty the cabinets and the pantry. Send photos of each wall, the floor and the ceiling, and tell us what the remodel is keeping. Permit rules depend on your city and the job, and we'll walk you through what yours needs. We don't pull City of St. Louis demolition permits.",
-          "Older kitchens can have vinyl flooring or adhesive that contains asbestos, so have an inspector test the floor before the tear-out; asbestos testing, removal and hauling aren't something we do. If the house is from before 1978, test the painted surfaces for lead as well. Only replacing the cabinets? See [cabinet removal](/services/demolition/cabinet-removal/)."
+          "Have the gas, the water and the circuits in that room shut off and capped. Empty the cabinets and the pantry, and plan on being without a sink until the new one is in.",
+          "Swapping cabinets on the same walls is one thing for a building department. Moving or removing a wall is another, and the City of St. Louis wants a building permit for that. We don't pull City demolition permits, so settle that with your contractor first. Our [permit guide](/guides/demolition-permits-st-louis/) covers the towns we've checked.",
+          "Sheet vinyl and black floor adhesive in an older kitchen can contain asbestos. Get the floor tested before anyone pulls it up; that's an inspector's job, not ours. Before 1978, check the paint for lead too. Only replacing the cabinets? See [cabinet removal](/services/demolition/cabinet-removal/)."
         ]
       }
     ],
@@ -505,7 +521,7 @@
         "h2": "The shed and what's in it",
         "body": [
           "Walls, roof, door and floor come apart, and everything gets loaded and hauled. Whatever's still inside can go on the same truck: old mowers, lumber, broken tools, boxes. Tell us if anything in there is staying.",
-          "Sheds collect things we can't take, like liquid paint, gasoline and chemicals. Pull those out before we come."
+          "Sheds collect things we can't take, like liquid paint, gasoline and chemicals. Pull those out before we come, and see [where to take old paint and gas](/guides/hazardous-waste-disposal-st-louis/)."
         ]
       },
       {
@@ -538,7 +554,7 @@
     "h1": "Hot tub removal in St. Louis, MO",
     "metaTitle": "Hot Tub Removal & Haul-Away, St. Louis MO",
     "metaDescription": "Hot tub removal in St. Louis: we cut it down on site when it won't come out whole, then haul it away. Labor quoted from photos, haul priced by the load.",
-    "intro": "We take out old hot tubs and haul them away across St. Louis City, St. Louis County and St. Charles County. When a tub can't come out in one piece, we cut it down on site. The cut-down is quoted from photos, and the haul is priced by the load.",
+    "intro": "We take out old hot tubs, working or not. If yours can't leave the yard in one piece, we cut it down where it sits and carry it out in sections.",
     "jobMatch": "",
     "faqIds": [
       "demolition-pricing",
@@ -561,7 +577,7 @@
         "id": "cost",
         "h2": "How much does hot tub removal cost?",
         "body": [
-          "The cut-down is labor, quoted per job from photos. The haul is by the load, from {quarter} for a quarter of the truck to {full} for the whole {maxYards}-yard truck. Send a photo and we'll tell you the load size and the price before we start."
+          "It depends on one question: does it need to be cut up? If it does, that's demolition labor, and we price it from your photos. If it slides out whole, you only pay for the truck space, which starts at {quarter}. A pad or a deck coming out with it adds to both."
         ]
       },
       {
@@ -574,7 +590,7 @@
       },
       {
         "id": "changes",
-        "h2": "What changes the price?",
+        "h2": "What makes one hot tub harder than another?",
         "body": [
           "Mostly how hard it is to reach. {access} A tub on a patio next to the driveway is a quick job. One sunk into a deck, down a hill or in a basement is not.",
           "It also depends on what else goes. A gazebo, a [deck](/services/demolition/deck-demolition/) or the [concrete pad](/services/demolition/concrete-removal/) under the tub can come out in the same visit. Concrete is heavy material, so it costs more to haul."
@@ -626,7 +642,7 @@
         "id": "what",
         "h2": "What furniture we take",
         "body": [
-          "Couches and sectionals, recliners, beds and frames, dressers, armoires, dining sets, desks, bookcases and patio furniture. Solid wood or particleboard, in one piece or already taken apart.",
+          "Couches and sectionals, recliners, beds and frames, dressers, armoires, dining sets, desks, bookcases and patio furniture. Solid wood or particleboard, in one piece or already taken apart. If it's good enough to give away, check [who picks up furniture donations](/guides/furniture-donation-pickup-st-louis/) first.",
           "It doesn't have to be at the curb. We bring it down from the bedroom, up from the basement or out of the garage. For a sofa on its own, see [couch and sofa removal](/services/junk-removal/couch-removal/). A mattress set can ride along on the same truck: [mattress removal](/services/junk-removal/mattress-removal/)."
         ]
       },
@@ -679,7 +695,7 @@
         "h2": "Sectionals, sleepers and recliners",
         "body": [
           "Any size: a loveseat, a three-piece sectional, a sleeper sofa with the steel frame still inside or a power recliner. Stained, torn or just out of style, it doesn't matter.",
-          "Sectionals come apart at the joints, and we carry each piece out separately. Tight stairwells and narrow doorways are normal; tell us about them when you book so we send the right crew. {access}"
+          "Sectionals come apart at the joints, and we carry each piece out separately. Check under the cushions and inside the sleeper mechanism for remotes and change before we get there. {access}"
         ]
       },
       {
@@ -691,12 +707,49 @@
         ]
       },
       {
-        "id": "donate",
-        "h2": "Can the couch be donated instead?",
+        "id": "options",
+        "h2": "How do you get rid of a couch in St. Louis?",
         "body": [
-          "If it's clean and in good shape, a local charity might take it, and that's worth a call first. Many won't take upholstered furniture with stains, tears or pet damage, and that's usually when people call us.",
-          "{notAccepted} Pull out loose items from under the cushions and the sleeper mechanism before we arrive."
-        ]
+          "Four ways, starting with the free ones. If yours is clean and can wait a few weeks, try donating it first."
+        ],
+        "table": {
+          "caption": "Ways to get rid of a couch in St. Louis",
+          "head": [
+            "Option",
+            "Cost",
+            "Good to know"
+          ],
+          "rows": [
+            {
+              "name": "Donate it",
+              "cells": [
+                "[Free from a porch or garage, $35 if Home Sweet Home comes inside](https://homesweethomestl.org/pickup-request/)",
+                "It has to be free of stains and tears, and several charities refuse sleeper sofas. [See who picks up couches](/guides/furniture-donation-pickup-st-louis/)."
+              ]
+            },
+            {
+              "name": "City bulk pickup",
+              "cells": [
+                "Often free for the first item",
+                "You get it to the curb. Lake Saint Louis refuses sleeper sofas. [Find your town's rules](/guides/bulk-trash-pickup-st-louis/)."
+              ]
+            },
+            {
+              "name": "Drop it off",
+              "cells": [
+                "[Free for City of St. Louis residents](https://stlouis-mo.gov/government/departments/street/refuse/resident-dumping/south-transfer-station.cfm)",
+                "South Transfer Station, 4100 South First Street, Monday to Friday, 8 to 4. You need a truck and someone to lift."
+              ]
+            },
+            {
+              "name": "Have us haul it",
+              "cells": [
+                "Priced by the load",
+                "Any condition, from any room or floor, in the arrival window you book."
+              ]
+            }
+          ]
+        }
       }
     ],
     "load": "quarter",
@@ -736,8 +789,17 @@
         "id": "cost",
         "h2": "How much does mattress removal cost?",
         "body": [
-          "Mattresses are priced by the space they take in the truck. {fit:quarter:mattress} Upload a photo when you book and we'll tell you the load size before we start. {examplesNote}",
+          "{fit:quarter:mattress} Add a photo of what's going and we'll tell you the load size first. {examplesNote}",
           "Clearing out a whole bedroom? Add the dresser and nightstands and see [furniture removal](/services/junk-removal/furniture-removal/)."
+        ]
+      },
+      {
+        "id": "options",
+        "h2": "Where can you take a mattress in St. Louis?",
+        "body": [
+          "To the curb, in a lot of towns. The [City of St. Louis](https://www.stlouis-mo.gov/government/departments/street/refuse/resident-collection/bulky-boat-items.cfm) takes up to three bulk items a month, [St. Charles](/service-areas/st-charles/) names mattresses on its weekly two-item list, and [Crestwood](/service-areas/crestwood/) picks them up for $21.87. [Look up yours](/guides/bulk-trash-pickup-st-louis/).",
+          "Donating one is harder. Home Sweet Home takes a twin, full or queen that's close to new, and the [Sharing Shed](https://www.thesharingshed.org/donate) in O'Fallon takes clean ones with no stains or odors. Both Habitat ReStores say no. [Who takes what](/guides/furniture-donation-pickup-st-louis/).",
+          "One place not to drive to: [Recycle Works in St. Charles](https://www.sccmo.org/892/Recycle-Works---Central) doesn't accept mattresses or box springs."
         ]
       },
       {
@@ -914,6 +976,16 @@
         ]
       },
       {
+        "id": "options",
+        "h2": "How else can you get rid of an old refrigerator?",
+        "body": [
+          "It can't go in the regular trash. Missouri [keeps major appliances out of landfills](https://dnr.mo.gov/document-search/what-do-items-banned-landfills-pub0186/pub0186), so your real choices are the store, the city, a drop-off or a hauler.",
+          "Buying a new one? Ask the store about taking the old one before you pay for delivery. If yours still runs and looks decent, the [St. Louis ReStore](https://www.habitatstl.org/restore/donation-guidelines/) accepts working fridges, and the [St. Charles ReStore](https://habitatstcharles.org/restore/donate/) wants to know first if anything on it is broken.",
+          "The City of St. Louis will take one at the curb or alley as [one of your three monthly bulk items](https://www.stlouis-mo.gov/government/departments/street/refuse/resident-collection/bulky-boat-items.cfm), with the doors off. [Bridgeton](/service-areas/bridgeton/) charges $25 and wants a sticker showing the Freon is out. [Other towns are in our bulk pickup guide](/guides/bulk-trash-pickup-st-louis/).",
+          "If you have a truck and live in St. Charles County, [Recycle Works](https://www.sccmo.org/892/Recycle-Works---Central) charges $15. Bring it with the Freon still in it, because their technicians remove it there. They turn away refrigerators that use R-600a, so read the label inside the door before you load one up."
+        ]
+      },
+      {
         "id": "prep",
         "h2": "Before we pick it up",
         "body": [
@@ -967,7 +1039,7 @@
         "id": "destination",
         "h2": "Where do old electronics go?",
         "body": [
-          "Our loads go to a landfill facility that sorts and separates materials, so what can be recycled is pulled out instead of buried. If you'd rather drop working electronics at a donation center or an electronics recycling event yourself, that's a good option for things in working order."
+          "Our loads go to a landfill facility that sorts and separates materials, so what can be recycled is pulled out instead of buried. If you'd rather take it somewhere yourself, here's [who accepts TVs and computers, and the fees](/guides/hazardous-waste-disposal-st-louis/)."
         ]
       }
     ],
@@ -1008,7 +1080,16 @@
         "id": "cost",
         "h2": "How much does piano removal cost?",
         "body": [
-          "A piano is priced by the space it takes in the truck, like everything else, starting at {quarter} for a quarter load. The weight is the other part. {access} Tell us about steps, turns and the path to the street when you book, and we confirm the full price before we start."
+          "It goes by truck space, like everything else, starting at {quarter} for a quarter load. The weight is the other part. {access} Tell us about steps, turns and the path to the street in your booking, and you'll have the full price before anyone lifts."
+        ]
+      },
+      {
+        "id": "options",
+        "h2": "How do you get rid of a piano no one wants?",
+        "body": [
+          "Try giving it away first. [Pianos for People](https://pianosforpeople.org/free-pianos/donate-a-piano/) places donated pianos with families and schools here. Fill out its form with the make and serial number to find out if yours is a fit, or call 314-616-7688. [Home Sweet Home](https://homesweethomestl.org/wp-content/uploads/2026/07/Accepted-Items-List-2026.pdf) also lists well-kept pianos and keyboards.",
+          "Don't load one up for the thrift store. The [St. Louis ReStore](https://www.habitatstl.org/restore/donation-guidelines/) and the Clubhouse Shop both refuse pianos, and an old upright that won't hold a tune is a hard sell even for free online.",
+          "City bulk pickup is a long shot too, since you'd have to get it to the curb. If you want to ask, [your town's number is here](/guides/bulk-trash-pickup-st-louis/). When nobody will take it, that's the piano we haul."
         ]
       },
       {
@@ -1438,7 +1519,7 @@
         "h2": "Everything you point at",
         "body": [
           "Metal and wood shelving, workbenches, old lawn mowers, bikes, holiday decorations, boxes, broken furniture, scrap lumber and old appliances. You tell us what stays, and we work around the car, the tools you're keeping and anything that's off-limits.",
-          "Garages also collect what we can't take. {notAccepted} Set those aside before we come, and ask your city about household hazardous waste drop-off."
+          "Garages also collect what we can't take. {notAccepted} Set those aside before we come. Our guide shows [where each one goes in your county](/guides/hazardous-waste-disposal-st-louis/)."
         ]
       },
       {
@@ -1619,8 +1700,8 @@
         "h2": "What should you set aside before an estate cleanout?",
         "body": [
           "Start with what can't be replaced: photos, letters, family Bibles, jewelry, military items and handmade quilts. Then the papers: wills, deeds, titles, insurance policies and bank statements. Take them home if you can, or put them in one room and tell us to leave it alone.",
-          "Next, let family claim what they want and put aside anything you plan to donate. Our guide to [clearing a loved one's home](/blog/clearing-loved-ones-home-holidays/) goes room by room.",
-          "Garages and basements often hide things we can't haul. {notAccepted} Ask your city about household hazardous waste drop-off for those."
+          "Next, let family claim what they want and put aside anything you plan to donate. Here's [which charities pick up furniture](/guides/furniture-donation-pickup-st-louis/) and how long the wait is. Our guide to [clearing a loved one's home](/blog/clearing-loved-ones-home-holidays/) goes room by room.",
+          "Garages and basements often hide things we can't haul. {notAccepted} Those go to a [household hazardous waste drop-off](/guides/hazardous-waste-disposal-st-louis/)."
         ]
       },
       {
@@ -2252,7 +2333,7 @@
     "h1": "Fire and water damage tear-out in St. Louis, MO",
     "metaTitle": "Fire & Water Damage Tear-Out, St. Louis MO",
     "metaDescription": "Fire and water damage tear-out in St. Louis: ruined drywall, flooring, cabinets and contents removed and hauled away so the rebuild can start.",
-    "intro": "After a fire, a burst pipe or a roof leak, we tear out what's ruined, drywall, insulation, flooring, cabinets and damaged belongings, and haul it all away, anywhere in the St. Louis area. It clears the way for the drying crew and the rebuild.",
+    "intro": "After a fire, a burst pipe or a roof leak, the ruined material has to come out before anything can be rebuilt. We tear out the drywall, insulation, flooring and cabinets, and haul them off with whatever belongings can't be saved.",
     "jobMatch": "fire|water damage|flood",
     "faqIds": [
       "home"
@@ -2267,9 +2348,55 @@
         "id": "what",
         "h2": "What comes out",
         "body": [
-          "Wet or charred drywall and insulation, ceilings, flooring and pad, cabinets and vanities, trim and doors. Damaged furniture and belongings go on the same truck. Tell us what the restoration company or your contractor has marked to keep.",
-          "We're a demolition and hauling crew. Water extraction, drying, smoke cleaning and mold remediation are for a restoration company, and we can work alongside one."
+          "Wet or charred drywall and insulation, ceilings, carpet and pad, wood floors, cabinets, vanities, trim and doors. Ruined furniture and boxes from the same room ride along.",
+          "Your contractor or restoration company decides how far up the wall to go and what to save. Have them mark the line, and we'll take out everything on the wrong side of it."
         ]
+      },
+      {
+        "id": "who",
+        "h2": "Who does which part?",
+        "body": [
+          "A damaged room can need several different companies. We're one of them."
+        ],
+        "table": {
+          "caption": "Who handles each part of fire or water damage",
+          "head": [
+            "Job",
+            "Who to call"
+          ],
+          "rows": [
+            {
+              "name": "Pumping water and drying",
+              "cells": [
+                "A water restoration company. The EPA says to [dry wet areas within 24 to 48 hours](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home) to prevent mold."
+              ]
+            },
+            {
+              "name": "Mold or smoke cleaning",
+              "cells": [
+                "A remediation company"
+              ]
+            },
+            {
+              "name": "Asbestos testing",
+              "cells": [
+                "An inspector, before tear-out. We don't test for it, remove it or haul it."
+              ]
+            },
+            {
+              "name": "Tear-out and hauling",
+              "cells": [
+                "Us"
+              ]
+            },
+            {
+              "name": "Rebuilding",
+              "cells": [
+                "Your contractor"
+              ]
+            }
+          ]
+        }
       },
       {
         "id": "insurance",
@@ -2283,8 +2410,8 @@
         "id": "cost",
         "h2": "How much does damage tear-out cost?",
         "body": [
-          "Tearing it out is labor, and we quote that from photos. The haul is by the load, from {quarter} for a quarter of the truck to {full} for the full {maxYards}-yard truck, and a bigger job is more loads.",
-          "Older homes damaged by fire or water still need testing before tear-out. Have an inspector test it first: we don't test for asbestos, remove it or haul it. Lead paint was sold for homes until 1978, so test old painted surfaces before they're torn out."
+          "We quote the labor from photos and charge for hauling by the truckload, up to {full} for a full one. Wet material weighs a lot more than dry, and a basement of soaked carpet and drywall can take more than one trip.",
+          "Ask for the tear-out and the hauling as separate lines if your insurer wants them that way. Ours are priced separately already. In a house built before 1978, have the paint checked for lead along with the asbestos test."
         ]
       }
     ]
@@ -2350,7 +2477,7 @@
     "h1": "Cabinet removal in St. Louis, MO",
     "metaTitle": "Cabinet Removal in St. Louis, MO",
     "metaDescription": "Cabinet removal in St. Louis: kitchen, bath, laundry and garage cabinets taken out and hauled, with the walls and floor left for your remodeler.",
-    "intro": "We take out cabinets, uppers, lowers, vanities and built-ins, and haul them away, without tearing out the rest of the room, anywhere in the St. Louis area. It's for remodels where the walls and floor stay and only the cabinets are being replaced.",
+    "intro": "Replacing the cabinets and keeping the rest of the room? We take out uppers, lowers, vanities and built-ins, haul them away, and leave the walls and floor for your installer.",
     "jobMatch": "cabinet removal",
     "faqIds": [
       "freon"
@@ -2366,15 +2493,23 @@
         "h2": "Just the cabinets",
         "body": [
           "Kitchen uppers and lowers, islands, bathroom vanities, laundry and garage cabinets, pantry units and old built-ins. We unscrew them from the wall and from each other and pull them out, leaving the walls as intact as we can. Countertops come off first and ride on the same truck.",
-          "Keeping the cabinets to reuse or sell? Tell us and we'll take them out carefully instead of fast."
+          "Look at what's behind and under them, too. Older floors and paint sometimes stop at the cabinet line, so your installer should know the new layout before the old one is gone."
         ]
       },
       {
         "id": "cost",
         "h2": "How much does cabinet removal cost?",
         "body": [
-          "Taking them out is labor, quoted per job from photos. Hauling it is priced by the load, from {quarter}. {fit:three-quarter:cabinets} {examplesNote}",
-          "Stone countertops are heavy. Old appliances can go on the same truck. {freon}"
+          "You get a labor price from your photos, plus the space the cabinets fill in the truck. {fit:three-quarter:cabinets} A single vanity takes far less. Cabinets are mostly air, so boxes we can break down take up less room than ones you want kept whole.",
+          "Stone tops are the heavy part. If the dishwasher or range is leaving with them, say so and it's one trip."
+        ]
+      },
+      {
+        "id": "reuse",
+        "h2": "Can old kitchen cabinets be donated?",
+        "body": [
+          "Often, if you plan for it before they come off the wall. The [St. Louis ReStore](https://www.habitatstl.org/restore/donation-guidelines/) wants at least five that match, fully assembled with every door and drawer, and no rot or water damage. It won't take cabinets that have been taken apart. The [St. Charles ReStore](https://habitatstcharles.org/restore/donate/) takes kitchen, bath, garage and laundry cabinets, and some countertops, but not granite.",
+          "Tell us up front that they're being saved. Taking a cabinet out whole is slower than breaking it up, and that's part of the labor price. You'd set up the donation pickup with the ReStore yourself."
         ]
       },
       {
@@ -2546,7 +2681,7 @@
     "h1": "Fence removal in St. Louis, MO",
     "metaTitle": "Fence Removal in St. Louis, MO",
     "metaDescription": "Fence removal in St. Louis: wood, chain-link and vinyl fencing torn out, posts and concrete footings pulled, and everything hauled away the same job.",
-    "intro": "We tear out old fences: wood privacy fences, chain-link and vinyl, with the posts and their concrete footings, and haul it all away, anywhere in the St. Louis area.",
+    "intro": "We tear out old fences and haul off the pieces: wood privacy panels, chain-link and vinyl, along with the gates, the posts and the concrete they're set in.",
     "jobMatch": "fence boards|fence removal|fence posts",
     "faqIds": [
       "areas"
@@ -2569,14 +2704,23 @@
         "id": "cost",
         "h2": "How much does fence removal cost?",
         "body": [
-          "The tear-out is labor, quoted per job from photos, and it depends mostly on the length and how the posts are set. The haul starts at {quarter} for a quarter of the truck. {heavy}"
+          "Count the posts. They're most of the work, because each one set in concrete has to be dug or pulled, and the footing weighs more than the panel next to it. Send us the length, the height and a photo of a post at ground level, and we'll quote the labor.",
+          "Hauling is on top of that, starting at {quarter}. {heavy} So a fence with 20 concrete footings costs more to haul than the same fence with the posts cut at grade."
+        ]
+      },
+      {
+        "id": "size",
+        "h2": "How much room does an old fence take up?",
+        "body": [
+          "Less than you'd think, if the panels stack flat. A 6-by-8-foot wood panel about 2 inches thick is roughly 8 cubic feet. A 150-foot fence has about 19 of them, which is close to 6 cubic yards before the posts. Half of our truck is about 8.",
+          "Chain-link rolls up smaller. Vinyl is light but hollow, so it fills space without weighing much."
         ]
       },
       {
         "id": "before",
         "h2": "Before the fence comes out",
         "body": [
-          "Make sure the fence is yours: check your survey or ask your neighbor if it sits on the property line. Call Missouri One Call (811) before any digging so buried lines are marked. If you have a dog, plan for the gap once the fence is gone.",
+          "Make sure the fence is yours: check your survey, or ask your neighbor if it sits on the property line. Pulling posts means digging, so call Missouri One Call (811) and get the buried lines marked first. And have a plan for the dog, because the yard will be open that night.",
           "Clearing the yard too? See [shed demolition](/services/demolition/shed-demolition/) and [swing set and playset removal](/services/junk-removal/playset-removal/)."
         ]
       }
