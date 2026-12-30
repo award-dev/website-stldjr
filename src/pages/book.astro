@@ -1,11 +1,34 @@
 ---
 import Base from "../layouts/Base.astro";
 import BookingFlow from "../components/BookingFlow.astro";
+import SubServiceBody from "../components/SubServiceBody.astro";
+import { booking } from "../lib/site";
+const sections = [
+  {
+    id: "after", h2: "What happens after you book?",
+    body: ["The time is held as soon as you confirm. Here's the rest of it."],
+    steps: [
+      "You get a confirmation with a link to reschedule or cancel. " + booking.cancellationPolicy.replace(" — but", ", but"),
+      "We look at your photos. If the load size looks off, we tell you.",
+      "The crew arrives inside the window you picked, so you don't have to wait around all day.",
+      "We confirm the final price, in person or by phone if you're not home. You can still say no.",
+      "We load it and haul it off.",
+    ],
+  },
+  {
+    id: "not-this", h2: "When shouldn't you book online?",
+    body: [
+      "When something has to be torn out first. Demolition labor is priced from photos, so [ask for a quote](/quote/) and we'll set the day once you've seen the number.",
+      "And check the pile for tires, batteries, paint and chemicals. We can't load those, but here's [where to take them](/guides/hazardous-waste-disposal-st-louis/). If all you have is one clean couch, a [charity may pick it up](/guides/furniture-donation-pickup-st-louis/) for free.",
+    ],
+  },
+];
 ---
 <Base breadcrumbs={[{ name: "Home", href: "/" }, { name: "Book a pickup", href: "/book/" }]} title="Book a Pickup Online in St. Louis" cta={false} intro={false} description="Book junk removal, a cleanout or demolition in St. Louis. Choose a load size, see the price, add photos and pick an open arrival window." hideMobileBar>
   <div class="shell book-page">
     <BookingFlow mode="book" />
   </div>
+  <SubServiceBody sections={sections} />
 </Base>
 
 <style>

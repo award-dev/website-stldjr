@@ -1,5 +1,5 @@
 ---
-title: "Christmas Trash Pickup in St. Louis: What Goes Where"
+title: "Christmas Trash Pickup in St. Louis"
 description: "Christmas trash pickup in St. Louis: where the tree goes, which wrapping paper you can recycle, bulk pickup rules by city, and when to call us."
 date: 2026-12-26
 cover: ../../assets/blog/christmas-trash-pickup-st-louis/christmas-trash-pickup-st-louis-1.jpg
