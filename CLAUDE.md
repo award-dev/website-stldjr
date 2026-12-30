@@ -14,6 +14,7 @@ Every business fact on the site is pulled from these files. They are the single 
 | `config/faqs.json` | Owner-approved FAQ answers |
 | `config/service-areas.json` | Regions and places served (the hub list) and ZIP prefixes for the booking check |
 | `site-data/locations.json` | Per-city proof for the local-seo kit: tier, verified local facts with sources, official links, ZIPs, neighborhoods, jobs, nearby cities |
+| `site-data/guides.json` | Local guides (`/guides/...`): copy and town tables, shortened from locations.json facts. `tests/guides.test.mjs` fails if a source, dollar figure or phone number in a town row isn't in locations.json |
 | Google reviews | Fetched from the Places API at build time (`src/lib/reviews.ts`, needs `GOOGLE_PLACES_API_KEY` + `GOOGLE_PLACE_ID` in Netlify). `config/reviews.json` is the manual fallback |
 | `site-data/proof/` | Job photos and short job write-ups referenced by locations.json |
 | `src/data/*.ts` | Page copy and photo picks. Reads the facts above; never restate a fact here that a config file holds |

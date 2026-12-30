@@ -304,11 +304,13 @@
     "name": "House Demolition",
     "serviceType": "House demolition",
     "h1": "House demolition in St. Louis, MO",
-    "metaTitle": "House Demolition in St. Louis, MO",
-    "metaDescription": "House demolition in St. Louis: a whole house taken down and hauled away by one crew. Labor quoted per job from photos, debris hauled by the load.",
+    "metaTitle": "House Demolition Cost & Permits, St. Louis",
+    "metaDescription": "House demolition in St. Louis: what drives the cost, permit fees by town, and what has to be shut off first. One crew takes it down and hauls it off.",
     "intro": "We demolish whole houses. The house comes down and the debris is hauled away by the same crew, across St. Louis City, St. Louis County and St. Charles County. Labor is quoted per job from photos, and the debris is hauled by the load.",
     "jobMatch": "",
     "faqIds": [
+      "demolition",
+      "estimates",
       "not-accepted"
     ],
     "related": [
@@ -326,18 +328,108 @@
         ]
       },
       {
-        "id": "before",
-        "h2": "What happens before a house comes down",
-        "body": [
-          "Every utility has to be shut off and capped: water, gas, electric and sewer. Permit rules depend on your city and the job, and we'll walk you through what yours needs. We don't pull City of St. Louis demolition permits.",
-          "We don't do asbestos testing or abatement, and we can't haul asbestos. Testing is handled by an inspector before demolition. Tell us about the basement or slab, and anything on the lot that stays, like a fence, a driveway or trees. Paint in a house built before 1978 can contain lead; have it tested before demo day."
-        ]
-      },
-      {
         "id": "cost",
         "h2": "How much does house demolition cost?",
         "body": [
-          "Labor is quoted per job from photos; there's no price per square foot. Hauling is by the load, from {quarter} for a quarter of the truck to {full} for the full {maxYards}-yard truck, and a house takes more than one load. {heavy} One crew does the demolition and the hauling, and we're {insured}."
+          "Three things make up the bill: labor, hauling, and what your city charges. Labor is quoted per job from photos. There's no price per square foot, because two houses the same size can be very different jobs.",
+          "Hauling is by the load, from {quarter} for a quarter of the truck to {full} for the full {maxYards}-yard truck, and a house takes more than one load. {heavy} That matters with brick, plaster and a concrete foundation.",
+          "One crew does the demolition and the hauling, and we're {insured}."
+        ]
+      },
+      {
+        "id": "drives",
+        "h2": "What makes one house cost more to demolish than another?",
+        "body": [
+          "Size is only the start. These are the things we look at in your photos."
+        ],
+        "steps": [
+          "What it's built from. Brick, block and plaster weigh more than wood framing and drywall, and heavy debris costs more to haul.",
+          "What's under it. A basement, a slab and a crawlspace are three different jobs. Tell us if you want the concrete out too.",
+          "What's still inside. Furniture, appliances and junk add loads. Clearing it first as a [house cleanout](/services/cleanouts/) can make the teardown simpler.",
+          "How close the truck can get. A tight lot, overhead wires or a shared driveway slows everything down.",
+          "What has to stay. A fence, a tree or the garage next to it means more careful work."
+        ]
+      },
+      {
+        "id": "permit-fees",
+        "h2": "What will my city charge for the permit?",
+        "body": [
+          "Budget for this separately from our quote. Some cities also hold a deposit until the job is done. Here are five examples. Our [demolition permit guide](/guides/demolition-permits-st-louis/) has the other cities and St. Louis County, with deadlines and paperwork."
+        ],
+        "table": {
+          "caption": "House demolition permit fees in five places",
+          "head": [
+            "Place",
+            "Permit fee",
+            "Deposit"
+          ],
+          "rows": [
+            {
+              "slug": "st-charles",
+              "cells": [
+                "$100",
+                "$500, refunded after the final inspection"
+              ],
+              "source": "https://www.stcharlescitymo.gov/1391/Demolition-Permits"
+            },
+            {
+              "slug": "creve-coeur",
+              "cells": [
+                "$200",
+                "$2,000, refundable"
+              ],
+              "source": "https://www.crevecoeurmo.gov/DocumentCenter/View/512/Demolition-Permit-Requirements"
+            },
+            {
+              "slug": "town-and-country",
+              "cells": [
+                "$200",
+                "$5,000 cash escrow"
+              ],
+              "source": "https://www.town-and-country.org/397/Demolition-Permits"
+            },
+            {
+              "slug": "bridgeton",
+              "cells": [
+                "$150",
+                "None listed"
+              ],
+              "source": "https://www.bridgetonmo.com/409/Demolition-Permits"
+            },
+            {
+              "slug": "university-city",
+              "cells": [
+                "$140 per home",
+                "None listed"
+              ],
+              "source": "https://www.ucitymo.org/documentcenter/view/14300"
+            }
+          ]
+        }
+      },
+      {
+        "id": "before",
+        "h2": "What happens before a house comes down",
+        "body": [
+          "Every utility has to be shut off and capped: water, gas, electric and sewer. Many cities want letters from Ameren and Spire and proof that the water and sewer taps are capped before they'll issue a permit. Permit rules depend on your city and the job, and we'll walk you through what yours needs. We don't pull City of St. Louis demolition permits.",
+          "We don't do asbestos testing or abatement, and we can't haul asbestos. Testing is handled by an inspector before demolition. Missouri [exempts most single-family homes from its own asbestos rules](https://dnr.mo.gov/air/business-industry/asbestos), but several cities still ask for a County asbestos report, so plan on the inspection. Paint in a house built before 1978 can contain lead; have it tested before demo day."
+        ]
+      },
+      {
+        "id": "order",
+        "h2": "What order does it all happen in?",
+        "body": [
+          "The teardown is the short part. The paperwork in front of it is what sets your date.",
+          "<!-- TODO(seo): need owner answer: does a house demolition quote include foundation or slab removal, backfill and grading? -->"
+        ],
+        "steps": [
+          "Send photos and the address, and we quote the labor.",
+          "Check your city's permit rules, fee and deposit.",
+          "Have the asbestos inspection done.",
+          "Get the utilities disconnected and collect the letters.",
+          "Turn in the permit application.",
+          "The house comes down and the debris leaves on our truck.",
+          "The city does its final inspection. Some have rules for the bare lot. Hazelwood wants it graded, seeded and strawed."
         ]
       }
     ],
@@ -449,7 +541,9 @@
     "intro": "We take out old hot tubs and haul them away across St. Louis City, St. Louis County and St. Charles County. When a tub can't come out in one piece, we cut it down on site. The cut-down is quoted from photos, and the haul is priced by the load.",
     "jobMatch": "",
     "faqIds": [
-      "demolition-pricing"
+      "demolition-pricing",
+      "access",
+      "home"
     ],
     "related": [
       "deck-demolition",
@@ -471,11 +565,34 @@
         ]
       },
       {
-        "id": "prep",
-        "h2": "Before we take it out",
+        "id": "size",
+        "h2": "How much of the truck does a hot tub fill?",
         "body": [
-          "The tub's electrical has to be shut off and disconnected first. Tell us if it still has water in it. Send a photo of the tub, the path to the street and the gate.",
-          "If the deck under it is coming out too, that's [deck demolition](/services/demolition/deck-demolition/), and we can do both in one visit."
+          "Do the math on yours: length times width times height in feet, divided by 27, gives you cubic yards. A tub 7 feet by 7 feet and 3 feet tall is about 5.4 cubic yards whole. A quarter of our truck is about 4, and half is about 8.",
+          "Cut into pieces, a tub stacks flatter than it sits, so it can take less room than that. The cover, the steps and any decking go in the same load."
+        ]
+      },
+      {
+        "id": "changes",
+        "h2": "What changes the price?",
+        "body": [
+          "Mostly how hard it is to reach. {access} A tub on a patio next to the driveway is a quick job. One sunk into a deck, down a hill or in a basement is not.",
+          "It also depends on what else goes. A gazebo, a [deck](/services/demolition/deck-demolition/) or the [concrete pad](/services/demolition/concrete-removal/) under the tub can come out in the same visit. Concrete is heavy material, so it costs more to haul."
+        ]
+      },
+      {
+        "id": "prep",
+        "h2": "What should I do before you get here?",
+        "body": [
+          "The tub's electrical has to be shut off and disconnected first. If it's wired straight into the house instead of plugged in, have an electrician do it. Drain it if you can, and tell us if it still has water in it.",
+          "Then send a few photos: the tub, the path to the street, the gate and any steps. Measure the gate too. If the tub can leave whole, there's no cutting to pay for."
+        ]
+      },
+      {
+        "id": "city",
+        "h2": "Will the city pick up a hot tub?",
+        "body": [
+          "Don't count on it. We've read the bulk pickup rules for 27 places around St. Louis, and none of them lists hot tubs. Even where the rules are loose, you'd have to get it to the curb yourself. [Crestwood](/service-areas/crestwood/) only takes what two drivers can safely lift, and Lake Saint Louis won't take a bathtub. You can [look up your town's rules](/guides/bulk-trash-pickup-st-louis/) before you decide."
         ]
       }
     ],
@@ -646,7 +763,9 @@
     "intro": "We remove old appliances and haul them off: washers, dryers, stoves, dishwashers, refrigerators, freezers and water heaters, anywhere in the St. Louis area. We take them from wherever they sit, basement laundry rooms included.",
     "jobMatch": "washer|dryer|appliance|stove|water heater",
     "faqIds": [
-      "appliances"
+      "appliances",
+      "freon",
+      "inside"
     ],
     "related": [
       "refrigerator-removal",
@@ -667,6 +786,80 @@
         "body": [
           "Appliances are priced by the space they take in the truck. {fit:quarter:washer} A single small appliance like a microwave fits our minimum pickup at {minimum}. {examplesNote}",
           "{freon} {access}"
+        ]
+      },
+      {
+        "id": "law",
+        "h2": "Can I just put an old appliance in the trash?",
+        "body": [
+          "No. Since 1991, Missouri law has [kept major appliances out of landfills](https://dnr.mo.gov/document-search/prohibition-major-appliance-disposal-landfills-pub0929/pub0929). That covers washers, dryers, water heaters, dishwashers, ovens, stoves, air conditioners, refrigerators and freezers. Microwaves came off the list in 2002.",
+          "Anything with refrigerant has a second rule. The EPA makes the [last company in the disposal chain responsible for recovering it](https://www.epa.gov/section608/stationary-refrigeration-safe-disposal-requirements). That's why fridges, freezers and AC units cost extra almost everywhere, us included."
+        ]
+      },
+      {
+        "id": "town",
+        "h2": "Will my city pick it up for less?",
+        "body": [
+          "Maybe, for a single appliance you can get to the curb. Here's what a few local cities charge. The rest are in our [bulk pickup guide](/guides/bulk-trash-pickup-st-louis/)."
+        ],
+        "table": {
+          "caption": "What local cities charge to pick up an appliance",
+          "head": [
+            "Town",
+            "Appliance pickup"
+          ],
+          "rows": [
+            {
+              "slug": "st-charles",
+              "cells": [
+                "$25 each, scheduled ahead"
+              ],
+              "source": "https://www.stcharlescitymo.gov/987/Appliance-Bulk-and-Electronic-Collection"
+            },
+            {
+              "slug": "hazelwood",
+              "cells": [
+                "$25 each, scheduled ahead"
+              ],
+              "source": "https://www.hazelwoodmo.org/279/Trash-Recycling"
+            },
+            {
+              "slug": "jennings",
+              "cells": [
+                "Free 4 times a year, $25 each in between"
+              ],
+              "source": "https://www.cityofjennings.org/240/Republic-Services"
+            },
+            {
+              "slug": "wildwood",
+              "cells": [
+                "$36.60 with Republic, $30 with Gateway"
+              ],
+              "source": "https://www.cityofwildwood.com/272/Bulky-Items-Appliances"
+            },
+            {
+              "slug": "ofallon",
+              "cells": [
+                "$20 with city trash service"
+              ],
+              "source": "https://www.ofallonmo.gov/departments/environmental_services/bulk_waste_and_appliance_pick_up.php"
+            },
+            {
+              "slug": "st-louis",
+              "cells": [
+                "Counts as one of your 3 monthly bulk items"
+              ],
+              "source": "https://www.stlouis-mo.gov/government/departments/street/refuse/resident-collection/bulky-boat-items.cfm"
+            }
+          ]
+        }
+      },
+      {
+        "id": "worth",
+        "h2": "When is it worth calling us instead?",
+        "body": [
+          "When it's in the basement, when there's more than one, or when you need it gone on a day you pick. We bring it up the stairs and out of the house. City pickup only takes what's already at the curb.",
+          "A dead washer rarely leaves alone, either. If you've got a dryer, an old couch and some boxes to go with it, they ride in the same load for one price."
         ]
       },
       {

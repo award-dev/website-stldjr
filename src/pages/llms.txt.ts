@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import { business, services, areas, faqs, hoursSummary, loads, minimum, pricing } from '../lib/site';
 import { subservices, subPath } from '../data/subservices';
+import { guides, guidePath, guidesChecked } from '../data/guides';
 
 /**
  * /llms.txt: a plain-text summary of the business for AI search tools
@@ -55,6 +56,9 @@ export const GET: APIRoute = async ({ site }) => {
     '## Service area',
     ...regions.map((r) => `- ${r.name}: ${r.places.join(', ')}`),
     `- All areas and ZIP codes: ${origin}/service-areas/`,
+    '',
+    `## Local guides (sources checked ${guidesChecked})`,
+    ...guides.map((g) => `- [${g.h1}](${origin}${guidePath(g)}): ${g.short}`),
     '',
     '## Frequently asked questions',
     ...faqs.flatMap((f) => [`### ${f.q}`, f.a, '']),

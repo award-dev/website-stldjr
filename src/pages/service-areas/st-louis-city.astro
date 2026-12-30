@@ -55,9 +55,9 @@ const schema = [
     <section aria-labelledby="bulk-h" class="block">
       <h2 id="bulk-h" class="display-md">How City bulk pickup works</h2>
       <ul class="facts">
-        {root.local_facts.trash.map((f) => <li><p>{f.fact}</p><a class="src" href={f.source} target="_blank" rel="noopener">Source: {host(f.source)}<span class="sr-only"> (opens in a new tab)</span></a></li>)}
+        {[...root.local_facts.trash, ...root.local_facts.other].map((f) => <li><p>{f.fact}</p><a class="src" href={f.source} target="_blank" rel="noopener">Source: {host(f.source)}<span class="sr-only"> (opens in a new tab)</span></a></li>)}
       </ul>
-      <p class="body">More than three items, or stuff that can't wait for your bulk week? That's what we haul, from {minimum?.priceLine.amount} for a few small items to {full?.priceLine.amount} for a full truck. <a class="link-u accent" href="/services/junk-removal/">How our junk removal works</a>.</p>
+      <p class="body">More than three items, or stuff that can't wait for your bulk week? That's what we haul, from {minimum?.priceLine.amount} for a few small items to {full?.priceLine.amount} for a full truck. <a class="link-u accent" href="/services/junk-removal/">How our junk removal works</a>, or <a class="link-u accent" href="/guides/bulk-trash-pickup-st-louis/">what the towns around you pick up</a>.</p>
     </section>
 
     <section aria-labelledby="permit-h" class="block">
@@ -65,7 +65,7 @@ const schema = [
       <ul class="facts">
         {root.local_facts.permits.map((f) => <li><p>{f.fact}</p><a class="src" href={f.source} target="_blank" rel="noopener">Source: {host(f.source)}<span class="sr-only"> (opens in a new tab)</span></a></li>)}
       </ul>
-      <p class="body">We don't pull City of St. Louis demolition permits. Tell us what's coming down and we'll talk through how your job works. See what we take on as a <a class="link-u accent" href="/services/demolition/">demolition contractor in St. Louis</a>, or go straight to <a class="link-u accent" href="/services/demolition/interior-demolition/">interior demolition</a> for tear-outs inside the house.</p>
+      <p class="body">We don't pull City of St. Louis demolition permits. Tell us what's coming down and we'll talk through how your job works. Property in the county? <a class="link-u accent" href="/guides/demolition-permits-st-louis/">Compare permit fees by town</a>. See what we take on as a <a class="link-u accent" href="/services/demolition/">demolition contractor in St. Louis</a>, or go straight to <a class="link-u accent" href="/services/demolition/interior-demolition/">interior demolition</a> for tear-outs inside the house.</p>
     </section>
 
     {areas.map((a) => (

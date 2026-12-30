@@ -63,7 +63,23 @@ for (const g of groups) {
   add(servicePath(g), ...posts.filter((p) => p.service === slug || p.service === g.id).slice(0, 3).map((p) => `/blog/${p.id}/`));
 }
 for (const s of subs) add(subPath(s), ...posts.filter((p) => s.posts?.includes(p.id)).map((p) => `/blog/${p.id}/`));
-// 7. Every page links to Contact and booking (header/footer), plus click-to-call.
+// 7. Local guides (site-data/guides.json): service -> its guides; guide -> related pages, the other guides and the
+//    town pages its tables and copy name; town -> a guide that has a row for it; plus the hub, pricing and the footer.
+const guides = read("site-data/guides.json").guides;
+const guidePath = (g) => `/guides/${g.slug}/`;
+const areaPath = (l) => (l.tier === "group" ? `/service-areas/${l.group}/` : cityPath(l));
+const inCopy = (x) => [...JSON.stringify(x).matchAll(/\]\((\/[^)#]*)/g)].map((m) => m[1]);
+for (const g of guides) {
+  const rows = g.sections.flatMap((s) => s.table?.rows ?? []);
+  const towns = rows.filter((r) => r.slug && !r.name).map((r) => locations.find((l) => l.slug === r.slug));
+  add(`/services/${g.service}/`, guidePath(g));
+  add(guidePath(g), ...g.related, ...guides.map(guidePath), ...towns.map(areaPath), ...rows.map((r) => r.href).filter(Boolean), ...inCopy(g.sections));
+  if (/^(bulk-trash|demolition-permits)/.test(g.slug)) { add(hub, guidePath(g)); for (const l of towns.filter((t) => t.tier === "page" || t.citywide)) add(areaPath(l), guidePath(g)); }
+}
+for (const s of subs) add(subPath(s), ...inCopy(s.sections).filter((h) => h.startsWith("/guides/")));
+// Every page links to the guides from the footer.
+for (const k of Object.keys(map)) add(k, ...guides.map(guidePath));
+// 8. Every page links to Contact and booking (header/footer), plus click-to-call.
 for (const k of Object.keys(map)) add(k, ...always);
 
 writeFileSync(new URL("../site-data/link-map.json", import.meta.url), JSON.stringify(map, null, 2) + "\n");

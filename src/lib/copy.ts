@@ -5,13 +5,17 @@
  *   {notAccepted} {confirm} {demoLabor} {examplesNote} {insured} {city} {hours} {recycling} {completedJobs}
  *   {foundedYear} {permitCities}
  *   {fit:<load id>:<words>} -> the matching load example from config/pricing.json ("minimum" included), or nothing.
- * Links are written [text](/path/).
+ * Links are written [text](/path/), or [text](https://...) for an official source.
  */
 import { loads, minimum, pricing, business, hoursSummary } from './site';
 import { demolitionPermitPlaces } from './locations';
 
 /** One block of service copy: a heading, paragraphs, and optional numbered steps after them. */
-export interface CopySection { id: string; h2: string; body: string[]; steps?: string[] }
+export interface CopySection { id: string; h2: string; body: string[]; steps?: string[]; table?: CopyTable }
+
+/** A small table after the paragraphs. A row names a town (`slug`, linked to its page) or sets its own `name`. */
+export interface CopyTable { caption: string; head: string[]; rows: CopyRow[] }
+export interface CopyRow { slug?: string; name?: string; href?: string; cells: string[]; source?: string }
 
 const byId = (id: string) => (id === 'minimum' ? minimum : loads.find((l) => l.id === id));
 const cond = (re: RegExp) => pricing.conditions.find((c: string) => re.test(c)) ?? '';
@@ -56,4 +60,4 @@ export function fillCopy(s: string) {
 }
 
 /** Copy with its tokens filled and [text](/path/) links turned into anchors, as HTML. */
-export const copyHtml = (s: string) => esc(fillCopy(s)).replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a class="link-u accent" href="$2">$1</a>');
+export const copyHtml = (s: string) => esc(fillCopy(s)).replace(/\[([^\]]+)\]\(((?:\/|https:\/\/)[^)\s]*)\)/g, '<a class="link-u accent" href="$2">$1</a>');

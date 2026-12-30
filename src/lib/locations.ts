@@ -36,6 +36,9 @@ export const groupMembers = (group: string) => locations.filter((l) => l.tier ==
 export const groupRoot = (group: string) => locations.find((l) => l.group === group && l.citywide);
 export const cityHref = (l: Location) => (l.tier === 'group' && l.group ? `/service-areas/${l.group}/#${l.slug}` : `/service-areas/${l.slug}/`);
 
+/** The page a place is on, including the citywide entry of a combined page (the City of St. Louis). */
+export const areaHref = (l: Location) => (l.citywide && l.group ? `/service-areas/${l.group}/` : cityHref(l));
+
 /** The page URL for a place name from config/service-areas.json, if that place has a page. */
 export function placeHref(name: string) {
   const l = locations.find((c) => c.tier !== 'mention' && !c.citywide && c.name.toLowerCase() === name.toLowerCase());

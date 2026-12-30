@@ -18,6 +18,7 @@ import { projects } from '../../data/projects';
 import { services, site, pairTitles, type Service } from '../../data/site';
 import { loads, faqSchema } from '../../lib/site';
 import { locations, cityHref } from '../../lib/locations';
+import { guides, guidePath } from '../../data/guides';
 
 export function getStaticPaths() {
   return services.map((s) => ({ params: { slug: s.slug }, props: { service: s } }));
@@ -75,6 +76,8 @@ const jobs = s.showJobs
 const monthYear = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
 // The newest posts filed under this service.
 const posts = (await getPosts()).filter((p) => postService(p.data.service)?.slug === s.slug).slice(0, 3);
+// Local guides that belong to this service (site-data/guides.json).
+const pageGuides = guides.filter((g) => g.service === s.slug);
 const load = loads.find((l) => l.id === s.suggestedLoad);
 const bookHref = `/book/?service=${s.bookingService}${load ? `&load=${load.id}` : ''}`;
 const quoteHref = `/quote/?service=${s.bookingService}`;
@@ -205,6 +208,17 @@ const quoteHref = `/quote/?service=${s.bookingService}`;
       <div data-reveal style="--d:80ms"><Faq items={s.faqs} /></div>
     </div>
   </section>
+
+  {pageGuides.length > 0 && (
+    <section class="section-tight" aria-labelledby="guides-h">
+      <div class="shell">
+        <div class="head" data-reveal><h2 id="guides-h" class="display-md">Local rules and prices</h2></div>
+        <ul class="subs">
+          {pageGuides.map((g) => <li><h3 class="title"><a class="link-u accent" href={guidePath(g)}>{g.name}</a></h3><p class="muted">{g.short}</p></li>)}
+        </ul>
+      </div>
+    </section>
+  )}
 
   <RelatedPosts posts={posts} />
 

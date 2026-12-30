@@ -1,20 +1,24 @@
 ---
 /** Copy blocks for a service page or sub-page. Tokens and links are explained in src/lib/copy.ts. */
 import { copyHtml, type CopySection } from '../lib/copy';
+import CopyTable from './CopyTable.astro';
 
 interface Props {
   sections: CopySection[];
   /** Two columns on wide screens (the main service pages); otherwise one column of text. */
   columns?: boolean;
+  /** Full page width with every block starting at the left edge, so wide tables line up with the text (guides). */
+  wide?: boolean;
 }
-const { sections, columns = false } = Astro.props;
+const { sections, columns = false, wide = false } = Astro.props;
 ---
 <div class:list={['bodies', columns && 'shell bodies--cols']}>
   {sections.map((sec) => (
     <section class={columns ? undefined : 'section-tight'} aria-labelledby={`${sec.id}-h`}>
-      <div class:list={['sub-body', !columns && 'shell']}>
+      <div class:list={['sub-body', !columns && 'shell', wide && 'sub-body--wide']}>
         <h2 id={`${sec.id}-h`} class="display-md">{sec.h2}</h2>
         {sec.body.map((p) => (p.startsWith('<!-- TODO(seo)') ? <Fragment set:html={p} /> : <p set:html={copyHtml(p)} />))}
+        {sec.table && <CopyTable table={sec.table} />}
         {sec.steps && <ol class="sub-steps">{sec.steps.map((t) => <li set:html={copyHtml(t)} />)}</ol>}
       </div>
     </section>
@@ -22,6 +26,9 @@ const { sections, columns = false } = Astro.props;
 </div>
 <style>
   .sub-body { display: grid; gap: 16px; max-width: 72ch; }
+  .sub-body--wide { max-width: var(--max); }
+  .sub-body--wide > :global(*) { max-width: 72ch; }
+  .sub-body--wide > :global(table) { max-width: 1120px; }
   .bodies--cols { display: grid; gap: clamp(40px, 6vw, 64px); }
   @media (min-width: 1024px) { .bodies--cols { grid-template-columns: 1fr 1fr; column-gap: 72px; } }
   .sub-steps { list-style: decimal; margin: 0; padding-left: 1.4em; display: grid; gap: 10px; }

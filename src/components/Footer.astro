@@ -6,6 +6,7 @@ import { services, site, primaryAction, secondaryAction } from '../data/site';
 import { siteNav } from '../lib/blog';
 import { hoursSummary } from '../lib/site';
 import { content } from '../data/content';
+import { guides, guidePath } from '../data/guides';
 import { jobImage, projectFor, fitWidths, PHOTO_QUALITY } from '../lib/images';
 interface Props { cta?: boolean }
 const { cta = true } = Astro.props;
@@ -53,6 +54,8 @@ const blurb = f.blurb || `${site.credentials ? site.credentials + ' ' : ''}${sit
       <div>
         <p class="ft__label">Services</p>
         <ul>{services.map((s) => <li><a class="link-u" href={`/services/${s.slug}/`}>{s.title}</a></li>)}</ul>
+        <p class="ft__label ft__label--next">Local guides</p>
+        <ul>{guides.map((g) => <li><a class="link-u" href={guidePath(g)}>{g.name}</a></li>)}</ul>
       </div>
     )}
     <div>
@@ -100,6 +103,7 @@ const blurb = f.blurb || `${site.credentials ? site.credentials + ' ' : ''}${sit
   @media (min-width: 1024px) { .ft__grid { grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 32px; } }
   .ft__brand { display: grid; gap: 18px; align-content: start; max-width: 26rem; color: var(--color-muted); font-size: 15px; }
   .ft__label { font-size: 13px; font-weight: 600; color: var(--color-muted); }
+  .ft__label--next { margin-top: 28px; }
   .ft ul { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; font-size: 15px; }
   .ft__email { overflow-wrap: anywhere; }
   .ft .ft__legal-links { display: flex; flex-wrap: wrap; gap: 20px; margin: 0 !important; font-size: 14px !important; }
