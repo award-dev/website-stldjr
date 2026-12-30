@@ -20,7 +20,6 @@ Allowed page types and URLs:
 | Service Areas hub | `/service-areas/` | always; lists EVERY location (page + mention tiers) |
 | City page | `/service-areas/{city}/` | only if `tier: "page"` AND passes the city gate below |
 | Service × City | `/services/{service}/{city}/` | only if that city has 3+ jobs of that service AND distinct content; rare |
-| Local guide | `/guides/{topic}/` | only for a question that spans towns (rules, permits, honest comparisons) and can be answered with sourced facts from locations.json; copy in site-data/guides.json; never a town-swap of another page |
 | About, Contact, Reviews, Gallery | `/about/` etc. | always |
 
 **City gate — refuse to create a city page unless it has at least 3 of these from locations.json:**
