@@ -60,7 +60,7 @@ const extra: Record<string, Pick<Service, 'slug' | 'category' | 'label' | 'noun'
   },
   demolition: {
     slug: 'demolition', category: 'demolition', label: 'Demolition', noun: 'Demolition',
-    h1: 'Demolition contractor in St. Louis, MO', metaTitle: 'Demolition Contractor in St. Louis, MO',
+    h1: 'Demolition contractor in St. Louis, MO', metaTitle: 'St. Louis Demolition Company & Contractor',
     short: 'Interior guts, kitchens, baths, decks and sheds, torn out and hauled.', cover: 'demolition/kitchen-gut.webp', pair: 'webster-groves-bathroom',
   },
   'construction-debris': {

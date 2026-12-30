@@ -3,6 +3,58 @@
     "showJobs": true,
     "sections": [
       {
+        "id": "which",
+        "h2": "Which kind of demolition company do you need?",
+        "body": [
+          "Demolition contractors in St. Louis do very different work. Some wreck whole commercial buildings, some only handle asbestos, and we take out rooms, garages, houses, decks and slabs. Find your job before you start calling."
+        ],
+        "table": {
+          "caption": "Which demolition contractor fits which job",
+          "head": [
+            "Your job",
+            "Who to call"
+          ],
+          "rows": [
+            {
+              "name": "One room or a whole interior",
+              "cells": [
+                "Us. [Kitchens](/services/demolition/kitchen-demolition/), [baths](/services/demolition/bathroom-demolition/), [basements](/services/demolition/basement-tear-out/), [offices and stores](/services/demolition/commercial-interior-demolition/)."
+              ]
+            },
+            {
+              "name": "Deck, shed, fence, hot tub or patio",
+              "cells": [
+                "Us. The [concrete](/services/demolition/concrete-removal/) can go in the same job."
+              ]
+            },
+            {
+              "name": "A garage or a house",
+              "cells": [
+                "Us. Your city sets the [permit fee and deposit](/guides/demolition-permits-st-louis/)."
+              ]
+            },
+            {
+              "name": "A building in the City of St. Louis",
+              "cells": [
+                "Ask us first. The City wants a [certified demolition contractor](https://www.stlouis-mo.gov/government/departments/public-safety/building/permits/demolition-permits.cfm) on the permit, and we don't pull City permits. Owners can pull their own for a garage or shed."
+              ]
+            },
+            {
+              "name": "Asbestos",
+              "cells": [
+                "An abatement contractor. It has to be out before we start."
+              ]
+            },
+            {
+              "name": "High-rise, implosion or heavy industrial",
+              "cells": [
+                "A wrecking company. We don't do that work."
+              ]
+            }
+          ]
+        }
+      },
+      {
         "id": "cost",
         "h2": "How much does demolition cost in St. Louis?",
         "body": [
@@ -38,7 +90,9 @@
       {
         "id": "process",
         "h2": "How does a demolition job work?",
-        "body": ["Five steps, and one crew for all of it."],
+        "body": [
+          "Five steps, and one crew for all of it."
+        ],
         "steps": [
           "Send photos and tell us what's coming down. We get back to you with a price.",
           "We talk through permits, and what has to be shut off and capped.",
@@ -51,9 +105,9 @@
         "id": "choose",
         "h2": "What should you ask demolition companies in St. Louis?",
         "body": [
-          "Ask if they're licensed and insured, who hauls the debris, what the price covers, and who deals with permits. The answers tell you what you'll be left holding when the crew goes home.",
-          "Ours: we're {insured}. The crew that tears it out also hauls it off. Labor and hauling are priced separately, so you can see both. We've done {completedJobs} jobs since {foundedYear}.",
-          "Some jobs aren't ours, and we'll say so. We don't do wrecking-ball or implosion work, high-rises or heavy industrial teardowns."
+          "Ask if they're licensed and insured, who hauls the debris, what the price covers, and who deals with permits. Get the insurance part on paper. [St. Charles](/service-areas/st-charles/), for one, wants a certificate for at least $500,000 before it issues a demolition permit.",
+          "Ours: we're {insured}. The crew that tears it out also hauls it off. Labor and hauling are priced separately, so you can see both.",
+          "We've done {completedJobs} jobs since {foundedYear}. The ones we have photos of are on our [projects page](/projects/)."
         ]
       }
     ]
