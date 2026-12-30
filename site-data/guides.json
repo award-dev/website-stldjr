@@ -877,6 +877,469 @@
         "/services/demolition/shed-demolition/",
         "/services/demolition/"
       ]
+    },
+    {
+      "slug": "hazardous-waste-disposal-st-louis",
+      "name": "Hazardous Waste Disposal",
+      "service": "junk-removal",
+      "short": "Where paint, chemicals, tires, propane, batteries and old TVs go, by county, and what it costs.",
+      "h1": "Hazardous waste disposal in St. Louis, item by item",
+      "metaTitle": "Hazardous Waste Disposal in St. Louis",
+      "metaDescription": "Household hazardous waste disposal in St. Louis: where to take paint, chemicals, tires, propane, batteries and TVs in each county, with days and fees.",
+      "intro": "If you live in St. Louis City or St. Louis County, paint and chemicals go to HHWSTL, by reservation. St. Charles County has its own drop-off, open to residents from May through September. We can't haul paint, chemicals, tires or batteries, so here's where each one goes instead.",
+      "background": "cleanouts/basement-boxes-shelving.jpg",
+      "sections": [
+        {
+          "id": "drop-off",
+          "h2": "Where do you take household hazardous waste?",
+          "body": [
+            "Pick your day online before you load the car. HHWSTL doesn't take same-day reservations, and slots fill. Both of its sites close the week of Thanksgiving and the last two weeks of December. St. Charles County doesn't need an appointment.",
+            "Every site below is for households only, so a business, a church or a school needs a commercial service. One thing to watch: HHWSTL lists the first 50 pounds as free, but its site also carries a notice that some areas pay for every pound. [Check the fee on your own reservation](https://www.hhwstl.com/)."
+          ],
+          "table": {
+            "caption": "Household hazardous waste drop-off sites",
+            "head": [
+              "Site",
+              "Address",
+              "Who can use it",
+              "Open",
+              "Cost"
+            ],
+            "rows": [
+              {
+                "name": "HHWSTL South",
+                "cells": [
+                  "291 E. Hoffmeister, St. Louis 63125",
+                  "St. Louis City, St. Louis County and Jefferson County",
+                  "Thursday, Friday and every other Saturday",
+                  "First 50 lb listed as free, then $1.70 a pound. Latex paint is $0.50 a pound. Cards only."
+                ],
+                "source": "https://www.hhwstl.com/faqs"
+              },
+              {
+                "name": "HHWSTL North",
+                "cells": [
+                  "4100 Seven Hills Dr., Florissant 63033",
+                  "St. Louis City, St. Louis County and Jefferson County",
+                  "Wednesday and every other Saturday",
+                  "Same fees as the south site"
+                ],
+                "source": "https://www.hhwstl.com/faqs"
+              },
+              {
+                "name": "Recycle Works Central",
+                "cells": [
+                  "60 Triad South Dr., St. Charles 63304",
+                  "St. Charles County",
+                  "May 1 to September 30, Tuesday to Friday, 9 to 3",
+                  "$25 for up to 50 lb, then $1 a pound"
+                ],
+                "source": "https://www.sccmo.org/918/Hazardous-Household-Waste-Collection"
+              },
+              {
+                "name": "Recycle Works West",
+                "cells": [
+                  "2110 E. Pitman Ave., Wentzville 63385",
+                  "St. Charles County",
+                  "May 1 to September 30, Tuesday to Friday, 9 to 3",
+                  "$25 for up to 50 lb, then $1 a pound"
+                ],
+                "source": "https://www.sccmo.org/918/Hazardous-Household-Waste-Collection"
+              }
+            ]
+          }
+        },
+        {
+          "id": "items",
+          "h2": "What goes where?",
+          "body": [
+            "The St. Louis City and County answers come from [HHWSTL's list](https://www.hhwstl.com/disposal) unless we say otherwise. The St. Charles County ones come from [Recycle Works Central's list](https://www.sccmo.org/892/Recycle-Works---Central), where rechargeable batteries, motor oil and antifreeze are taken all year."
+          ],
+          "table": {
+            "caption": "Where to take each item by county",
+            "head": [
+              "Item",
+              "St. Louis City and County",
+              "St. Charles County"
+            ],
+            "rows": [
+              {
+                "name": "Latex paint",
+                "cells": [
+                  "HHWSTL if it is still liquid, $0.50 a pound. Or dry it out and trash it.",
+                  "Not accepted. Dry it out and trash it."
+                ]
+              },
+              {
+                "name": "Oil-based paint, stain, solvents",
+                "cells": [
+                  "HHWSTL",
+                  "Recycle Works, May to September"
+                ]
+              },
+              {
+                "name": "Pesticides, weed killer, pool chemicals",
+                "cells": [
+                  "HHWSTL",
+                  "Recycle Works, May to September"
+                ]
+              },
+              {
+                "name": "Old gasoline",
+                "cells": [
+                  "HHWSTL. You get the can back.",
+                  "Recycle Works, May to September"
+                ]
+              },
+              {
+                "name": "Motor oil and antifreeze",
+                "cells": [
+                  "HHWSTL. City residents can also set motor oil out with [monthly bulk pickup](https://www.stlouis-mo.gov/government/departments/street/refuse/resident-collection/bulky-boat-items.cfm).",
+                  "Recycle Works, all year. 25 quarts of oil a visit, 10 gallons of antifreeze a month."
+                ]
+              },
+              {
+                "name": "Propane tanks",
+                "cells": [
+                  "HHWSTL, 20 lb size or smaller, empty or full",
+                  "Recycle Works won't take pressurized tanks. For a grill tank, try a store that does tank exchange."
+                ]
+              },
+              {
+                "name": "Car batteries",
+                "cells": [
+                  "HHWSTL, or trade it in. [Stores that sell them have to take your old one](https://dnr.mo.gov/document-search/what-do-items-banned-landfills-pub0186/pub0186) when you buy a new one.",
+                  "Recycle Works, all year, or trade it in"
+                ]
+              },
+              {
+                "name": "Rechargeable and lithium batteries",
+                "cells": [
+                  "HHWSTL",
+                  "Recycle Works, all year"
+                ]
+              },
+              {
+                "name": "Fluorescent tubes",
+                "cells": [
+                  "HHWSTL, up to 20",
+                  "Recycle Works, 5 a month free, then from $0.25 a foot"
+                ]
+              },
+              {
+                "name": "Fire extinguishers",
+                "cells": [
+                  "HHWSTL, full or empty",
+                  "Not on the list. Call 636-949-1800."
+                ]
+              },
+              {
+                "name": "Tires",
+                "cells": [
+                  "Not accepted at HHWSTL. See the tire section below.",
+                  "Not accepted. See the tire section below."
+                ]
+              },
+              {
+                "name": "TVs and computers",
+                "cells": [
+                  "Not accepted at HHWSTL. See below.",
+                  "Recycle Works, all year, with a fee"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "tires",
+          "h2": "How do you get rid of old tires in St. Louis?",
+          "body": [
+            "If you're buying new ones, leave the old set at the shop. Missouri [requires tire stores to accept the ones you're replacing](https://dnr.mo.gov/document-search/what-do-items-banned-landfills-pub0186/pub0186). For a few loose tires in the garage, the state's advice is to [take them to a tire dealer and pay the disposal fee](https://dnr.mo.gov/waste-recycling/reduce-reuse-recycle/what-to-do-with-specific/scrap-tires). To give you an idea of the cost, [Webster Groves](/service-areas/webster-groves/) sends its residents to Dobb's, which it lists at $4 a tire.",
+            "City of St. Louis residents have a free option. Tires can go out with [monthly bulk pickup](https://www.stlouis-mo.gov/government/departments/street/refuse/resident-collection/bulky-boat-items.cfm), where they count toward your three items, or you can drive them to the [South Transfer Station](https://stlouis-mo.gov/government/departments/street/refuse/resident-dumping/south-transfer-station.cfm) at 4100 South First Street, Monday to Friday, 8 to 4. Bring your ID and a recent water or trash bill.",
+            "Whole tires can't go in the trash anywhere in Missouri. The state does allow it if you cut the sidewalls out or slice the tire in half like a bagel. Burning them is illegal."
+          ]
+        },
+        {
+          "id": "electronics",
+          "h2": "Where do old TVs and computers go?",
+          "body": [
+            "Electronics are a separate system from chemicals. The City picks up [computers, printers and other corded electronics](https://www.stlouis-mo.gov/government/departments/street/refuse/resident-collection/bulky-boat-items.cfm) with monthly bulk pickup. Its pages don't agree on TVs, so call the Refuse Division at 314-622-4800 before you set one out. In St. Louis County it's town by town, and several towns refuse TVs, so [check your town's pickup rules](/guides/bulk-trash-pickup-st-louis/).",
+            "[Recycle Works in St. Charles County](https://www.sccmo.org/892/Recycle-Works---Central) charges $15 for a flat screen, $30 or $40 for a tube TV and $50 for a console or rear-projection set. Laptops, phones and game systems are free. If your trash company is Republic through the City of St. Charles, curbside electronics pickup is $86.25 an item.",
+            "We do take these. If the TV is a big old tube set in the basement, [we'll carry it out](/services/junk-removal/tv-electronics-removal/). {fit:minimum:TV}"
+          ]
+        },
+        {
+          "id": "pack",
+          "h2": "How should you load it for the drive?",
+          "body": [
+            "Both programs ask you to stay in the car while staff handle the drop-off. Pack so they can see what they're getting."
+          ],
+          "steps": [
+            "Keep everything in its original container. If the label's gone, write what's inside on the can.",
+            "Tighten the lids and stand containers up in a cardboard box. St. Charles County says to line it with newspaper.",
+            "Don't mix anything, even two half-cans of the same kind of product, and don't use trash bags.",
+            "Put the boxes in the trunk or the truck bed, not next to you.",
+            "For HHWSTL, bring proof of address and a debit or credit card. A gallon of paint can weigh up to 10 pounds, so a shelf of latex adds up."
+          ]
+        },
+        {
+          "id": "our-truck",
+          "h2": "What can a junk removal crew take?",
+          "body": [
+            "{notAccepted} That includes solvents and fuel. We don't haul asbestos or medical waste either.",
+            "The rest of the garage or basement is fair game: furniture, boxes, shelving, scrap lumber, and refrigerators and window units with Freon in them. If you've booked a [garage cleanout](/services/cleanouts/garage-cleanout/) or a [basement cleanout](/services/cleanouts/basement-cleanout/), pull the cans, jugs, batteries and tires into one corner first so nothing holds up the load. Then make your one trip to the drop-off."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I throw old paint in the trash?",
+          "a": "Latex paint, yes, once it's solid. Stir in kitty litter or paint hardener, leave the lid off until it sets, then put it out with the household trash. Oil-based paint should go to a hazardous waste drop-off."
+        },
+        {
+          "q": "Is hazardous waste disposal free in St. Louis?",
+          "a": "Partly. HHWSTL lists the first 50 pounds of hazardous waste as free on each visit, then $1.70 a pound, and latex paint is $0.50 a pound from the start. Its site also warns that some areas are charged for every pound, so read the fee on your reservation. St. Charles County charges $25 for up to 50 pounds."
+        },
+        {
+          "q": "What do I do with chemicals in St. Charles County in the winter?",
+          "a": "Recycle Works only takes hazardous waste from May 1 through September 30. Outside that window, keep it sealed in its original container, away from heat, kids and pets, until May. Motor oil, antifreeze, car batteries and rechargeable batteries are accepted all year."
+        },
+        {
+          "q": "How do I get rid of old smoke detectors?",
+          "a": "Neither drop-off program takes them. Manufacturers have to take them back, so call the number on the unit. If that isn't possible, HHWSTL says Missouri lets a household put up to 10 in the trash."
+        },
+        {
+          "q": "Will you pick up paint cans if they are empty or dried out?",
+          "a": "We can't take liquid paint. If you have a stack of empty or fully dried cans, send us a photo when you book and we'll tell you before we come."
+        }
+      ],
+      "related": [
+        "/services/cleanouts/garage-cleanout/",
+        "/services/junk-removal/tv-electronics-removal/",
+        "/services/junk-removal/appliance-removal/",
+        "/services/junk-removal/"
+      ]
+    },
+    {
+      "slug": "furniture-donation-pickup-st-louis",
+      "name": "Furniture Donation Pickup",
+      "service": "junk-removal",
+      "short": "Which St. Louis charities pick up furniture, what each one refuses, and who takes a couch or mattress.",
+      "h1": "Furniture donation pickup in St. Louis",
+      "metaTitle": "Furniture Donation Pickup in St. Louis",
+      "metaDescription": "Furniture donation pickup in St. Louis: which charities come to the house, what it costs, and who takes couches, mattresses, appliances or pianos.",
+      "intro": "Several St. Louis charities will pick up furniture for free or close to it, as long as it's clean and in good shape. Each one has a different list of what it won't take, and couches and mattresses are the hardest to place. This list comes from each group's own site. You schedule with them directly, not through us.",
+      "background": "junk-removal/crew-removing-loveseat.jpg",
+      "sections": [
+        {
+          "id": "who",
+          "h2": "Which charities pick up furniture in St. Louis?",
+          "body": [
+            "Expect to send a list or photos first. Home Sweet Home and the Clubhouse Shop both say the driver can still turn a piece down when they see it. The City keeps a [longer list of charities](https://www.stlouis-mo.gov/government/departments/street/refuse/recycle/charities.cfm), including the St. Vincent de Paul pickup line, 314-881-6006."
+          ],
+          "table": {
+            "caption": "St. Louis charities that pick up furniture",
+            "head": [
+              "Charity",
+              "Where they pick up",
+              "Cost",
+              "Good to know"
+            ],
+            "rows": [
+              {
+                "name": "Home Sweet Home",
+                "cells": [
+                  "Within 25 miles of Maplewood, Missouri side only",
+                  "Free outdoors, $35 if movers come inside",
+                  "Curb, porch or garage, or a first floor with no stairs. About a three-week wait."
+                ],
+                "source": "https://homesweethomestl.org/pickup-request/"
+              },
+              {
+                "name": "Habitat ReStore, St. Louis",
+                "cells": [
+                  "St. Louis City and County",
+                  "Free",
+                  "Garage, driveway or curb, and bigger than a car trunk. Scheduling: 314-678-4576."
+                ],
+                "source": "https://www.habitatstl.org/restore/request-a-pickup/"
+              },
+              {
+                "name": "Habitat ReStore, St. Charles",
+                "cells": [
+                  "St. Charles County",
+                  "None listed",
+                  "Request it online, or call 636-978-5712"
+                ],
+                "source": "https://habitatstcharles.org/restore/donate/"
+              },
+              {
+                "name": "The Sharing Shed",
+                "cells": [
+                  "St. Charles County",
+                  "Asks for $20",
+                  "Larger items only. Call 636-439-6889."
+                ],
+                "source": "https://www.thesharingshed.org/donate"
+              },
+              {
+                "name": "Clubhouse Shop, Independence Center",
+                "cells": [
+                  "Ask when you call, 314-880-5484",
+                  "None listed",
+                  "Large donations like furniture. Send photos."
+                ],
+                "source": "https://independencecenter.org/clubhouse-shop/"
+              },
+              {
+                "name": "Salvation Army",
+                "cells": [
+                  "By ZIP code",
+                  "None listed",
+                  "Book online or call 1-800-728-7825"
+                ],
+                "source": "https://satruck.org/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "refuse",
+          "h2": "What does each one turn down?",
+          "body": [
+            "They all want clean, undamaged pieces. Past that, the lists don't match, so a no from one place can be a yes from the next."
+          ],
+          "table": {
+            "caption": "What each charity takes and refuses",
+            "head": [
+              "Charity",
+              "Takes",
+              "Won't take"
+            ],
+            "rows": [
+              {
+                "name": "Home Sweet Home",
+                "cells": [
+                  "Sofas, loveseats, armchairs, dressers, nightstands, wood tables, mattresses up to queen",
+                  "Sleeper sofas, power recliners, headboards, king beds, desks, china cabinets, large appliances"
+                ],
+                "source": "https://homesweethomestl.org/wp-content/uploads/2026/07/Accepted-Items-List-2026.pdf"
+              },
+              {
+                "name": "Habitat ReStore, St. Louis",
+                "cells": [
+                  "Dressers, tables, working appliances, matching sets of five or more cabinets",
+                  "Couches, sectionals, recliners, mattresses, pianos, entertainment centers, office desks, particle board"
+                ],
+                "source": "https://www.habitatstl.org/restore/donation-guidelines/"
+              },
+              {
+                "name": "Habitat ReStore, St. Charles",
+                "cells": [
+                  "Clean furniture, appliances and cabinets",
+                  "Mattresses, sleeper sofas, entertainment centers, executive desks, glass-top dining tables, TVs, exercise equipment"
+                ],
+                "source": "https://habitatstcharles.org/restore/donate/"
+              },
+              {
+                "name": "The Sharing Shed",
+                "cells": [
+                  "Clean furniture and mattresses",
+                  "Upholstery with stains, tears, pet hair or odors"
+                ],
+                "source": "https://www.thesharingshed.org/donate"
+              },
+              {
+                "name": "Clubhouse Shop",
+                "cells": [
+                  "Sofas, dining tables and dressers in resale condition",
+                  "Mattresses, sleeper sofas, office furniture, china cabinets, pianos, exercise equipment"
+                ],
+                "source": "https://independencecenter.org/clubhouse-shop/"
+              },
+              {
+                "name": "MERS Goodwill",
+                "cells": [
+                  "Small pieces you drop off",
+                  "Furniture over 40 inches. No home pickup."
+                ],
+                "source": "https://mersgoodwill.org/donate-today"
+              }
+            ]
+          }
+        },
+        {
+          "id": "couch",
+          "h2": "Who takes a couch?",
+          "body": [
+            "Start with Home Sweet Home for a regular sofa or loveseat, or the Clubhouse Shop if it still looks new. In St. Charles County, try the Sharing Shed or the [St. Charles ReStore](https://habitatstcharles.org/restore/donate/). The St. Louis ReStore doesn't take couches.",
+            "A sleeper sofa is the hard one. Home Sweet Home, the Clubhouse Shop and the St. Charles ReStore all refuse them by name. Plan on [curbside pickup from your town](/guides/bulk-trash-pickup-st-louis/) or paying someone to [haul the couch away](/services/junk-removal/couch-removal/)."
+          ]
+        },
+        {
+          "id": "mattress",
+          "h2": "Who takes a used mattress?",
+          "body": [
+            "Very few places. Home Sweet Home says it's [one of the only organizations in St. Louis that accepts them](https://homesweethomestl.org/donation-guide/): twin, full or queen, in like-new condition, and box springs too. The Sharing Shed also takes mattresses with no stains, tears or odors.",
+            "Nobody here takes a stained one, and Home Sweet Home won't take a king. Several towns do pick mattresses up at the curb with bulk trash. If yours doesn't, or the stairs are the problem, that's a [mattress removal](/services/junk-removal/mattress-removal/) job."
+          ]
+        },
+        {
+          "id": "free",
+          "h2": "Can you get junk removed for free in St. Louis?",
+          "body": [
+            "Yes, two ways, and neither one is a junk removal company. Donate what's good enough to use again. Then put the worn-out pieces out with your city's bulk pickup. The City of St. Louis takes three items a month as part of its trash fee, and St. Charles takes two a week. [Find your town's limit](/guides/bulk-trash-pickup-st-louis/).",
+            "What you give up is time and lifting. You wait for the date, and in most cases you get it to the curb or the garage yourself."
+          ]
+        },
+        {
+          "id": "haul",
+          "h2": "When does paying a hauler make more sense?",
+          "body": [
+            "When it's stained, broken or already been turned down. When it's upstairs or in the basement and nobody can carry it. When you need the house empty by a closing date and three weeks is too long. Or when it's one good dresser and fifteen things no charity wants.",
+            "Our prices are {minimum} for a few small items and {quarter} to {full} by the load. {fit:quarter:couch} Take the good pieces out for donation first and you'll fill less of the truck. {recycling}"
+          ]
+        },
+        {
+          "id": "ready",
+          "h2": "How do you get a pickup approved?",
+          "body": [
+            "The charities' rules come down to condition and access. You can fix some of that before the driver shows up."
+          ],
+          "steps": [
+            "Read the charity's own list again on the day you book. These lists change.",
+            "Take photos in daylight, including any flaw. A surprise at the door means they leave it.",
+            "Vacuum upholstery and wipe out drawers.",
+            "Move it to the garage, porch or driveway if you can. That's the difference between free and $35 at Home Sweet Home.",
+            "Ask how they send the tax receipt. Home Sweet Home gives you one after the pickup."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Will Goodwill pick up furniture in St. Louis?",
+          "a": "No. MERS Goodwill doesn't do home pickups, and its stores no longer take furniture larger than 40 inches."
+        },
+        {
+          "q": "Does Habitat for Humanity take couches?",
+          "a": "Not in St. Louis. The St. Louis ReStore lists couches, loveseats, sectionals and recliners among the things it won't take. Other upholstered pieces have to be nearly new, and you drop them off at its South Grand store. The St. Charles ReStore does take clean furniture, but not sleeper sofas."
+        },
+        {
+          "q": "Who takes old pianos in St. Louis?",
+          "a": "Pianos for People looks at donated pianos through a form on its website, and Home Sweet Home's list includes well-kept pianos. The St. Louis ReStore doesn't take them."
+        },
+        {
+          "q": "Will your crew drop my furniture at a charity?",
+          "a": "Don't count on it. We're a hauling service, and our loads go to a facility that sorts and separates materials. If you want a piece to go to a particular group, book that pickup with them and we'll take what's left."
+        }
+      ],
+      "related": [
+        "/services/junk-removal/couch-removal/",
+        "/services/junk-removal/mattress-removal/",
+        "/services/junk-removal/furniture-removal/",
+        "/services/cleanouts/estate-cleanout/",
+        "/pricing/"
+      ]
     }
   ]
 }
