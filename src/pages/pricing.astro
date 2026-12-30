@@ -5,17 +5,26 @@ import LoadConfigurator from "../components/LoadConfigurator.astro";
 import LoadGuide from "../components/LoadGuide.astro";
 import Faq from "../components/Faq.astro";
 import OwnerNote from "../components/OwnerNote.astro";
+import CopyTable from "../components/CopyTable.astro";
+import { fillCopy, copyHtml } from "../lib/copy";
 import { pricing, loads, minimum, anyPrice, abs, faqItems, faqSchema } from "../lib/site";
-const pricingFaqs = faqItems(["pricing", "minimum", "load-size", "yards", "heavy-materials", "freon", "access", "demolition-pricing", "more-than-expected", "estimates"]);
+const pricingFaqs = faqItems(["load-size", "yards", "heavy-materials", "freon", "access", "demolition-pricing", "more-than-expected", "estimates"]);
 const crumbs = [{ name: "Home", href: "/" }, { name: "Pricing", href: "/pricing/" }];
+// What common jobs cost: the "fits" examples from config/pricing.json, one row per job.
+// Tear-out jobs are left off: their labor is quoted separately, so the load price alone would read too low.
+const jobTable = {
+  caption: "Junk removal cost by job",
+  head: ["What you have", "Load", "Price"],
+  rows: [...(minimum ? [minimum] : []), ...loads].flatMap((l) => l.fits.filter((f) => !/pickup beds|tear-out|taken down|demolished/.test(f)).slice(0, 2).map((f) => ({ name: f.replace(/^About /, ""), cells: [l.label, l.priceLine.label] }))),
+};
 const schema = anyPrice ? [{
   "@type": "OfferCatalog",
   name: "Junk removal by the load",
   itemListElement: [...(minimum ? [{ "@type": "Offer", name: "Minimum pickup (a few small items)", price: minimum.price, priceCurrency: pricing.currency, seller: { "@id": abs("/#business") } }] : []), ...loads.filter((l) => l.price).map((l) => ({ "@type": "Offer", name: `${l.label} (${l.yards} cubic yards)`, price: l.price, priceCurrency: pricing.currency, seller: { "@id": abs("/#business") } }))],
 }] : [];
 ---
-<Base title="St. Louis Junk Removal Prices by the Load" breadcrumbs={crumbs} description={`How junk removal pricing works: 1/4, 1/2, 3/4 or a full ${pricing.maxCubicYards}-cubic-yard truck. See what fits in each load and everything that can change the price.`} schema={[...schema, faqSchema(pricingFaqs)]}>
-  <PageHero title="You pay for the space it takes up" lead={`Our truck holds ${pricing.maxCubicYards} cubic yards. Pick how much of it you'll fill — a quarter, half, three-quarters, or all of it. That's the price — loading and hauling included. Just a few small items? There's a $125 minimum pickup.`} crumbs={crumbs} />
+<Base title="Junk Removal Cost in St. Louis, MO" breadcrumbs={crumbs} description={fillCopy("Junk removal cost in St. Louis: {minimum} for a few small items, {quarter} for a quarter load, {full} for a full {maxYards}-yard truck. See what fits and what costs extra.")} schema={[...schema, faqSchema(pricingFaqs)]}>
+  <PageHero title="What junk removal costs in St. Louis" lead={fillCopy("Junk removal in St. Louis costs {minimum} for a few small items and {quarter} to {full} by the load with us. You pay for the space your stuff takes up in our {maxYards}-cubic-yard truck, and loading and hauling are included.")} crumbs={crumbs} />
 
   <section class="section-tight">
     <div class="shell cfg-grid">
@@ -32,6 +41,16 @@ const schema = anyPrice ? [{
         </table>
       </div>
       <LoadConfigurator variant="full" idPrefix="pricing" />
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="shell">
+      <div class="head" data-reveal>
+        <h2 class="display-md">How much does junk removal cost for my job?</h2>
+        <p class="lead" set:html={copyHtml("Find something close to yours. Heavy material, Freon and hard access can add to these, and tearing something out is quoted separately. {examplesNote}")} />
+      </div>
+      <CopyTable table={jobTable} />
     </div>
   </section>
 

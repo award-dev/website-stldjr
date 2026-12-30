@@ -22,7 +22,7 @@ Two things cost extra: heavy material like concrete, brick, dirt or shingles add
 
 ### From a 1/4 load to a full 17-yard truck
 
-Our loads go in quarters:
+Our loads go in quarters, and [each one has a posted price](/pricing/):
 
 - **1/4 load**
 - **1/2 load**
