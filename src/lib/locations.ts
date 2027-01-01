@@ -36,6 +36,9 @@ export const groupMembers = (group: string) => locations.filter((l) => l.tier ==
 export const groupRoot = (group: string) => locations.find((l) => l.group === group && l.citywide);
 export const cityHref = (l: Location) => (l.tier === 'group' && l.group ? `/service-areas/${l.group}/#${l.slug}` : `/service-areas/${l.slug}/`);
 
+/** The page a place is on, including the citywide entry of a combined page (the City of St. Louis). */
+export const areaHref = (l: Location) => (l.citywide && l.group ? `/service-areas/${l.group}/` : cityHref(l));
+
 /** The page URL for a place name from config/service-areas.json, if that place has a page. */
 export function placeHref(name: string) {
   const l = locations.find((c) => c.tier !== 'mention' && !c.citywide && c.name.toLowerCase() === name.toLowerCase());
@@ -56,3 +59,12 @@ export const nearbyPages = (l: Location) => {
 
 /** Combined area pages (one per `group`), e.g. unincorporated South County. */
 export const groups = [{ slug: 'south-county', name: 'South St. Louis County' }, { slug: 'st-louis-city', name: 'St. Louis City' }].filter((g) => groupMembers(g.slug).length > 0);
+
+/** Places whose permit facts cover demolition permits, linked to that part of their page (name order, the City last). */
+export function demolitionPermitPlaces() {
+  const covers = /demolition permit|permits? (?:is|are) (?:generally )?required[^.]*demoli|demoli[^.]*permit|permit applications for demoli/i;
+  const has = (l: Location) => l.local_facts.permits.some((f) => covers.test(f.fact));
+  const cities = cityPages.filter(has).sort((a, b) => a.name.localeCompare(b.name)).map((l) => ({ name: l.name, href: `${cityHref(l)}#permit-h` }));
+  const city = groupRoot('st-louis-city');
+  return city && has(city) ? [...cities, { name: 'the City of St. Louis', href: '/service-areas/st-louis-city/#permit-h' }] : cities;
+}

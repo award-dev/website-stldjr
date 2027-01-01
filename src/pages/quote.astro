@@ -1,11 +1,38 @@
 ---
 import Base from "../layouts/Base.astro";
 import BookingFlow from "../components/BookingFlow.astro";
+import SubServiceBody from "../components/SubServiceBody.astro";
+import { booking } from "../lib/site";
+const sections = [
+  {
+    id: "photos", h2: "Which photos get you an accurate price?",
+    body: [`You can add up to ${booking.maxPhotos}. Wide shots help more than close-ups, and something for scale helps most.`],
+    table: {
+      caption: "Photos to send for each kind of job",
+      head: ["The job", "What to photograph"],
+      rows: [
+        { name: "A room tear-out", cells: ["Each wall, the floor and the ceiling, plus anything that's staying"] },
+        { name: "Garage, shed or deck", cells: ["All four sides, what it sits on, and how close a truck can park"] },
+        { name: "Concrete", cells: ["The whole slab with a tape measure on it, and an edge that shows how thick it is"] },
+        { name: "A cleanout", cells: ["Every room from the doorway, with closets and cabinets open"] },
+        { name: "Hot tub or piano", cells: ["The item, then the path out: gate, steps, turns and doorways"] },
+      ],
+    },
+  },
+  {
+    id: "included", h2: "What's in the number we send back?",
+    body: [
+      "For demolition, labor and hauling are listed as two prices. For junk, the quote is a load size, and those [prices are already posted](/pricing/). Add a note about stairs, a tight alley or a locked gate, since access can change the labor.",
+      "The quote is free, and sending one doesn't book anything. If it's plain junk and you already know the size, [pick a time](/book/) and skip this step.",
+    ],
+  },
+];
 ---
-<Base breadcrumbs={[{ name: "Home", href: "/" }, { name: "Get a quote", href: "/quote/" }]} title="Get a Free Quote in St. Louis" cta={false} intro={false} description="Send a few photos and details and get a price for junk removal, cleanouts or demolition in St. Louis. No commitment." hideMobileBar>
+<Base breadcrumbs={[{ name: "Home", href: "/" }, { name: "Get a quote", href: "/quote/" }]} title="Get a Free Quote in St. Louis" cta={false} intro={false} description="Send photos of the job and get a free demolition, cleanout or junk removal quote in St. Louis. Labor and hauling priced separately, nothing booked yet." hideMobileBar>
   <div class="shell book-page">
     <BookingFlow mode="quote" />
   </div>
+  <SubServiceBody sections={sections} />
 
   <!-- Netlify Forms reads this static form at deploy time; the flow above posts to it. -->
   <form name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true">

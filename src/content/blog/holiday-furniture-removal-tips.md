@@ -46,7 +46,7 @@ If the old piece is still in good shape, someone else may be glad to have it. Be
 - **All the parts.** Bed frames with their hardware, tables with their leaves, chairs that don't wobble.
 - **Mattresses are often a no.** Many places won't take them at all.
 
-Call ahead and ask what they take right now. Some offer pickup, but those slots can fill up weeks out around the holidays. If you're hoping to have it gone before guests arrive, plan for that.
+Call ahead and ask what they take right now. Our [furniture donation guide](/guides/furniture-donation-pickup-st-louis/) lists who picks up around St. Louis and what each one refuses. Some offer pickup, but those slots can fill up weeks out around the holidays. If you're hoping to have it gone before guests arrive, plan for that.
 
 You can also offer it free to a neighbor, a family member or a local online group. Just be ready for people who say they'll come and never show.
 
@@ -64,7 +64,7 @@ Sometimes the easy answer is to have it carried out. That's usually the case whe
 - **Timing matters.** You need it gone before delivery or before family shows up.
 - **It's not worth donating.** Worn out, broken or stained.
 
-That's the work we do every week. Our [junk removal service](/services/junk-removal/) covers furniture, appliances and household junk across St. Louis City, St. Louis County and St. Charles County. We carry it out, so you don't have to drag anything to the curb.
+That's the work we do every week. Our [junk removal service](/services/junk-removal/) covers [furniture](/services/junk-removal/furniture-removal/), appliances and household junk across St. Louis City, St. Louis County and St. Charles County. We carry it out, so you don't have to drag anything to the curb.
 
 ### How our pricing works
 

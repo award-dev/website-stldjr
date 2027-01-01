@@ -181,10 +181,10 @@
       "suggestedLoad": "full",
       "name": "Demolition",
       "navLabel": "Demolition",
-      "metaDescription": "Demolition in St. Louis: interiors, kitchens, baths, whole garages and houses, concrete, decks and sheds, torn out and hauled the same job. Get a quote.",
+      "metaDescription": "St. Louis demolition company and contractor for kitchens, baths, interiors, garages, houses and decks. One crew tears it out and hauls it. Free quote.",
       "eyebrow": "Demolition · St. Louis",
       "headline": "We tear it out. Then we haul it off.",
-      "intro": "Most demolition leaves you with a second problem: the debris. We do both halves, from a deck or a kitchen to a whole garage or house, and the mess is loaded on our truck before we leave.",
+      "intro": "We're a licensed and insured demolition company in St. Louis. Most demolition leaves you with a second problem: the debris. We do both halves, from a deck or a kitchen to a whole garage or house, and the mess is loaded on our truck before we leave.",
       "items": [
         {
           "name": "Full interior guts",
@@ -252,9 +252,10 @@
       ],
       "faqIds": [
         "demolition",
+        "demolition-pricing",
         "estimates",
-        "pricing",
-        "construction-debris"
+        "insured",
+        "not-accepted"
       ]
     },
     {
@@ -264,7 +265,7 @@
       "suggestedLoad": "three-quarter",
       "name": "Construction Debris Removal",
       "navLabel": "Construction debris",
-      "metaDescription": "Construction debris removal in St. Louis: drywall, lumber, flooring and remodel waste hauled by the load, plus recurring contractor pickups. No dumpster.",
+      "metaDescription": "Construction debris removal in St. Louis from {quarter} a quarter load: drywall, lumber, flooring, concrete and remodel waste. No dumpster. Book it online.",
       "eyebrow": "Construction debris · St. Louis",
       "headline": "No dumpster in the driveway for two weeks.",
       "intro": "For homeowners mid-remodel and contractors between phases. We show up, load the pile, and take it — no permit for a dumpster on the street, no waiting for a swap.",

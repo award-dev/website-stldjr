@@ -1,0 +1,71 @@
+---
+import { arrow } from '../../lib/arrow';
+// Local guides, driven by site-data/guides.json. Town facts are short versions of the sourced facts in
+// site-data/locations.json; tests/guides.test.mjs keeps the two in step.
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import Faq from '../../components/Faq.astro';
+import SubServiceBody from '../../components/SubServiceBody.astro';
+import { fillCopy } from '../../lib/copy';
+import { guides, guidePath, guidesChecked, type Guide } from '../../data/guides';
+import { subservices, subPath } from '../../data/subservices';
+import { site, services } from '../../data/site';
+import { faqSchema } from '../../lib/site';
+
+export function getStaticPaths() {
+  return guides.map((guide) => ({ params: { guide: guide.slug }, props: { guide } }));
+}
+interface Props { guide: Guide }
+const { guide: g } = Astro.props;
+const service = services.find((s) => s.slug === g.service)!;
+const crumbs = [{ name: 'Home', href: '/' }, { name: g.name, href: guidePath(g) }];
+const faqs = g.faqs.map((f) => ({ q: f.q, a: fillCopy(f.a) }));
+const checked = new Date(`${guidesChecked}T12:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const labels = new Map<string, string>([
+  ...services.map((s) => [`/services/${s.slug}/`, `${s.title} in St. Louis`] as const),
+  ...subservices.map((s) => [subPath(s), s.name] as const),
+  ['/pricing/', 'Junk removal prices by the load'],
+]);
+const related = g.related.map((href) => {
+  const label = labels.get(href);
+  if (!label) throw new Error(`Guide "${g.slug}": no page for related link ${href}`);
+  return { href, label };
+});
+const isDemo = g.service === 'demolition';
+---
+<Base title={g.metaTitle} description={fillCopy(g.metaDescription)} breadcrumbs={crumbs} schema={[faqSchema(faqs)]}>
+  <PageHero title={g.h1} lead={fillCopy(g.intro)} crumbs={crumbs} background={g.background}>
+    <div class="btn-row">
+      {isDemo
+        ? <a href={`/quote/?service=${service.bookingService}`} class="btn btn-accent" data-track="cta_click" data-track-cta="quote" data-track-location={`guide-${g.slug}`}>Send photos for a quote<Fragment set:html={arrow} /></a>
+        : <a href={`/book/?service=${service.bookingService}`} class="btn btn-accent" data-track="cta_click" data-track-cta="book" data-track-location={`guide-${g.slug}`}>Book a pickup<Fragment set:html={arrow} /></a>}
+      <a href={site.phoneHref} class="btn btn-ghost" data-track="phone_click" data-track-location={`guide-${g.slug}`}>Call {site.phone}</a>
+    </div>
+  </PageHero>
+
+  <div class="shell"><p class="muted checked">We checked these against each source on <time datetime={guidesChecked}>{checked}</time>. Cities change their rules, so confirm yours before you count on it.</p></div>
+  <SubServiceBody sections={g.sections} wide />
+
+  <section class="section-tight" aria-labelledby="faq-h">
+    <div class="shell more">
+      <h2 id="faq-h" class="display-md">Common questions</h2>
+      <Faq items={faqs} />
+    </div>
+  </section>
+
+  <section class="section-tight" aria-labelledby="related-h">
+    <div class="shell more">
+      <h2 id="related-h" class="display-md">Keep reading</h2>
+      <ul class="links">
+        {related.map((r) => <li><a class="link-u accent" href={r.href}>{r.label}</a></li>)}
+        {guides.filter((o) => o !== g).map((o) => <li><a class="link-u accent" href={guidePath(o)}>{o.h1}</a></li>)}
+      </ul>
+    </div>
+  </section>
+</Base>
+<style>
+  .checked { max-width: 72ch; padding-top: clamp(32px, 4vw, 48px); }
+  .more { display: grid; gap: 16px; }
+  .more > :global(*) { width: 100%; max-width: 72ch; }
+  .links { margin: 0; padding-left: 1.1em; display: grid; gap: 8px; }
+</style>

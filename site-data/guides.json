@@ -1,0 +1,1345 @@
+{
+  "$comment": "Guide pages at /guides/<slug>/. Town facts here are short versions of facts in site-data/locations.json: every table row names a slug and a source that has to exist there, and tests/guides.test.mjs checks each dollar figure against it. Change the fact there first, then here. `checked` is the day the sources were last opened. Copy tokens and links: src/lib/copy.ts.",
+  "checked": "2026-12-30",
+  "guides": [
+    {
+      "slug": "bulk-trash-pickup-st-louis",
+      "name": "Bulk Trash Pickup by Town",
+      "service": "junk-removal",
+      "short": "What each St. Louis area city picks up at the curb, how often, and what it charges.",
+      "h1": "Bulk trash pickup in St. Louis, town by town",
+      "metaTitle": "Bulk Trash Pickup in St. Louis, by Town",
+      "metaDescription": "Bulk trash pickup rules for 27 St. Louis area places: how many items you get, what extras cost, who takes appliances, and a link to each source.",
+      "intro": "Most cities around St. Louis will pick up a couch or a mattress at the curb. Many do it at no extra charge, and nearly all want you to schedule it. The limits are different in every town, so here they are in one place, with a link to each city's own page.",
+      "background": "crew/trucks-and-crew-city-street.jpg",
+      "sections": [
+        {
+          "id": "towns",
+          "h2": "What does my city pick up, and what does it cost?",
+          "body": [
+            "Find your town, then open the source before you drag anything to the curb. \"Not listed\" means the page we checked doesn't say, so ask."
+          ],
+          "table": {
+            "caption": "Bulk pickup rules by town",
+            "head": [
+              "Town",
+              "What you get",
+              "Extras and limits",
+              "Appliances"
+            ],
+            "rows": [
+              {
+                "slug": "ballwin",
+                "cells": [
+                  "2 items or 150 lb, last pickup day of the month. Schedule it.",
+                  "Not listed",
+                  "Not taken as bulk"
+                ],
+                "source": "https://www.ballwin.mo.us/194/Trash-Pick-up-and-Recycling"
+              },
+              {
+                "slug": "brentwood",
+                "cells": [
+                  "None free. By appointment, one Friday a month for your ward.",
+                  "Priced per item",
+                  "Ask City Hall, 314-962-4800"
+                ],
+                "source": "https://www.brentwoodmo.org/DocumentCenter/View/34060/Household-Pick-Up-Fees-01012019_202301121040397984"
+              },
+              {
+                "slug": "bridgeton",
+                "cells": [
+                  "Once a month. Call first and they give you the day.",
+                  "TVs are $89 each",
+                  "$25 each. A fridge or freezer needs a sticker showing the Freon is out"
+                ],
+                "source": "https://www.bridgetonmo.com/438/Bulky-Item-Pick-Up"
+              },
+              {
+                "slug": "chesterfield",
+                "cells": [
+                  "2 items a week. You have to call to schedule.",
+                  "No remodeling debris",
+                  "Extra charge, by phone"
+                ],
+                "source": "https://mo-chesterfield.civicplus.pro/asset/7de0f74d-750f-42f4-99cb-4f922c5e0225"
+              },
+              {
+                "slug": "st-louis",
+                "cells": [
+                  "Up to 3 items, once a month",
+                  "12 loads a year to the City Transfer Station",
+                  "Can be one of your 3 items"
+                ],
+                "source": "https://www.stlouis-mo.gov/government/departments/street/refuse/resident-collection/bulky-boat-items.cfm"
+              },
+              {
+                "slug": "cottleville",
+                "cells": [
+                  "2 pickups a year",
+                  "$55 for up to 3 cubic yards",
+                  "$23 each if it has Freon"
+                ],
+                "source": "https://www.cityofcottleville.com/waste-disposal/bulk/"
+              },
+              {
+                "slug": "crestwood",
+                "cells": [
+                  "None free. Up to 2 items per pickup, booked ahead.",
+                  "$21.87 an item",
+                  "$21.87 an item"
+                ],
+                "source": "https://cityofcrestwood.org/183/Trash-Recycling-Yard-Waste"
+              },
+              {
+                "slug": "creve-coeur",
+                "cells": [
+                  "None free. By appointment, for a fee.",
+                  "No construction debris",
+                  "By appointment, for a fee"
+                ],
+                "source": "https://www.crevecoeurmo.gov/130/Trash-Collection"
+              },
+              {
+                "slug": "des-peres",
+                "cells": [
+                  "Call Waste Connections at least 1 day ahead",
+                  "Possible added fee",
+                  "Not listed"
+                ],
+                "source": "https://www.desperesmo.org/117/Trash-and-Recycling-Services"
+              },
+              {
+                "slug": "ellisville",
+                "cells": [
+                  "Included. Call to schedule a day.",
+                  "Not listed",
+                  "Included, with the doors taken off"
+                ],
+                "source": "https://www.ellisville.mo.us/274/Trash-Collection"
+              },
+              {
+                "slug": "fenton",
+                "cells": [
+                  "Call Waste Connections, 636-321-2100",
+                  "Not listed",
+                  "Not listed"
+                ],
+                "source": "https://www.fentonmo.org/1169/Trash-Recycle-Information"
+              },
+              {
+                "slug": "ferguson",
+                "cells": [
+                  "Up to 3 items, last pickup day of the month",
+                  "City pages disagree on the charge, so ask",
+                  "$20 to $25 on one page, included on another"
+                ],
+                "source": "https://www.fergusoncity.com/195/Trash-Recycling-Yard-Waste"
+              },
+              {
+                "slug": "hazelwood",
+                "cells": [
+                  "Any time of year, arranged by phone",
+                  "Not listed",
+                  "$25 each"
+                ],
+                "source": "https://www.hazelwoodmo.org/279/Trash-Recycling"
+              },
+              {
+                "slug": "jennings",
+                "cells": [
+                  "1 item a week",
+                  "$10 sticker per item",
+                  "Free 4 times a year, $25 each in between"
+                ],
+                "source": "https://www.cityofjennings.org/240/Republic-Services"
+              },
+              {
+                "slug": "lake-saint-louis",
+                "cells": [
+                  "1 item a week",
+                  "$20 an item",
+                  "Not listed"
+                ],
+                "source": "https://www.lakesaintlouis.com/1278/Recycling-Waste-Management-Guide"
+              },
+              {
+                "slug": "manchester",
+                "cells": [
+                  "2 items a week, scheduled 48 hours ahead",
+                  "Added fee",
+                  "Once a month, for a fee"
+                ],
+                "source": "https://www.manchestermo.gov/256/Trash-Collection"
+              },
+              {
+                "slug": "maplewood",
+                "cells": [
+                  "Call Republic Services to schedule. Wednesday is collection day.",
+                  "Not listed",
+                  "Not listed"
+                ],
+                "source": "https://www.maplewoodmo.gov/government/departments/public_works/programs___resources/refuse_recycling_collection.php"
+              },
+              {
+                "slug": "maryland-heights",
+                "cells": [
+                  "Weekly pickups, by request",
+                  "Bulk Waste Cleanup Days for furniture and mattresses",
+                  "Not taken at cleanup days"
+                ],
+                "source": "https://www.marylandheights.com/departments/public_works/solid_waste_services.php"
+              },
+              {
+                "slug": "ofallon",
+                "cells": [
+                  "None free at the curb. Free drop-off on set Saturdays (six in 2026).",
+                  "$20 per 6 x 3 x 3 ft space",
+                  "$20"
+                ],
+                "source": "https://www.ofallonmo.gov/departments/environmental_services/bulk_waste_and_appliance_pick_up.php"
+              },
+              {
+                "slug": "overland",
+                "cells": [
+                  "2 items every Friday. Call by Wednesday.",
+                  "Not listed",
+                  "At least once a month, on request"
+                ],
+                "source": "https://overlandmo.org/130/Trash-Recycling"
+              },
+              {
+                "slug": "richmond-heights",
+                "cells": [
+                  "Large items free, scheduled ahead",
+                  "Not listed",
+                  "Free, scheduled ahead"
+                ],
+                "source": "https://www.richmondheights.org/departments/public_works/trash_recycling_yard_waste_and_bulk_pickup.php"
+              },
+              {
+                "slug": "st-charles",
+                "cells": [
+                  "2 items a week, scheduled ahead",
+                  "Electronics are $86.25 each",
+                  "$25 each"
+                ],
+                "source": "https://www.stcharlescitymo.gov/987/Appliance-Bulk-and-Electronic-Collection"
+              },
+              {
+                "slug": "oakville",
+                "name": "Unincorporated St. Louis County",
+                "href": "/service-areas/south-county/",
+                "cells": [
+                  "Monthly. 2 items where Waste Connections is the hauler.",
+                  "Ask your hauler",
+                  "Ask your hauler"
+                ],
+                "source": "https://www.wasteconnections.com/st-louis/st-louis-county"
+              },
+              {
+                "slug": "university-city",
+                "cells": [
+                  "Twice a year: 3 large items or 7 small ones",
+                  "$25 an item, up to $200 a pickup",
+                  "Freon has to be out first"
+                ],
+                "source": "https://ucitymo.org/707/Bulk-Item-Collection-Program"
+              },
+              {
+                "slug": "webster-groves",
+                "cells": [
+                  "1 item a week, scheduled 5 business days ahead",
+                  "Added fee",
+                  "By appointment, for a fee"
+                ],
+                "source": "https://www.webstergrovesmo.gov/160/Trash-Services"
+              },
+              {
+                "slug": "wentzville",
+                "cells": [
+                  "Up to 3 items a quarter",
+                  "Not listed",
+                  "Not listed"
+                ],
+                "source": "https://www.wentzvillemo.gov/49083-2/"
+              },
+              {
+                "slug": "wildwood",
+                "cells": [
+                  "Republic: 2 items a month. Gateway: 1 pickup a month.",
+                  "Gateway: $20 an item",
+                  "Republic $36.60, Gateway $30"
+                ],
+                "source": "https://www.cityofwildwood.com/272/Bulky-Items-Appliances"
+              }
+            ]
+          }
+        },
+        {
+          "id": "none",
+          "h2": "What if my city isn't in the table?",
+          "body": [
+            "Some places leave it to your trash company. [Ladue](/service-areas/ladue/) doesn't collect trash or old appliances itself, and [Town and Country](/service-areas/town-and-country/) residents pick from a list of approved haulers. In both, bulk rules depend on who you use.",
+            "[Florissant](/service-areas/florissant/) contracts with Gateway Disposal, so [call Gateway at 314-900-2070](https://www.florissantmo.com/DocumentCenter/View/642) and ask about bulk items. [Sunset Hills](/service-areas/sunset-hills/) awarded a new contract to American Eagle Waste in October 2026 that covers bulky items. Ask them for the current limits.",
+            "Anywhere else, the number on your trash bill is the one to call."
+          ]
+        },
+        {
+          "id": "refused",
+          "h2": "What won't bulk pickup take?",
+          "body": [
+            "Remodeling debris is the big one. [Chesterfield](/service-areas/chesterfield/) turns away carpet, cabinets, drywall, toilets, tubs and siding. [Overland](/service-areas/overland/) excludes building materials, lumber, concrete and fencing. [Lake Saint Louis](/service-areas/lake-saint-louis/) won't take sleeper sofas, treadmills or riding mowers.",
+            "Tires and car batteries are out almost everywhere. Missouri [bans car batteries, major appliances and whole tires from landfills](https://dnr.mo.gov/document-search/what-do-items-banned-landfills-pub0186/pub0186), which is why appliances usually get their own pickup and their own price.",
+            "Weight matters too. Lake Saint Louis wants a call first for anything over 60 pounds, and [Crestwood](/service-areas/crestwood/) only takes what two drivers can safely lift."
+          ]
+        },
+        {
+          "id": "when",
+          "h2": "Should I use city pickup or hire someone?",
+          "body": [
+            "If you've got one or two things, you can get them to the curb, and you can wait for your day, use the city. It's often free. There's no reason to pay us for that.",
+            "It stops working when there's more than your limit, when the stuff is in a basement or up a flight of stairs, or when half of it is remodeling debris your city won't touch. That's when a truck makes sense. Our [junk removal](/services/junk-removal/) starts at {minimum} for a few small items and {quarter} for a quarter of the truck, and we carry it out from wherever it sits.",
+            "Not sure which way to go? We lined up [city pickup, a dumpster and a junk removal crew](/guides/junk-removal-vs-dumpster-rental/) side by side."
+          ]
+        },
+        {
+          "id": "ready",
+          "h2": "How do I get a bulk pickup right the first time?",
+          "body": [
+            "Five things to check before you haul it outside."
+          ],
+          "steps": [
+            "Call and schedule it. Setting it out on trash day usually isn't enough.",
+            "Count your items. A mattress and its box spring may count as two, so ask.",
+            "Ask about appliances separately. They often go on a different truck, on a different day.",
+            "Check the clock. The City of St. Louis wants items out by 6 a.m. on the Monday of your collection week. Webster Groves says no earlier than 4 p.m. the day before.",
+            "Take the doors off a fridge or freezer if your city asks. Ferguson and Ellisville both do."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is bulk trash pickup free in St. Louis?",
+          "a": "In the City of St. Louis, yes, in the sense that it's already in your trash fee. You can set out up to three items once a month. In the county and St. Charles County it depends on the town. Manchester and St. Charles include two items a week. Crestwood charges $21.87 an item."
+        },
+        {
+          "q": "Will the city take a mattress?",
+          "a": "Usually, as one of your bulk items. St. Charles names mattresses on its accepted list, and so does Crestwood. Schedule it first."
+        },
+        {
+          "q": "Will the city take a refrigerator?",
+          "a": "Often, but on its own terms. Bridgeton charges $25 and wants a sticker showing the Freon was removed. Cottleville charges $23. University City needs the Freon out first. We take them for the load price plus $25 for the Freon."
+        },
+        {
+          "q": "What if I missed my bulk day?",
+          "a": "Ask your hauler about an extra pickup. Several towns sell them: University City charges $25 an item, and Cottleville charges $55 for up to 3 cubic yards."
+        }
+      ],
+      "related": [
+        "/services/junk-removal/furniture-removal/",
+        "/services/junk-removal/appliance-removal/",
+        "/services/junk-removal/mattress-removal/",
+        "/pricing/"
+      ]
+    },
+    {
+      "slug": "junk-removal-vs-dumpster-rental",
+      "name": "Junk Removal vs. Dumpster Rental",
+      "service": "junk-removal",
+      "short": "City pickup, a dumpster or a crew: what each costs around St. Louis and when each one wins.",
+      "h1": "Junk removal vs. dumpster rental in St. Louis",
+      "metaTitle": "Junk Removal vs. Dumpster in St. Louis",
+      "metaDescription": "Junk removal vs. dumpster rental in St. Louis, with real local prices for both, plus free city bulk pickup. See which one fits your job and budget.",
+      "intro": "If you have a week and people to load it, a dumpster usually costs less for a big pile. If you want it gone in one visit without lifting anything, that's junk removal. And if it's only a couch, your city may take it for free. We're a junk removal company, so we've put the prices here for you to check yourself.",
+      "background": "junk-removal/spanish-lake-loaded-truck.jpg",
+      "sections": [
+        {
+          "id": "compare",
+          "h2": "How do the three options compare?",
+          "body": [
+            "The dumpster prices below are what local cities charge their own residents. Private companies set their own."
+          ],
+          "table": {
+            "caption": "City pickup, dumpster and junk removal compared",
+            "head": [
+              "",
+              "City bulk pickup",
+              "Dumpster",
+              "Junk removal crew"
+            ],
+            "rows": [
+              {
+                "name": "Who lifts",
+                "cells": [
+                  "You, to the curb",
+                  "You, into the dumpster",
+                  "We do, from wherever it sits"
+                ]
+              },
+              {
+                "name": "Price",
+                "cells": [
+                  "Often free for 1 to 3 items",
+                  "$300 to $400 through the cities below",
+                  "{minimum} minimum, {quarter} to {full} by the load"
+                ]
+              },
+              {
+                "name": "How much fits",
+                "cells": [
+                  "Your town's item limit",
+                  "10 to 40 cubic yards",
+                  "Up to {maxYards} cubic yards a load"
+                ]
+              },
+              {
+                "name": "How long it takes",
+                "cells": [
+                  "You wait for your pickup day",
+                  "7 days through O'Fallon or Cottleville",
+                  "One visit, in the window you book"
+                ]
+              },
+              {
+                "name": "Best for",
+                "cells": [
+                  "One or two things that can wait",
+                  "A long project where you load as you go",
+                  "Heavy or bulky things inside, or a clear-out in one go"
+                ]
+              },
+              {
+                "name": "Watch for",
+                "cells": [
+                  "No remodeling debris in most towns",
+                  "Weight limits, extra days, permits",
+                  "Added cost for heavy material, Freon and hard access"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "dumpster-cost",
+          "h2": "What does a dumpster cost around St. Louis?",
+          "body": [
+            "Three local cities rent roll-offs to residents and publish the price, so these are real numbers you can use to judge a quote."
+          ],
+          "table": {
+            "caption": "Roll-off prices from local cities",
+            "head": [
+              "City",
+              "Price",
+              "What's included",
+              "Extras and limits"
+            ],
+            "rows": [
+              {
+                "slug": "ofallon",
+                "cells": [
+                  "$320, $335 or $355 for a 10-, 20- or 30-yard",
+                  "7 days, 4 tons",
+                  "$45 a ton, $45 a day"
+                ],
+                "source": "https://www.ofallonmo.gov/departments/environmental_services/roll_off_container_service.php"
+              },
+              {
+                "slug": "cottleville",
+                "cells": [
+                  "$400 for a 20-, 30- or 40-yard",
+                  "7 days, 4 tons",
+                  "$50 a ton, $25 a day"
+                ],
+                "source": "https://www.cityofcottleville.com/wp-content/uploads/2026/01/Roll-off-agreement-2026.pdf"
+              },
+              {
+                "slug": "university-city",
+                "cells": [
+                  "$300 for a 30-yard",
+                  "1 pickup and the $50 right-of-way permit",
+                  "No drywall, shingles, concrete or yard waste"
+                ],
+                "source": "https://ucitymo.org/706/Solid-Waste-Special-Collection-Programs"
+              }
+            ]
+          }
+        },
+        {
+          "id": "dumpster-wins",
+          "h2": "When is a dumpster the better deal?",
+          "body": [
+            "When the job is big, slow, and you've got help. A 30-yard roll-off from [O'Fallon](/service-areas/ofallon/) is $355 and holds more than our whole {maxYards}-yard truck, which is {full}. If you're spending two weekends gutting a basement and don't mind carrying it all out, the dumpster costs less per yard. The difference is the labor.",
+            "Before you sign, ask four things: how many days, how many tons, what an extra ton costs, and who gets the permit. Watch the weight: plaster, tile and shingles add up fast."
+          ]
+        },
+        {
+          "id": "crew-wins",
+          "h2": "When is junk removal worth the money?",
+          "body": [
+            "When the lifting is the problem. A sleeper sofa in a finished basement, a dead washer, a garage that has to be empty before the movers come. We carry it out, load it and haul it. You point.",
+            "It also wins on small and medium jobs. {fit:quarter:mattress} {fit:half:garage} You pay for the space you fill, not for an empty box in the driveway. See [every load size and price](/pricing/).",
+            "And there's no container to park. That matters on a tight city street, in a condo lot, or where your subdivision has rules about it."
+          ]
+        },
+        {
+          "id": "city-wins",
+          "h2": "When should I just use city pickup?",
+          "body": [
+            "When it's one or two items, you can get them to the curb, and nobody's in a hurry. [St. Charles](/service-areas/st-charles/) and [Manchester](/service-areas/manchester/) include two items a week. The City of St. Louis takes three a month. Look up your town in our [bulk pickup guide](/guides/bulk-trash-pickup-st-louis/)."
+          ]
+        },
+        {
+          "id": "permit",
+          "h2": "Do I need a permit for a dumpster in my driveway?",
+          "body": [
+            "In some towns, even when it's on your own property. These are the ones we've confirmed. Anywhere else, call your building department, and check with your subdivision."
+          ],
+          "table": {
+            "caption": "Dumpster permits by town",
+            "head": [
+              "Town",
+              "What you need",
+              "Details"
+            ],
+            "rows": [
+              {
+                "slug": "chesterfield",
+                "cells": [
+                  "Municipal Zoning Approval, no fee",
+                  "On a paved surface on your property. Good for 30 days."
+                ],
+                "source": "https://www.chesterfield.mo.us/building-permits"
+              },
+              {
+                "slug": "st-louis",
+                "cells": [
+                  "Blocking Right of Way permit, $20 a week in a residential area",
+                  "For a dumpster on the street. Apply at least a week ahead."
+                ],
+                "source": "https://www.stlouis-mo.gov/government/departments/street/permits-inspections/blocking-right-of-way-service.cfm"
+              },
+              {
+                "slug": "florissant",
+                "cells": [
+                  "City Container Permit",
+                  "Covers dumpsters, pods and storage units"
+                ],
+                "source": "https://www.florissantmo.com/282/Permits"
+              },
+              {
+                "slug": "ofallon",
+                "cells": [
+                  "Listed as a permit project",
+                  "Call the Building Division, 636-379-5660"
+                ],
+                "source": "https://www.ofallonmo.gov/departments/building_and_permits.php"
+              },
+              {
+                "slug": "university-city",
+                "cells": [
+                  "$50 right-of-way permit, included in the city rental",
+                  "City roll-offs go on the street, not the driveway"
+                ],
+                "source": "https://ucitymo.org/706/Solid-Waste-Special-Collection-Programs"
+              }
+            ]
+          }
+        },
+        {
+          "id": "banned",
+          "h2": "What can't go in a dumpster or on our truck?",
+          "body": [
+            "Missouri [bans major appliances, whole tires, waste oil and car batteries from landfills](https://dnr.mo.gov/document-search/what-do-items-banned-landfills-pub0186/pub0186), so don't bury an old dryer under the drywall. O'Fallon's roll-offs refuse appliances, tires, liquids and car batteries.",
+            "We do haul appliances. {notAccepted}",
+            "Tearing something out as well? With [demolition](/services/demolition/), the crew that takes it down also hauls the debris, so you don't need a dumpster."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Is it cheaper to rent a dumpster or hire junk removal?",
+          "a": "For a big load you fill yourself over several days, a dumpster is usually cheaper. O'Fallon rents residents a 30-yard for $355. For a few pieces, a crew costs less than any of those city rentals: our minimum is {minimum} and a quarter load is {quarter}, with the loading included."
+        },
+        {
+          "q": "How many of your trucks equal a dumpster?",
+          "a": "Our truck holds about {maxYards} cubic yards. That's a little less than a 20-yard dumpster and a bit more than half of a 30-yard."
+        },
+        {
+          "q": "Can I put a dumpster on the street in St. Louis?",
+          "a": "In the City of St. Louis you need a Blocking Right of Way permit from the Street Department. The listed fee for a dumpster in a residential area is $20 a week, and the city asks you to apply at least a week ahead."
+        },
+        {
+          "q": "Can you haul concrete or shingles?",
+          "a": "Yes. Heavy material adds about $75 per quarter load. We confirm the price before we load."
+        }
+      ],
+      "related": [
+        "/services/junk-removal/",
+        "/services/construction-debris-removal/",
+        "/services/cleanouts/garage-cleanout/",
+        "/pricing/"
+      ]
+    },
+    {
+      "slug": "demolition-permits-st-louis",
+      "name": "Demolition Permits by Town",
+      "service": "demolition",
+      "short": "Permit fees, deposits and paperwork for tearing down a house or garage around St. Louis.",
+      "h1": "Demolition permits in St. Louis, town by town",
+      "metaTitle": "Demolition Permits in St. Louis, by Town",
+      "metaDescription": "What a demolition permit costs around St. Louis: fees, deposits and paperwork for 20 cities and the County, each with a link to the official source.",
+      "intro": "Tearing down a house or garage around St. Louis almost always starts with a permit, and the city you're in sets the price. Fees we found run from $25 for a garage in the City of St. Louis to $200 in Creve Coeur, and some cities hold a deposit of up to $5,000 on top.",
+      "background": "demolition/cleared-lot-after-demolition.jpg",
+      "sections": [
+        {
+          "id": "fees",
+          "h2": "How much is a demolition permit?",
+          "body": [
+            "These are the places that publish a fee or a deposit. Fees change, so open the source before you budget."
+          ],
+          "table": {
+            "caption": "Demolition permit fees and deposits",
+            "head": [
+              "Place",
+              "Permit fee",
+              "Deposit or escrow",
+              "What they ask for"
+            ],
+            "rows": [
+              {
+                "slug": "bridgeton",
+                "cells": [
+                  "$150",
+                  "None listed",
+                  "The whole permit packet at once. Allow at least 5 business days."
+                ],
+                "source": "https://www.bridgetonmo.com/409/Demolition-Permits"
+              },
+              {
+                "slug": "clayton",
+                "cells": [
+                  "$35 plus at least $125",
+                  "None listed",
+                  "$10 more per 1,000 sq ft when the building is over 5,000"
+                ],
+                "source": "https://www5.citizenserve.com/Documents/213/Planning%20and%20Development%20Fee%20Schedule%20Effective%20May%202025.pdf"
+              },
+              {
+                "slug": "creve-coeur",
+                "cells": [
+                  "$200",
+                  "$2,000, refundable",
+                  "Utility disconnect notices and a County asbestos report. Finish within 30 days."
+                ],
+                "source": "https://www.crevecoeurmo.gov/DocumentCenter/View/512/Demolition-Permit-Requirements"
+              },
+              {
+                "slug": "fenton",
+                "cells": [
+                  "$50 to the city, then the County permit",
+                  "$1,500, refundable",
+                  "City zoning approval first (checklist dated Oct 2012)"
+                ],
+                "source": "https://fentonmo.org/DocumentCenter/View/3309"
+              },
+              {
+                "slug": "hazelwood",
+                "cells": [
+                  "$110",
+                  "Bond or cash escrow for the contract amount",
+                  "Disconnect letters, sewer tap letter, a letter that the Freon was captured"
+                ],
+                "source": "https://hazelwoodmo.org/DocumentCenter/View/297/Demolition-Permit-Application-PDF"
+              },
+              {
+                "slug": "ladue",
+                "cells": [
+                  "Not listed",
+                  "$100, non-refundable",
+                  "The Demolition and Wrecking application, which also covers pools"
+                ],
+                "source": "https://www.cityofladue-mo.gov/departments/building_and_public_works/building/permit_applications.php"
+              },
+              {
+                "slug": "st-charles",
+                "cells": [
+                  "$100",
+                  "$500, refunded after the final inspection",
+                  "Letters from Spire, Ameren and Public Works. The permit lasts 3 months."
+                ],
+                "source": "https://www.stcharlescitymo.gov/1391/Demolition-Permits"
+              },
+              {
+                "slug": "fenton",
+                "name": "St. Louis County",
+                "href": "/service-areas/south-county/",
+                "cells": [
+                  "$126 under 5,000 sq ft, basement included",
+                  "None listed",
+                  "$47 more per detached structure. Utility disconnects and County waste approval."
+                ],
+                "source": "https://fentonmo.org/DocumentCenter/View/3309"
+              },
+              {
+                "slug": "town-and-country",
+                "cells": [
+                  "$200",
+                  "$5,000 cash escrow",
+                  "Utility notices, asbestos report, demolition waste application. Finish within 30 days."
+                ],
+                "source": "https://www.town-and-country.org/397/Demolition-Permits"
+              },
+              {
+                "slug": "university-city",
+                "cells": [
+                  "$140 per home, $70 for a private garage",
+                  "None listed",
+                  "Apply to the Building Official before any demolition"
+                ],
+                "source": "https://www.ucitymo.org/documentcenter/view/14300"
+              },
+              {
+                "slug": "st-louis",
+                "cells": [
+                  "By building size. Garage or shed: $25",
+                  "None listed",
+                  "A City-certified contractor, or the owner for a small building. Good for 30 days."
+                ],
+                "source": "https://www.stlouis-mo.gov/government/departments/public-safety/building/permits/demolition-permits.cfm"
+              }
+            ]
+          }
+        },
+        {
+          "id": "required",
+          "h2": "Which other cities require one?",
+          "body": [
+            "These cities require a permit or a review, but the page we checked doesn't show a demolition fee. Call and ask."
+          ],
+          "table": {
+            "caption": "Cities that require a permit without a posted fee",
+            "head": [
+              "City",
+              "What you need"
+            ],
+            "rows": [
+              {
+                "slug": "black-jack",
+                "cells": [
+                  "A building permit to demolish a structure"
+                ],
+                "source": "https://www.cityofblackjack.com/FAQ.aspx"
+              },
+              {
+                "slug": "crestwood",
+                "cells": [
+                  "A Demolition Permit before walls or framing come out"
+                ],
+                "source": "https://www.cityofcrestwood.org/466/Permits-Licenses"
+              },
+              {
+                "slug": "des-peres",
+                "cells": [
+                  "A permit application, a site plan, proof the utilities are off, and a copy of the notice to neighbors"
+                ],
+                "source": "https://www.desperesmo.org/244/Demolition"
+              },
+              {
+                "slug": "ellisville",
+                "cells": [
+                  "Plan review and inspections through Engineering, 636-227-9660"
+                ],
+                "source": "https://www.ellisville.mo.us/316/Building-Permits-Inspections"
+              },
+              {
+                "slug": "ferguson",
+                "cells": [
+                  "A Demolition Permit before any structure comes down, from Public Works, 314-521-7721"
+                ],
+                "source": "https://www.fergusoncity.com/727/Permits-and-Licenses"
+              },
+              {
+                "slug": "maplewood",
+                "cells": [
+                  "A building permit, partial demolitions included"
+                ],
+                "source": "https://www.maplewoodmo.gov/services/permit_applications_and_online_payments.php"
+              },
+              {
+                "slug": "maryland-heights",
+                "cells": [
+                  "A permit from the Building Division, 314-738-2240"
+                ],
+                "source": "https://www.marylandheights.com/departments/community_development/building___codes/residential_permits.php"
+              },
+              {
+                "slug": "ofallon",
+                "cells": [
+                  "A call to the Building Division first, 636-379-5660"
+                ],
+                "source": "https://www.ofallonmo.gov/departments/building_and_permits.php"
+              },
+              {
+                "slug": "richmond-heights",
+                "cells": [
+                  "A demolition permit from Building and Zoning, 314-646-7658"
+                ],
+                "source": "https://www.richmondheights.org/departments/building___zoning/"
+              },
+              {
+                "slug": "webster-groves",
+                "cells": [
+                  "A building permit to demolish or move a structure. Permit Technician: 314-963-5325"
+                ],
+                "source": "https://www.webstergrovesmo.gov/211/Building-Permits"
+              }
+            ]
+          }
+        },
+        {
+          "id": "county",
+          "h2": "What does St. Louis County need?",
+          "body": [
+            "The County issues demolition permits for unincorporated areas and for cities that contract with it for building code enforcement. If the property is in Black Jack, Chesterfield, Fenton, Green Park, Manchester, Sunset Hills, Twin Oaks, Warson Woods, Westwood, Wildwood or Woodson Terrace, the County's instructions also ask for [a letter from that city first](https://fentonmo.org/DocumentCenter/View/3309).",
+            "The County asks for approval from its waste management office, and from air pollution control when it applies. A licensed plumber and drainlayer has to pull the permits to cap the water and sewer taps, and a County inspector signs off on that work. For questions, call Building Inspections at 314-615-3724."
+          ]
+        },
+        {
+          "id": "paperwork",
+          "h2": "What paperwork do cities ask for?",
+          "body": [
+            "The lists overlap a lot. Start with the utility letters, because you can't get the permit without them."
+          ],
+          "steps": [
+            "Disconnect letters from Ameren for electric and Spire for gas.",
+            "Proof the water and sewer taps are capped.",
+            "An asbestos inspection or report. Creve Coeur, Town and Country and Hazelwood all ask for County asbestos paperwork.",
+            "A site plan, in cities like Des Peres and Fenton.",
+            "A letter that the Freon was captured, in Hazelwood.",
+            "Notice to the neighbors. Des Peres requires it for every property within 200 feet."
+          ]
+        },
+        {
+          "id": "timing",
+          "h2": "How long does it take, and how long do you have?",
+          "body": [
+            "Allow at least 5 business days for the permit in [Bridgeton](/service-areas/bridgeton/), and that's after every document is in. Before anyone digs, Missouri 811 needs [at least three full working days](https://missouri-811.org) to mark the lines.",
+            "Then the clock starts. Creve Coeur and Town and Country want the work finished within 30 days. A City of St. Louis permit is good for 30 days, and one in [St. Charles](/service-areas/st-charles/) lasts three months. Des Peres gives you three days once demolition begins, or 15 if you're salvaging materials."
+          ]
+        },
+        {
+          "id": "asbestos",
+          "h2": "Do I need an asbestos inspection for a house?",
+          "body": [
+            "Plan on one. The state says [most single-family homes are exempt from its asbestos rules](https://dnr.mo.gov/air/business-industry/asbestos), but the cities and the County ask for their own paperwork, so an exemption from the state doesn't settle it. For buildings the state does regulate, it wants notice at least 10 working days before demolition.",
+            "We don't do asbestos testing or removal, and we can't haul it. An inspector handles that before we start."
+          ]
+        },
+        {
+          "id": "small",
+          "h2": "Do I need a permit to tear down a garage or shed?",
+          "body": [
+            "Often. University City charges $70 for a private garage, and the City of St. Louis charges $25 for a garage or shed. In St. Charles, a structure of 500 square feet or less with no utilities may not need one, but check with Community Development first at 636-949-3222.",
+            "If that's your job, see how we handle [garage demolition](/services/demolition/garage-demolition/) and [shed removal](/services/demolition/shed-demolition/)."
+          ]
+        },
+        {
+          "id": "us",
+          "h2": "Who pulls the permit?",
+          "body": [
+            "It depends on the city. Send us the address and photos and we'll walk you through what yours needs. We don't pull City of St. Louis demolition permits: the City requires a contractor it has certified, though an owner can get their own for a garage, a shed or a small building.",
+            "For the rest of the picture, see [what a house demolition involves and what drives the cost](/services/demolition/house-demolition/)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a homeowner pull a demolition permit in the City of St. Louis?",
+          "a": "Yes, for a garage or shed, or for a small building: no more than 1½ stories or 15 feet tall, under 1,000 square feet, with no basement. Anything bigger needs a demolition contractor certified by the City."
+        },
+        {
+          "q": "Do I get the demolition deposit back?",
+          "a": "In most places that hold one. St. Charles refunds its $500 after the final inspection, Fenton refunds $1,500, and Creve Coeur's $2,000 escrow is refundable. Ladue's $100 building permit deposit is not."
+        },
+        {
+          "q": "Do I need a permit to gut a kitchen or basement?",
+          "a": "In some cities. Crestwood requires a Demolition Permit before you remove walls or framing, and Creve Coeur requires permits for interior construction. Ask your building department before you start."
+        },
+        {
+          "q": "What if my house is in a historic district?",
+          "a": "Expect another review. In St. Charles the Landmarks Board has to issue a certificate of demolition, and it meets monthly. In a City of St. Louis Preservation Review District, the Cultural Resources Office has to approve it."
+        }
+      ],
+      "related": [
+        "/services/demolition/house-demolition/",
+        "/services/demolition/garage-demolition/",
+        "/services/demolition/shed-demolition/",
+        "/services/demolition/"
+      ]
+    },
+    {
+      "slug": "hazardous-waste-disposal-st-louis",
+      "name": "Hazardous Waste Disposal",
+      "service": "junk-removal",
+      "short": "Where paint, chemicals, tires, propane, batteries and old TVs go, by county, and what it costs.",
+      "h1": "Hazardous waste disposal in St. Louis, item by item",
+      "metaTitle": "Hazardous Waste Disposal in St. Louis",
+      "metaDescription": "Household hazardous waste disposal in St. Louis: where to take paint, chemicals, tires, propane, batteries and TVs in each county, with days and fees.",
+      "intro": "If you live in St. Louis City or St. Louis County, paint and chemicals go to HHWSTL, by reservation. St. Charles County has its own drop-off, open to residents from May through September. We can't haul paint, chemicals, tires or batteries, so here's where each one goes instead.",
+      "background": "cleanouts/basement-boxes-shelving.jpg",
+      "sections": [
+        {
+          "id": "drop-off",
+          "h2": "Where do you take household hazardous waste?",
+          "body": [
+            "Pick your day online before you load the car. HHWSTL doesn't take same-day reservations, and slots fill. Both of its sites close the week of Thanksgiving and the last two weeks of December. St. Charles County doesn't need an appointment.",
+            "Every site below is for households only, so a business, a church or a school needs a commercial service. One thing to watch: HHWSTL lists the first 50 pounds as free, but its site also carries a notice that some areas pay for every pound. [Check the fee on your own reservation](https://www.hhwstl.com/)."
+          ],
+          "table": {
+            "caption": "Household hazardous waste drop-off sites",
+            "head": [
+              "Site",
+              "Address",
+              "Who can use it",
+              "Open",
+              "Cost"
+            ],
+            "rows": [
+              {
+                "name": "HHWSTL South",
+                "cells": [
+                  "291 E. Hoffmeister, St. Louis 63125",
+                  "St. Louis City, St. Louis County and Jefferson County",
+                  "Thursday, Friday and every other Saturday",
+                  "First 50 lb listed as free, then $1.70 a pound. Latex paint is $0.50 a pound. Cards only."
+                ],
+                "source": "https://www.hhwstl.com/faqs"
+              },
+              {
+                "name": "HHWSTL North",
+                "cells": [
+                  "4100 Seven Hills Dr., Florissant 63033",
+                  "St. Louis City, St. Louis County and Jefferson County",
+                  "Wednesday and every other Saturday",
+                  "Same fees as the south site"
+                ],
+                "source": "https://www.hhwstl.com/faqs"
+              },
+              {
+                "name": "Recycle Works Central",
+                "cells": [
+                  "60 Triad South Dr., St. Charles 63304",
+                  "St. Charles County",
+                  "May 1 to September 30, Tuesday to Friday, 9 to 3",
+                  "$25 for up to 50 lb, then $1 a pound"
+                ],
+                "source": "https://www.sccmo.org/918/Hazardous-Household-Waste-Collection"
+              },
+              {
+                "name": "Recycle Works West",
+                "cells": [
+                  "2110 E. Pitman Ave., Wentzville 63385",
+                  "St. Charles County",
+                  "May 1 to September 30, Tuesday to Friday, 9 to 3",
+                  "$25 for up to 50 lb, then $1 a pound"
+                ],
+                "source": "https://www.sccmo.org/918/Hazardous-Household-Waste-Collection"
+              }
+            ]
+          }
+        },
+        {
+          "id": "items",
+          "h2": "What goes where?",
+          "body": [
+            "The St. Louis City and County answers come from [HHWSTL's list](https://www.hhwstl.com/disposal) unless we say otherwise. The St. Charles County ones come from [Recycle Works Central's list](https://www.sccmo.org/892/Recycle-Works---Central), where rechargeable batteries, motor oil and antifreeze are taken all year."
+          ],
+          "table": {
+            "caption": "Where to take each item by county",
+            "head": [
+              "Item",
+              "St. Louis City and County",
+              "St. Charles County"
+            ],
+            "rows": [
+              {
+                "name": "Latex paint",
+                "cells": [
+                  "HHWSTL if it is still liquid, $0.50 a pound. Or dry it out and trash it.",
+                  "Not accepted. Dry it out and trash it."
+                ]
+              },
+              {
+                "name": "Oil-based paint, stain, solvents",
+                "cells": [
+                  "HHWSTL",
+                  "Recycle Works, May to September"
+                ]
+              },
+              {
+                "name": "Pesticides, weed killer, pool chemicals",
+                "cells": [
+                  "HHWSTL",
+                  "Recycle Works, May to September"
+                ]
+              },
+              {
+                "name": "Old gasoline",
+                "cells": [
+                  "HHWSTL. You get the can back.",
+                  "Recycle Works, May to September"
+                ]
+              },
+              {
+                "name": "Motor oil and antifreeze",
+                "cells": [
+                  "HHWSTL. City residents can also set motor oil out with [monthly bulk pickup](https://www.stlouis-mo.gov/government/departments/street/refuse/resident-collection/bulky-boat-items.cfm).",
+                  "Recycle Works, all year. 25 quarts of oil a visit, 10 gallons of antifreeze a month."
+                ]
+              },
+              {
+                "name": "Propane tanks",
+                "cells": [
+                  "HHWSTL, 20 lb size or smaller, empty or full",
+                  "Recycle Works won't take pressurized tanks. For a grill tank, try a store that does tank exchange."
+                ]
+              },
+              {
+                "name": "Car batteries",
+                "cells": [
+                  "HHWSTL, or trade it in. [Stores that sell them have to take your old one](https://dnr.mo.gov/document-search/what-do-items-banned-landfills-pub0186/pub0186) when you buy a new one.",
+                  "Recycle Works, all year, or trade it in"
+                ]
+              },
+              {
+                "name": "Rechargeable and lithium batteries",
+                "cells": [
+                  "HHWSTL",
+                  "Recycle Works, all year"
+                ]
+              },
+              {
+                "name": "Fluorescent tubes",
+                "cells": [
+                  "HHWSTL, up to 20",
+                  "Recycle Works, 5 a month free, then from $0.25 a foot"
+                ]
+              },
+              {
+                "name": "Fire extinguishers",
+                "cells": [
+                  "HHWSTL, full or empty",
+                  "Not on the list. Call 636-949-1800."
+                ]
+              },
+              {
+                "name": "Tires",
+                "cells": [
+                  "Not accepted at HHWSTL. See the tire section below.",
+                  "Not accepted. See the tire section below."
+                ]
+              },
+              {
+                "name": "TVs and computers",
+                "cells": [
+                  "Not accepted at HHWSTL. See below.",
+                  "Recycle Works, all year, with a fee"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "tires",
+          "h2": "How do you get rid of old tires in St. Louis?",
+          "body": [
+            "If you're buying new ones, leave the old set at the shop. Missouri [requires tire stores to accept the ones you're replacing](https://dnr.mo.gov/document-search/what-do-items-banned-landfills-pub0186/pub0186). For a few loose tires in the garage, the state's advice is to [take them to a tire dealer and pay the disposal fee](https://dnr.mo.gov/waste-recycling/reduce-reuse-recycle/what-to-do-with-specific/scrap-tires). To give you an idea of the cost, [Webster Groves](/service-areas/webster-groves/) sends its residents to Dobb's, which it lists at $4 a tire.",
+            "City of St. Louis residents have a free option. Tires can go out with [monthly bulk pickup](https://www.stlouis-mo.gov/government/departments/street/refuse/resident-collection/bulky-boat-items.cfm), where they count toward your three items, or you can drive them to the [South Transfer Station](https://stlouis-mo.gov/government/departments/street/refuse/resident-dumping/south-transfer-station.cfm) at 4100 South First Street, Monday to Friday, 8 to 4. Bring your ID and a recent water or trash bill.",
+            "Whole tires can't go in the trash anywhere in Missouri. The state does allow it if you cut the sidewalls out or slice the tire in half like a bagel. Burning them is illegal."
+          ]
+        },
+        {
+          "id": "electronics",
+          "h2": "Where do old TVs and computers go?",
+          "body": [
+            "Electronics are a separate system from chemicals. The City picks up [computers, printers and other corded electronics](https://www.stlouis-mo.gov/government/departments/street/refuse/resident-collection/bulky-boat-items.cfm) with monthly bulk pickup. Its pages don't agree on TVs, so call the Refuse Division at 314-622-4800 before you set one out. In St. Louis County it's town by town, and several towns refuse TVs, so [check your town's pickup rules](/guides/bulk-trash-pickup-st-louis/).",
+            "[Recycle Works in St. Charles County](https://www.sccmo.org/892/Recycle-Works---Central) charges $15 for a flat screen, $30 or $40 for a tube TV and $50 for a console or rear-projection set. Laptops, phones and game systems are free. If your trash company is Republic through the City of St. Charles, curbside electronics pickup is $86.25 an item.",
+            "We do take these. If the TV is a big old tube set in the basement, [we'll carry it out](/services/junk-removal/tv-electronics-removal/). {fit:minimum:TV}"
+          ]
+        },
+        {
+          "id": "pack",
+          "h2": "How should you load it for the drive?",
+          "body": [
+            "Both programs ask you to stay in the car while staff handle the drop-off. Pack so they can see what they're getting."
+          ],
+          "steps": [
+            "Keep everything in its original container. If the label's gone, write what's inside on the can.",
+            "Tighten the lids and stand containers up in a cardboard box. St. Charles County says to line it with newspaper.",
+            "Don't mix anything, even two half-cans of the same kind of product, and don't use trash bags.",
+            "Put the boxes in the trunk or the truck bed, not next to you.",
+            "For HHWSTL, bring proof of address and a debit or credit card. A gallon of paint can weigh up to 10 pounds, so a shelf of latex adds up."
+          ]
+        },
+        {
+          "id": "our-truck",
+          "h2": "What can a junk removal crew take?",
+          "body": [
+            "{notAccepted} That includes solvents and fuel. We don't haul asbestos or medical waste either.",
+            "The rest of the garage or basement is fair game: furniture, boxes, shelving, scrap lumber, and refrigerators and window units with Freon in them. If you've booked a [garage cleanout](/services/cleanouts/garage-cleanout/) or a [basement cleanout](/services/cleanouts/basement-cleanout/), pull the cans, jugs, batteries and tires into one corner first so nothing holds up the load. Then make your one trip to the drop-off."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can I throw old paint in the trash?",
+          "a": "Latex paint, yes, once it's solid. Stir in kitty litter or paint hardener, leave the lid off until it sets, then put it out with the household trash. Oil-based paint should go to a hazardous waste drop-off."
+        },
+        {
+          "q": "Is hazardous waste disposal free in St. Louis?",
+          "a": "Partly. HHWSTL lists the first 50 pounds of hazardous waste as free on each visit, then $1.70 a pound, and latex paint is $0.50 a pound from the start. Its site also warns that some areas are charged for every pound, so read the fee on your reservation. St. Charles County charges $25 for up to 50 pounds."
+        },
+        {
+          "q": "What do I do with chemicals in St. Charles County in the winter?",
+          "a": "Recycle Works only takes hazardous waste from May 1 through September 30. Outside that window, keep it sealed in its original container, away from heat, kids and pets, until May. Motor oil, antifreeze, car batteries and rechargeable batteries are accepted all year."
+        },
+        {
+          "q": "How do I get rid of old smoke detectors?",
+          "a": "Neither drop-off program takes them. Manufacturers have to take them back, so call the number on the unit. If that isn't possible, HHWSTL says Missouri lets a household put up to 10 in the trash."
+        },
+        {
+          "q": "Will you pick up paint cans if they are empty or dried out?",
+          "a": "We can't take liquid paint. If you have a stack of empty or fully dried cans, send us a photo when you book and we'll tell you before we come."
+        }
+      ],
+      "related": [
+        "/services/cleanouts/garage-cleanout/",
+        "/services/junk-removal/tv-electronics-removal/",
+        "/services/junk-removal/appliance-removal/",
+        "/services/junk-removal/"
+      ]
+    },
+    {
+      "slug": "furniture-donation-pickup-st-louis",
+      "name": "Furniture Donation Pickup",
+      "service": "junk-removal",
+      "short": "Which St. Louis charities pick up furniture, what each one refuses, and who takes a couch or mattress.",
+      "h1": "Furniture donation pickup in St. Louis",
+      "metaTitle": "Furniture Donation Pickup in St. Louis",
+      "metaDescription": "Furniture donation pickup in St. Louis: which charities come to the house, what it costs, and who takes couches, mattresses, appliances or pianos.",
+      "intro": "Several St. Louis charities will pick up furniture for free or close to it, as long as it's clean and in good shape. Each one has a different list of what it won't take, and couches and mattresses are the hardest to place. This list comes from each group's own site. You schedule with them directly, not through us.",
+      "background": "junk-removal/crew-removing-loveseat.jpg",
+      "sections": [
+        {
+          "id": "who",
+          "h2": "Which charities pick up furniture in St. Louis?",
+          "body": [
+            "Expect to send a list or photos first. Home Sweet Home and the Clubhouse Shop both say the driver can still turn a piece down when they see it. The City keeps a [longer list of charities](https://www.stlouis-mo.gov/government/departments/street/refuse/recycle/charities.cfm), including the St. Vincent de Paul pickup line, 314-881-6006."
+          ],
+          "table": {
+            "caption": "St. Louis charities that pick up furniture",
+            "head": [
+              "Charity",
+              "Where they pick up",
+              "Cost",
+              "Good to know"
+            ],
+            "rows": [
+              {
+                "name": "Home Sweet Home",
+                "cells": [
+                  "Within 25 miles of Maplewood, Missouri side only",
+                  "Free outdoors, $35 if movers come inside",
+                  "Curb, porch or garage, or a first floor with no stairs. About a three-week wait."
+                ],
+                "source": "https://homesweethomestl.org/pickup-request/"
+              },
+              {
+                "name": "Habitat ReStore, St. Louis",
+                "cells": [
+                  "St. Louis City and County",
+                  "Free",
+                  "Garage, driveway or curb, and bigger than a car trunk. Scheduling: 314-678-4576."
+                ],
+                "source": "https://www.habitatstl.org/restore/request-a-pickup/"
+              },
+              {
+                "name": "Habitat ReStore, St. Charles",
+                "cells": [
+                  "St. Charles County",
+                  "None listed",
+                  "Request it online, or call 636-978-5712"
+                ],
+                "source": "https://habitatstcharles.org/restore/donate/"
+              },
+              {
+                "name": "The Sharing Shed",
+                "cells": [
+                  "St. Charles County",
+                  "Asks for $20",
+                  "Larger items only. Call 636-439-6889."
+                ],
+                "source": "https://www.thesharingshed.org/donate"
+              },
+              {
+                "name": "Clubhouse Shop, Independence Center",
+                "cells": [
+                  "Ask when you call, 314-880-5484",
+                  "None listed",
+                  "Large donations like furniture. Send photos."
+                ],
+                "source": "https://independencecenter.org/clubhouse-shop/"
+              },
+              {
+                "name": "Salvation Army",
+                "cells": [
+                  "By ZIP code",
+                  "None listed",
+                  "Book online or call 1-800-728-7825"
+                ],
+                "source": "https://satruck.org/"
+              }
+            ]
+          }
+        },
+        {
+          "id": "refuse",
+          "h2": "What does each one turn down?",
+          "body": [
+            "They all want clean, undamaged pieces. Past that, the lists don't match, so a no from one place can be a yes from the next."
+          ],
+          "table": {
+            "caption": "What each charity takes and refuses",
+            "head": [
+              "Charity",
+              "Takes",
+              "Won't take"
+            ],
+            "rows": [
+              {
+                "name": "Home Sweet Home",
+                "cells": [
+                  "Sofas, loveseats, armchairs, dressers, nightstands, wood tables, mattresses up to queen",
+                  "Sleeper sofas, power recliners, headboards, king beds, desks, china cabinets, large appliances"
+                ],
+                "source": "https://homesweethomestl.org/wp-content/uploads/2026/07/Accepted-Items-List-2026.pdf"
+              },
+              {
+                "name": "Habitat ReStore, St. Louis",
+                "cells": [
+                  "Dressers, tables, working appliances, matching sets of five or more cabinets",
+                  "Couches, sectionals, recliners, mattresses, pianos, entertainment centers, office desks, particle board"
+                ],
+                "source": "https://www.habitatstl.org/restore/donation-guidelines/"
+              },
+              {
+                "name": "Habitat ReStore, St. Charles",
+                "cells": [
+                  "Clean furniture, appliances and cabinets",
+                  "Mattresses, sleeper sofas, entertainment centers, executive desks, glass-top dining tables, TVs, exercise equipment"
+                ],
+                "source": "https://habitatstcharles.org/restore/donate/"
+              },
+              {
+                "name": "The Sharing Shed",
+                "cells": [
+                  "Clean furniture and mattresses",
+                  "Upholstery with stains, tears, pet hair or odors"
+                ],
+                "source": "https://www.thesharingshed.org/donate"
+              },
+              {
+                "name": "Clubhouse Shop",
+                "cells": [
+                  "Sofas, dining tables and dressers in resale condition",
+                  "Mattresses, sleeper sofas, office furniture, china cabinets, pianos, exercise equipment"
+                ],
+                "source": "https://independencecenter.org/clubhouse-shop/"
+              },
+              {
+                "name": "MERS Goodwill",
+                "cells": [
+                  "Small pieces you drop off",
+                  "Furniture over 40 inches. No home pickup."
+                ],
+                "source": "https://mersgoodwill.org/donate-today"
+              }
+            ]
+          }
+        },
+        {
+          "id": "couch",
+          "h2": "Who takes a couch?",
+          "body": [
+            "Start with Home Sweet Home for a regular sofa or loveseat, or the Clubhouse Shop if it still looks new. In St. Charles County, try the Sharing Shed or the [St. Charles ReStore](https://habitatstcharles.org/restore/donate/). The St. Louis ReStore doesn't take couches.",
+            "A sleeper sofa is the hard one. Home Sweet Home, the Clubhouse Shop and the St. Charles ReStore all refuse them by name. Plan on [curbside pickup from your town](/guides/bulk-trash-pickup-st-louis/) or paying someone to [haul the couch away](/services/junk-removal/couch-removal/)."
+          ]
+        },
+        {
+          "id": "mattress",
+          "h2": "Who takes a used mattress?",
+          "body": [
+            "Very few places. Home Sweet Home says it's [one of the only organizations in St. Louis that accepts them](https://homesweethomestl.org/donation-guide/): twin, full or queen, in like-new condition, and box springs too. The Sharing Shed also takes mattresses with no stains, tears or odors.",
+            "Nobody here takes a stained one, and Home Sweet Home won't take a king. Several towns do pick mattresses up at the curb with bulk trash. If yours doesn't, or the stairs are the problem, that's a [mattress removal](/services/junk-removal/mattress-removal/) job."
+          ]
+        },
+        {
+          "id": "free",
+          "h2": "Can you get junk removed for free in St. Louis?",
+          "body": [
+            "Yes, two ways, and neither one is a junk removal company. Donate what's good enough to use again. Then put the worn-out pieces out with your city's bulk pickup. The City of St. Louis takes three items a month as part of its trash fee, and St. Charles takes two a week. [Find your town's limit](/guides/bulk-trash-pickup-st-louis/).",
+            "What you give up is time and lifting. You wait for the date, and in most cases you get it to the curb or the garage yourself."
+          ]
+        },
+        {
+          "id": "haul",
+          "h2": "When does paying a hauler make more sense?",
+          "body": [
+            "When it's stained, broken or already been turned down. When it's upstairs or in the basement and nobody can carry it. When you need the house empty by a closing date and three weeks is too long. Or when it's one good dresser and fifteen things no charity wants.",
+            "Our prices are {minimum} for a few small items and {quarter} to {full} by the load. {fit:quarter:couch} Take the good pieces out for donation first and you'll fill less of the truck. {recycling}"
+          ]
+        },
+        {
+          "id": "ready",
+          "h2": "How do you get a pickup approved?",
+          "body": [
+            "The charities' rules come down to condition and access. You can fix some of that before the driver shows up."
+          ],
+          "steps": [
+            "Read the charity's own list again on the day you book. These lists change.",
+            "Take photos in daylight, including any flaw. A surprise at the door means they leave it.",
+            "Vacuum upholstery and wipe out drawers.",
+            "Move it to the garage, porch or driveway if you can. That's the difference between free and $35 at Home Sweet Home.",
+            "Ask how they send the tax receipt. Home Sweet Home gives you one after the pickup."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Will Goodwill pick up furniture in St. Louis?",
+          "a": "No. MERS Goodwill doesn't do home pickups, and its stores no longer take furniture larger than 40 inches."
+        },
+        {
+          "q": "Does Habitat for Humanity take couches?",
+          "a": "Not in St. Louis. The St. Louis ReStore lists couches, loveseats, sectionals and recliners among the things it won't take. Other upholstered pieces have to be nearly new, and you drop them off at its South Grand store. The St. Charles ReStore does take clean furniture, but not sleeper sofas."
+        },
+        {
+          "q": "Who takes old pianos in St. Louis?",
+          "a": "Pianos for People looks at donated pianos through a form on its website, and Home Sweet Home's list includes well-kept pianos. The St. Louis ReStore doesn't take them."
+        },
+        {
+          "q": "Will your crew drop my furniture at a charity?",
+          "a": "Don't count on it. We're a hauling service, and our loads go to a facility that sorts and separates materials. If you want a piece to go to a particular group, book that pickup with them and we'll take what's left."
+        }
+      ],
+      "related": [
+        "/services/junk-removal/couch-removal/",
+        "/services/junk-removal/mattress-removal/",
+        "/services/junk-removal/furniture-removal/",
+        "/services/cleanouts/estate-cleanout/",
+        "/pricing/"
+      ]
+    }
+  ]
+}

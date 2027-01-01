@@ -10,7 +10,9 @@ import BeforeAfter from '../../components/react/BeforeAfter.tsx';
 import { jobImage, projectFor, pairs, fitWidths, PHOTO_QUALITY } from '../../lib/images';
 import { pairImages } from '../../lib/media';
 import { cityPages, cityHref, nearbyPages, type Location } from '../../lib/locations';
+import { guides } from '../../data/guides';
 import { services, site, pairTitles } from '../../data/site';
+import { fillCopy } from '../../lib/copy';
 import { loads, minimum, pricing, telHref, business, faqSchema } from '../../lib/site';
 
 export function getStaticPaths() {
@@ -44,6 +46,13 @@ const jobs = await Promise.all(l.jobs.map(async (j) => ({
     return p ? { key, title: pairTitles[key] ?? 'Before and after', ...(await pairImages(p.before, p.after)) } : null;
   })).then((xs) => xs.filter((x) => x !== null)),
 })));
+// Linked from the town-by-town guides only where the guide has a row for this town.
+const inTable = (slug: string) => guides.find((g) => g.slug === slug)?.sections.some((s) => s.table?.rows.some((r) => r.slug === l.slug)) ?? false;
+const inBulkGuide = inTable('bulk-trash-pickup-st-louis');
+const inPermitGuide = inTable('demolition-permits-st-louis');
+// Prices in a town's FAQs are tokens filled from config (src/lib/copy.ts).
+const faqs = l.unique_faqs.map((f) => ({ q: f.q, a: fillCopy(f.a) }));
+const hasHazmat = l.local_facts.other.some((f) => /hazardous/i.test(f.fact));
 const hasDemo = l.local_facts.permits.some((f) => /demoli|wrecking|tear/i.test(f.fact));
 const insured = business.trust.licensed && business.trust.insured;
 const host = (u: string) => new URL(u).hostname.replace(/^www\./, '');
@@ -64,7 +73,7 @@ const schema = [
     areaServed: { '@type': l.kind === 'city' ? 'City' : 'Place', name: place },
     description,
   },
-  ...(l.unique_faqs.length ? [faqSchema(l.unique_faqs)] : []),
+  ...(faqs.length ? [faqSchema(faqs)] : []),
 ];
 ---
 <Base title={title} description={description} breadcrumbs={crumbs} schema={schema}>
@@ -114,6 +123,7 @@ const schema = [
           <ul class="facts">
             {l.local_facts.trash.map((f) => <li><p>{f.fact}</p><a class="src" href={f.source} target="_blank" rel="noopener">Source: {host(f.source)}<span class="sr-only"> (opens in a new tab)</span></a></li>)}
           </ul>
+          {inBulkGuide && <p class="body">Moving, or helping someone in the next town? <a class="link-u accent" href="/guides/bulk-trash-pickup-st-louis/">Compare {l.name} with other towns' bulk pickup</a>.</p>}
         </section>
       )}
 
@@ -123,6 +133,10 @@ const schema = [
           <ul class="facts">
             {l.local_facts.permits.map((f) => <li><p>{f.fact}</p><a class="src" href={f.source} target="_blank" rel="noopener">Source: {host(f.source)}<span class="sr-only"> (opens in a new tab)</span></a></li>)}
           </ul>
+          {hasDemo && (cityPages.indexOf(l) % 2
+            ? <p class="body">Tearing something out in {l.name}? Here's how our <a class="link-u accent" href="/services/demolition/">St. Louis demolition crew</a> works and what changes the price.</p>
+            : <p class="body">Hiring a <a class="link-u accent" href="/services/demolition/">demolition contractor</a> for a job in {l.name}? See what we take down and what has to happen first.</p>)}
+          {inPermitGuide && <p class="body"><a class="link-u accent" href="/guides/demolition-permits-st-louis/">See how {l.name}'s demolition permit compares</a> with the cities around it.</p>}
         </section>
       )}
 
@@ -132,6 +146,7 @@ const schema = [
           <ul class="facts">
             {l.local_facts.other.map((f) => <li><p>{f.fact}</p><a class="src" href={f.source} target="_blank" rel="noopener">Source: {host(f.source)}<span class="sr-only"> (opens in a new tab)</span></a></li>)}
           </ul>
+          {hasHazmat && <p class="body">Trash trucks and junk crews both refuse the same few things. See <a class="link-u accent" href="/guides/hazardous-waste-disposal-st-louis/">where to take paint, tires and batteries</a>.</p>}
         </section>
       )}
 
@@ -157,7 +172,7 @@ const schema = [
       {l.unique_faqs.length > 0 && (
         <section aria-labelledby="faq-h" class="block">
           <h2 id="faq-h" class="display-md">{l.unique_faqs.every((f) => /demoli|tear down|wrecking/i.test(f.q)) ? `${l.name} demolition permit questions` : `${l.name} junk removal questions`}</h2>
-          <Faq items={l.unique_faqs} />
+          <Faq items={faqs} />
         </section>
       )}
     </div>

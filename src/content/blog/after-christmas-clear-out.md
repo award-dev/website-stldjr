@@ -1,5 +1,5 @@
 ---
-title: "After-Christmas Clear-Out: Boxes, Foam and Old TVs"
+title: "After-Christmas Clear-Out in St. Louis"
 description: "Boxes, packing foam, the old TV and toys the new ones replaced: a simple after-Christmas clear-out plan for St. Louis homes before the new year."
 date: 2026-12-22
 cover: ../../assets/blog/after-christmas-clear-out/after-christmas-clear-out-1.jpg
@@ -60,7 +60,7 @@ If you're also taking down decorations, keep that separate. Pack the decorations
 
 ## When the pile is bigger than your trash can
 
-Sometimes the drop zone ends up bigger than you expected. That's where we come in. Our [junk removal](/services/junk-removal/) crew can take the whole pile in one trip: boxes, foam, the old TV, the toy kitchen and whatever else is by the door.
+Sometimes the drop zone ends up bigger than you expected. That's where we come in. Our [junk removal](/services/junk-removal/) crew can take the whole pile in one trip: boxes, foam, the [old TV](/services/junk-removal/tv-electronics-removal/), the toy kitchen and whatever else is by the door.
 
 Here's how it works:
 

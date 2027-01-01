@@ -730,6 +730,10 @@
         {
           "fact": "Hazelwood requires a Demolition Permit, applied for through the city's Public Works Department. The application asks for a bid or contract, a bond or cash escrow, disconnect letters from Ameren UE, Missouri American Water and Spire, a sewer tap letter, and St. Louis County disposal and asbestos permits.",
           "source": "https://hazelwoodmo.org/DocumentCenter/View/297/Demolition-Permit-Application-PDF"
+        },
+        {
+          "fact": "The fee on Hazelwood's demolition permit application is $110, and the bond or cash escrow has to match the amount of the contract.",
+          "source": "https://hazelwoodmo.org/DocumentCenter/View/297/Demolition-Permit-Application-PDF"
         }
       ],
       "other": [
@@ -1077,6 +1081,10 @@
         },
         {
           "fact": "Yard waste goes out on your regular trash day in paper bags or marked containers. Brush must be cut to 4-foot lengths and bundled no larger than 18 inches across.",
+          "source": "https://www.fergusoncity.com/195/Trash-Recycling-Yard-Waste"
+        },
+        {
+          "fact": "The city's pages disagree on price: its trash page lists an added charge for bulk pickup and $20 to $25 per large appliance, while its Trash Talk flyer says three bulk items a month and one appliance a week are included. Ask Republic Services when you schedule.",
           "source": "https://www.fergusoncity.com/195/Trash-Recycling-Yard-Waste"
         }
       ],
@@ -2938,6 +2946,10 @@
         {
           "fact": "Hansen's Environmental Wood Resources accepts yard waste from O'Fallon residents for a fee; call 636-379-1830 and bring a photo ID with an O'Fallon address.",
           "source": "https://www.ofallonmo.gov/departments/environmental_services/yard_waste.php"
+        },
+        {
+          "fact": "The city rents roll-off dumpsters that go in your driveway: $320 for a 10-yard, $335 for a 20-yard and $355 for a 30-yard. That covers 7 days and up to 4 tons; extra weight is $45 a ton and extra days are $45 each. Tires, appliances, liquids and car batteries can't go in.",
+          "source": "https://www.ofallonmo.gov/departments/environmental_services/roll_off_container_service.php"
         }
       ]
     },
@@ -3000,8 +3012,8 @@
     "county": "St. Charles County",
     "kind": "city",
     "tier": "page",
-    "why_a_page": "8 verified local facts from official sources, 3 official link(s); first-party proof: 1 completed job with before/after photos (date not recorded)",
-    "verified": "2026-11-10",
+    "why_a_page": "12 verified local facts from official sources, 4 official link(s); first-party proof: 1 completed job with before/after photos (date not recorded)",
+    "verified": "2026-12-30",
     "official_site": {
       "label": "City of St. Charles",
       "url": "https://www.stcharlescitymo.gov/"
@@ -3035,6 +3047,10 @@
           "source": "https://www.stcharlescitymo.gov/1391/Demolition-Permits"
         },
         {
+          "fact": "A demolition permit application has to include a certificate of insurance for at least $500,000 from the demolition contractor, naming the City of St. Charles as the certificate holder.",
+          "source": "https://www.stcharlescitymo.gov/1391/Demolition-Permits"
+        },
+        {
           "fact": "Structures of 500 square feet or less with no utilities may not need a demolition permit; the city says to check with Community Development first (636-949-3222).",
           "source": "https://www.stcharlescitymo.gov/1391/Demolition-Permits"
         }
@@ -3043,6 +3059,18 @@
         {
           "fact": "Tearing down a historic landmark or any structure in a historic district needs a certificate of demolition from the Landmarks Board, which meets monthly, before the city issues the permit.",
           "source": "https://www.stcharlescitymo.gov/1391/Demolition-Permits"
+        },
+        {
+          "fact": "The county's Recycle Works Central, 60 Triad South Drive, takes appliances for $15 each and flat-screen TVs for $15. Tube TVs are $30 or $40 by size. It doesn't take mattresses, box springs, carpet or tires.",
+          "source": "https://www.sccmo.org/892/Recycle-Works---Central"
+        },
+        {
+          "fact": "St. Charles County residents can drop off household hazardous waste like oil-based paint, solvents and pesticides from May 1 through September 30, Tuesday to Friday, 9 a.m. to 3 p.m. It's $25 for up to 50 pounds, and latex paint isn't accepted.",
+          "source": "https://www.sccmo.org/918/Hazardous-Household-Waste-Collection"
+        },
+        {
+          "fact": "The Habitat for Humanity ReStore that serves St. Charles County is in St. Peters, and it schedules pickups of clean furniture, cabinets and appliances online. It doesn't take mattresses, sleeper sofas or TVs.",
+          "source": "https://habitatstcharles.org/restore/donate/"
         }
       ]
     },
@@ -3072,16 +3100,20 @@
     "review_ids": [],
     "unique_faqs": [
       {
-        "q": "Who picks up trash in St. Charles?",
-        "a": "Republic Services is the City of St. Charles's residential trash provider. Trash is picked up once a week, and carts must be out by 6 a.m."
+        "q": "How much does junk removal cost in St. Charles?",
+        "a": "It's {minimum} for a few small items. Loads start at {quarter} for a quarter of the truck, {half} for half, {threeQuarter} for three quarters and {full} for the full {maxYards} cubic yards. Those are the same load prices on our pricing page. Freon items, heavy material and hard access can add to it, and you hear the final number before we load."
       },
       {
-        "q": "Will the trash company in St. Charles take a couch or other big items?",
-        "a": "The first two bulk items each week are picked up free. Bulk, appliance and electronics pickups must be scheduled ahead by calling Republic Services at 636-255-6142, Monday through Friday."
+        "q": "Should I call Republic or a junk removal company in St. Charles?",
+        "a": "For one or two things you can carry to the curb, call Republic at 636-255-6142. Two bulk items a week are included in your trash service. We make sense when it's more than two, when it's in the basement, or when it's remodel debris, which the city's bulk pickup won't take."
       },
       {
-        "q": "Do I need a permit to tear out a deck, shed or interior in St. Charles?",
-        "a": "The city's Department of Community Development issues demolition permits. The fee is $100 plus a $500 deposit refunded after final inspection, and permits expire three months after they're issued."
+        "q": "What is the cheapest way to get rid of an old TV in St. Charles?",
+        "a": "Driving a flat screen to Recycle Works, which charges $15. City curbside pickup for electronics is $86.25 an item. If it's a heavy tube TV and you can't move it, our {minimum} minimum covers a TV, and we carry it out."
+      },
+      {
+        "q": "Do I need a permit to take down a shed in St. Charles?",
+        "a": "Maybe not. The city says structures of 500 square feet or less with no utilities may not need a demolition permit, but one in a historic district can still need approval. Call Community Development at 636-949-3222 before you book."
       }
     ],
     "official_links": [
@@ -3096,6 +3128,10 @@
       {
         "label": "St. Charles building permits",
         "url": "https://www.stcharlescitymo.gov/1391/Demolition-Permits"
+      },
+      {
+        "label": "St. Charles County Recycle Works",
+        "url": "https://www.sccmo.org/892/Recycle-Works---Central"
       }
     ],
     "nearby": [
@@ -3455,7 +3491,12 @@
           "source": "https://www.cityofcottleville.com/wp-content/uploads/2026/10/Building-Permit-Application-september-2026.pdf"
         }
       ],
-      "other": []
+      "other": [
+        {
+          "fact": "Cottleville residents can rent a 20-, 30- or 40-yard roll-off dumpster through the city for $400. That covers 7 days and up to 4 tons; extra tons are $50 each, extra days are $25 each, and appliances are $23 each.",
+          "source": "https://www.cityofcottleville.com/wp-content/uploads/2026/01/Roll-off-agreement-2026.pdf"
+        }
+      ]
     },
     "neighborhoods": [],
     "zips": [
@@ -3725,6 +3766,14 @@
         {
           "fact": "Fenton permit applications are filed online through the City's Permit Portal, and questions go to the Community Development Department.",
           "source": "https://www.fentonmo.org/488/Applications-Permits"
+        },
+        {
+          "fact": "Fenton's checklist lists a $50 permit fee and a $1,500 deposit, refunded after the final inspection.",
+          "source": "https://fentonmo.org/DocumentCenter/View/3309"
+        },
+        {
+          "fact": "The St. Louis County instructions in the same packet put the county's demolition permit at $126 for one structure under 5,000 gross square feet, basement included, plus $47 for each detached accessory structure on the same parcel.",
+          "source": "https://fentonmo.org/DocumentCenter/View/3309"
         }
       ],
       "other": []
@@ -3931,7 +3980,12 @@
           "source": "https://www.stlouis-mo.gov/government/departments/public-safety/building/permits/building-permits/residential-permit-criteria.cfm"
         }
       ],
-      "other": []
+      "other": [
+        {
+          "fact": "A dumpster on a City street needs a Blocking Right of Way permit from the Street Department. The fee for a dumpster in a residential area is $20 a week. Apply at least a week ahead; the office is at 1900 Hampton Ave.",
+          "source": "https://www.stlouis-mo.gov/government/departments/street/permits-inspections/blocking-right-of-way-service.cfm"
+        }
+      ]
     },
     "neighborhoods": [],
     "zips": [],

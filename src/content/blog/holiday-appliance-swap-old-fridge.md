@@ -76,7 +76,7 @@ What you don't want is a dead fridge in the garage until spring. It happens a lo
 
 If it still works, a friend, family member or a neighbor might want it. If it doesn't, it needs to go somewhere, and getting it there takes a truck and at least two strong backs.
 
-That's where we come in. Our [junk removal](/services/junk-removal/) crew handles the lifting and carrying out, and the old appliance goes in our truck. Loads go to a landfill facility that sorts and separates materials.
+That's where we come in. Our [appliance removal](/services/junk-removal/appliance-removal/) crew handles the lifting and carrying out, and the old appliance goes in our truck. Loads go to a landfill facility that sorts and separates materials.
 
 A few things to know about how we work:
 

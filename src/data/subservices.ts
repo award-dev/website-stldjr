@@ -1,10 +1,11 @@
 /**
  * Service sub-pages (/services/<parent>/<slug>/): one page per item, cleanout type or demolition job, under
  * the junk removal, cleanouts and demolition service pages. Copy lives in site-data/subservices.json; prices and
- * business facts are filled in from config at build time (see SubServiceBody.astro). No photos yet: each page
+ * business facts are filled in from config at build time (tokens: src/lib/copy.ts). No photos yet: each page
  * carries a TODO comment for the job photo it still needs.
  */
 import raw from '../../site-data/subservices.json';
+import type { CopySection } from '../lib/copy';
 
 export interface SubService {
   parent: string;
@@ -22,6 +23,7 @@ export interface SubService {
   /** Job services in site-data/locations.json to match jobMatch against; defaults to [parent]. */
   jobServices?: string[];
   h1: string;
+  /** Title and description take the same tokens as the copy (src/lib/copy.ts). */
   metaTitle: string;
   metaDescription: string;
   intro: string;
@@ -29,7 +31,9 @@ export interface SubService {
   jobMatch: string;
   faqIds: string[];
   related: string[];
-  sections: { id: string; h2: string; body: string[] }[];
+  sections: CopySection[];
+  /** Blog posts (file names in src/content/blog, no extension) to link from this page. Unpublished ones are skipped. */
+  posts?: string[];
   /** Linked from the homepage (priority services the owner tracks in Keyword rankings); see scripts/link-map.mjs rule 1. */
   featured?: boolean;
 }

@@ -22,7 +22,7 @@ Two things cost extra: heavy material like concrete, brick, dirt or shingles add
 
 ### From a 1/4 load to a full 17-yard truck
 
-Our loads go in quarters:
+Our loads go in quarters, and [each one has a posted price](/pricing/):
 
 - **1/4 load**
 - **1/2 load**
@@ -70,7 +70,7 @@ Take a couple of pictures of the pile and text them to (314) 379-7955. We'll giv
 
 ## What we haul
 
-Our [junk removal](/services/junk-removal/) covers furniture, appliances, and household and business junk. We also handle garage, basement, estate and move-out cleanouts, plus demolition and construction debris, all from one crew.
+Our [junk removal](/services/junk-removal/) covers furniture, appliances, and household and business junk. We also handle [garage, basement, estate and move-out cleanouts](/services/cleanouts/), plus [demolition](/services/demolition/) and [construction debris](/services/construction-debris-removal/), all from one crew.
 
 Loads go to a landfill facility that sorts and separates materials, so it isn't all just dumped in one hole.
 

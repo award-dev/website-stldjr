@@ -6,6 +6,9 @@ import PageHero from '../../components/PageHero.astro';
 import { subForItem, subPath, subsOf } from '../../data/subservices';
 import ServiceCards from '../../components/ServiceCards.astro';
 import Faq from '../../components/Faq.astro';
+import SubServiceBody from '../../components/SubServiceBody.astro';
+import RelatedPosts from '../../components/RelatedPosts.astro';
+import { getPosts, postService } from '../../lib/blog';
 import Reels from '../../components/react/Reels.tsx';
 import BeforeAfter from '../../components/react/BeforeAfter.tsx';
 import Gallery from '../../components/react/Gallery.tsx';
@@ -15,6 +18,7 @@ import { projects } from '../../data/projects';
 import { services, site, pairTitles, type Service } from '../../data/site';
 import { loads, faqSchema } from '../../lib/site';
 import { locations, cityHref } from '../../lib/locations';
+import { guides, guidePath } from '../../data/guides';
 
 export function getStaticPaths() {
   return services.map((s) => ({ params: { slug: s.slug }, props: { service: s } }));
@@ -62,6 +66,18 @@ const moreHeading: Record<string, string> = {
 const doneIn = [...new Map(locations
   .filter((l) => l.tier !== 'mention' && !l.citywide && l.jobs.some((j) => j.service === s.slug))
   .map((l) => [l.slug, { name: l.name, href: cityHref(l) }])).values()];
+// The jobs themselves, newest first, on pages that list them.
+const jobs = s.showJobs
+  ? locations
+    .filter((l) => l.tier !== 'mention' && !l.citywide)
+    .flatMap((l) => l.jobs.filter((j) => j.service === s.slug).map((j) => ({ ...j, town: l.name, href: cityHref(l) })))
+    .sort((a, b) => b.date.localeCompare(a.date))
+  : [];
+const monthYear = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
+// The newest posts filed under this service.
+const posts = (await getPosts()).filter((p) => postService(p.data.service)?.slug === s.slug).slice(0, 3);
+// Local guides that belong to this service (site-data/guides.json).
+const pageGuides = guides.filter((g) => g.service === s.slug);
 const load = loads.find((l) => l.id === s.suggestedLoad);
 const bookHref = `/book/?service=${s.bookingService}${load ? `&load=${load.id}` : ''}`;
 const quoteHref = `/quote/?service=${s.bookingService}`;
@@ -81,7 +97,7 @@ const quoteHref = `/quote/?service=${s.bookingService}`;
         <ol class="scope__list">
           {s.scope.map((x, i) => (
             <li data-reveal style={`--d:${i * 70}ms`}>
-              <span class="scope__n" aria-hidden="true">0{i + 1}</span>
+              <span class="scope__n" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
               <div><h3 class="title">{(() => { const sp = subForItem(x.title); return sp ? <a class="link-u accent" href={subPath(sp)}>{x.title}</a> : x.title; })()}</h3><p class="muted">{x.body}</p></div>
             </li>
           ))}
@@ -129,6 +145,8 @@ const quoteHref = `/quote/?service=${s.bookingService}`;
     </div>
   </section>
 
+  {s.sections.length > 0 && <div class="section-tight"><SubServiceBody sections={s.sections} columns /></div>}
+
   {pairImgs && pair && (
     <section class="section-tight" aria-labelledby="ba-h">
       <div class="shell">
@@ -166,12 +184,21 @@ const quoteHref = `/quote/?service=${s.bookingService}`;
   )}
 
   <section class="section-tight" aria-labelledby="where-h">
-    <div class="shell where" data-reveal>
+    <div class="shell" data-reveal>
+      <div class="where">
       <h2 id="where-h" class="display-md">{s.noun} jobs around St. Louis</h2>
       <p class="lead">
-        {doneIn.length > 0 && <>Recent {s.noun.toLowerCase()} jobs took us to {doneIn.map((c, i) => <>{i > 0 && (i === doneIn.length - 1 ? ' and ' : ', ')}<a class="link-u accent" href={c.href}>{c.name}</a></>)}. </>}
+        {jobs.length === 0 && doneIn.length > 0 && <>Recent {s.noun.toLowerCase()} jobs took us to {doneIn.map((c, i) => <>{i > 0 && (i === doneIn.length - 1 ? ' and ' : ', ')}<a class="link-u accent" href={c.href}>{c.name}</a></>)}. </>}
         We cover St. Louis City, St. Louis County and St. Charles County; see <a class="link-u accent" href="/service-areas/">every city and ZIP code we serve</a>.
       </p>
+      </div>
+      {jobs.length > 0 && (
+        <ul class="jobs">
+          {jobs.map((j) => (
+            <li><h3 class="title"><a class="link-u accent" href={j.href}>{j.town}</a></h3>{j.date && <p class="muted">{monthYear(j.date)}</p>}<p>{j.summary}</p></li>
+          ))}
+        </ul>
+      )}
     </div>
   </section>
 
@@ -181,6 +208,19 @@ const quoteHref = `/quote/?service=${s.bookingService}`;
       <div data-reveal style="--d:80ms"><Faq items={s.faqs} /></div>
     </div>
   </section>
+
+  {pageGuides.length > 0 && (
+    <section class="section-tight" aria-labelledby="guides-h">
+      <div class="shell">
+        <div class="head" data-reveal><h2 id="guides-h" class="display-md">Local rules and prices</h2></div>
+        <ul class="subs">
+          {pageGuides.map((g) => <li><h3 class="title"><a class="link-u accent" href={guidePath(g)}>{g.name}</a></h3><p class="muted">{g.short}</p></li>)}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  <RelatedPosts posts={posts} />
 
   <section class="section-tight" aria-labelledby="more-h">
     <div class="shell">
@@ -211,6 +251,9 @@ const quoteHref = `/quote/?service=${s.bookingService}`;
   .notes { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; align-content: start; }
   .notes li { display: grid; gap: 8px; padding: 24px 26px; border-radius: var(--radius-lg); background: var(--color-card); box-shadow: inset 0 0 0 1px var(--color-line); }
   .where { display: grid; gap: 12px; max-width: 760px; }
+  .jobs { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 14px; }
+  @media (min-width: 768px) { .jobs { grid-template-columns: 1fr 1fr; } }
+  .jobs li { display: grid; gap: 6px; align-content: start; padding: 20px 22px; border-radius: var(--radius-md); background: var(--color-card); box-shadow: inset 0 0 0 1px var(--color-line); }
   .faq-split { display: grid; gap: 32px 64px; }
   @media (min-width: 1024px) { .faq-split { grid-template-columns: 5fr 7fr; } }
 </style>

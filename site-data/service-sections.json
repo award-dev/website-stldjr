@@ -1,0 +1,119 @@
+{
+  "demolition": {
+    "showJobs": true,
+    "sections": [
+      {
+        "id": "which",
+        "h2": "Which kind of demolition company do you need?",
+        "body": [
+          "Demolition contractors in St. Louis do very different work. Some wreck whole commercial buildings, some only handle asbestos, and we take out rooms, garages, houses, decks and slabs. Find your job before you start calling."
+        ],
+        "table": {
+          "caption": "Which demolition contractor fits which job",
+          "head": [
+            "Your job",
+            "Who to call"
+          ],
+          "rows": [
+            {
+              "name": "One room or a whole interior",
+              "cells": [
+                "Us. [Kitchens](/services/demolition/kitchen-demolition/), [baths](/services/demolition/bathroom-demolition/), [basements](/services/demolition/basement-tear-out/), [offices and stores](/services/demolition/commercial-interior-demolition/)."
+              ]
+            },
+            {
+              "name": "Deck, shed, fence, hot tub or patio",
+              "cells": [
+                "Us. The [concrete](/services/demolition/concrete-removal/) can go in the same job."
+              ]
+            },
+            {
+              "name": "A garage or a house",
+              "cells": [
+                "Us. Your city sets the [permit fee and deposit](/guides/demolition-permits-st-louis/)."
+              ]
+            },
+            {
+              "name": "A building in the City of St. Louis",
+              "cells": [
+                "Ask us first. The City wants a [certified demolition contractor](https://www.stlouis-mo.gov/government/departments/public-safety/building/permits/demolition-permits.cfm) on the permit, and we don't pull City permits. Owners can pull their own for a garage or shed."
+              ]
+            },
+            {
+              "name": "Asbestos",
+              "cells": [
+                "An abatement contractor. It has to be out before we start."
+              ]
+            },
+            {
+              "name": "High-rise, implosion or heavy industrial",
+              "cells": [
+                "A wrecking company. We don't do that work."
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "cost",
+        "h2": "How much does demolition cost in St. Louis?",
+        "body": [
+          "You pay for two things: the labor to tear it out and the truck to haul it off. Labor is quoted per job from your photos, and the quote is free. There's no flat price per square foot, because two kitchens the same size can be very different jobs.",
+          "Hauling is by the load: {quarter} for a quarter of the truck, {half} for a half, {threeQuarter} for three quarters and {full} for the full {maxYards}-yard truck. Here's a rough guide to the hauling part, before labor. {fit:half:bathroom} {fit:three-quarter:kitchen} {fit:full:renovation} {examplesNote}"
+        ]
+      },
+      {
+        "id": "changes",
+        "h2": "What changes the price of a demolition job?",
+        "body": [
+          "What's coming down, and how. Clearing a room to the studs is one kind of work. Taking out just the counters while the cabinets stay is another, and it takes more care.",
+          "{heavy} {access}",
+          "Good photos get you a better number. Send a couple of angles, a rough size, a note on what stays, and how close the truck can get."
+        ]
+      },
+      {
+        "id": "permits",
+        "h2": "Do you need a demolition permit in the St. Louis area?",
+        "body": [
+          "Often, yes, and every city sets its own rules. Some want a permit before any structure comes down. Others want one before walls or framing come out, too. Tell us where the job is and we'll walk you through what it needs. We don't pull City of St. Louis demolition permits.",
+          "We've written up the permit rules, with a link to each city's own source, for {permitCities}. To compare fees and deposits in one table, see [demolition permits by town](/guides/demolition-permits-st-louis/)."
+        ]
+      },
+      {
+        "id": "before",
+        "h2": "What has to happen before demolition starts?",
+        "body": [
+          "Water, gas and electric to the area get shut off and capped first. When a whole [garage](/services/demolition/garage-demolition/) or [house](/services/demolition/house-demolition/) is coming down, that means everything that runs to it. Not sure what's live? Ask us before demo day.",
+          "Older buildings need testing first. An inspector checks for asbestos before demolition. We don't do asbestos testing or abatement, and we can't haul asbestos. Paint in a house built before 1978 can contain lead, so have that tested too."
+        ]
+      },
+      {
+        "id": "process",
+        "h2": "How does a demolition job work?",
+        "body": [
+          "Five steps, and one crew for all of it."
+        ],
+        "steps": [
+          "Send photos and tell us what's coming down. We get back to you with a price.",
+          "We talk through permits, and what has to be shut off and capped.",
+          "You mark what stays: anything structural, anything you're reusing, any room that's off-limits. We plan around it.",
+          "We tear it out and load the debris on our own truck. No dumpster to order.",
+          "We haul it off. {recycling}"
+        ]
+      },
+      {
+        "id": "choose",
+        "h2": "What should you ask demolition companies in St. Louis?",
+        "body": [
+          "Ask if they're licensed and insured, who hauls the debris, what the price covers, and who deals with permits. Get the insurance part on paper. [St. Charles](/service-areas/st-charles/), for one, wants a certificate for at least $500,000 before it issues a demolition permit.",
+          "Ours: we're {insured}. The crew that tears it out also hauls it off. Labor and hauling are priced separately, so you can see both.",
+          "We've done {completedJobs} jobs since {foundedYear}. The ones we have photos of are on our [projects page](/projects/)."
+        ]
+      }
+    ]
+  },
+  "cleanouts": {
+    "showJobs": true,
+    "sections": []
+  }
+}
